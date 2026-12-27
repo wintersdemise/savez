@@ -90,8 +90,8 @@ const veliko = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const br = (b) => String(b.broj ?? b).padStart(3, '0');
 const u = (put) => `@@${put}@@`; // адреса странице, замењује се при писању
 const vestPut = (b, v) => `${br(b)}/${v.id}`;
-/* Ко је писао: поље autor уз вест, а без њега ауторка листа, са везом ка импресуму где пише да је вештачка интелигенција */
-const potpis = (v) => (v.autor && v.autor !== LIST.autorka ? `<span>Пише ${e(v.autor)}</span>` : `<a href="${u('impresum')}">Пише ${e(LIST.autorka)}</a>`);
+/* Ко је писао: поље autor уз вест, а без њега аутор из list.json, са везом ка импресуму где пише да је вештачка интелигенција */
+const potpis = (v) => (v.autor && v.autor !== LIST.autor ? `<span>Пише ${e(v.autor)}</span>` : `<a href="${u('impresum')}">Пише ${e(LIST.autor)}</a>`);
 const najava = (v) => v.najava || v.podnaslov || '';
 
 /* Делови текста */
@@ -102,7 +102,7 @@ const tabela = (b) => {
   const [z, ...ostalo] = b.redovi[0][0] === '' ? b.redovi : [null, ...b.redovi];
   return `<table${b.mesta ? ' class="zbijena"' : z ? ' class="slozi"' : ''}>${z ? `<thead><tr>${z.map((c) => (c ? `<th scope="col">${e(c)}</th>` : '<td></td>')).join('')}</tr></thead>` : ''}<tbody>${ostalo.map((r) => `<tr><th scope="row">${e(r[0])}</th>${r.slice(1).map((c, i) => `<td${z ? ` data-l="${e(z[i + 1])}"` : ''}>${saPostom(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 };
-const impresum = () => ({ t: 'tabela', siroko: true, redovi: [['Назив', 'САВЕЗ, дневни информативни лист'], ['Основан', LIST.osnovan], ['Оснивач', LIST.osnivac], ['Издавач', LIST.izdavac], ['Главни уредник', LIST.glavniUrednik], ['Ауторка текстова', `${LIST.autorka}, вештачка интелигенција`], ['Седиште', LIST.sediste], ...(LIST.elektronskaAdresa ? [['Електронска адреса', LIST.elektronskaAdresa]] : []), ['Језик издања', 'српски'], ['Писмо', 'ћирилица'], ['Периодика', 'дневна'], ['Формат', 'дигитално издање'], ['Области извештавања', 'политика, економија, технологија, међународни односи и друштво']] });
+const impresum = () => ({ t: 'tabela', siroko: true, redovi: [['Назив', 'САВЕЗ, дневни информативни лист'], ['Основан', LIST.osnovan], ['Оснивач', LIST.osnivac], ['Издавач', LIST.izdavac], ['Главни уредник', LIST.glavniUrednik], ['Аутор текстова', `${LIST.autor}, вештачка интелигенција`], ['Седиште', LIST.sediste], ...(LIST.elektronskaAdresa ? [['Електронска адреса', LIST.elektronskaAdresa]] : []), ['Језик издања', 'српски'], ['Писмо', 'ћирилица'], ['Периодика', 'дневна'], ['Формат', 'дигитално издање'], ['Области извештавања', 'политика, економија, технологија, међународни односи и друштво']] });
 const kontakt = () => ({ t: 'tabela', siroko: true, redovi: [['Издавач', LIST.izdavac], ['Седиште', LIST.sediste], ['Електронска адреса', LIST.elektronskaAdresa || 'још није објављена']] });
 /* Резултати избора: без потврде стоји „Прелиминарни резултати“, а исход само уз навод ко га је потврдио */
 const rezNaslov = (b) => (b.konacno ? 'Коначни резултати' : 'Прелиминарни резултати');
@@ -281,7 +281,7 @@ ${s === NEMA ? '<meta name="robots" content="noindex">' : `<meta property="og:ur
     <div><a class="logo" href="${u('')}" aria-label="Савез, на насловну"><span></span></a><p class="slogan">${e(LIST.slogan)}</p></div>
     <div><h2>Рубрике</h2><ul class="dvoje">${VEZE.map((v) => a(v)).join('')}</ul></div>
     <div><h2>О листу</h2><ul>${DODATNE.map((v) => a(v)).join('')}</ul></div>
-    <div class="izdavac"><h2>Издавач</h2><p>${e(LIST.izdavac)}, ${NAJNOVIJE.datum.slice(0, 4)}.<br>${e(LIST.sediste)}</p>${LIST.elektronskaAdresa ? `<p>${saPostom(LIST.elektronskaAdresa)}</p>` : ''}<p class="sitno">Текстове пише ${e(LIST.autorka)}, вештачка интелигенција.</p></div>
+    <div class="izdavac"><h2>Издавач</h2><p>${e(LIST.izdavac)}, ${NAJNOVIJE.datum.slice(0, 4)}.<br>${e(LIST.sediste)}</p>${LIST.elektronskaAdresa ? `<p>${saPostom(LIST.elektronskaAdresa)}</p>` : ''}<p class="sitno">Текстове пише ${e(LIST.autor)}, вештачка интелигенција.</p></div>
   </div>
 </div></footer>
 <script src="${koren}savez.js?v=${VERZIJA}"></script>${kraj}

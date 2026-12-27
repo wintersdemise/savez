@@ -14,7 +14,7 @@
   window.savezPdf = async (put, n, verzija = '') => {
     const slova = { obicno: 'spectral-400.ttf', srednje: 'spectral-500.ttf', kurziv: 'spectral-400i.ttf', naslov: 'source-serif-900.ttf', ro: 'noto-ro.ttf' };
     const [b, L, logo, ...fontovi] = await Promise.all([uzmi(`${put}izdanja/${n}.json${verzija}`).then((o) => o.json()), uzmi(`${put}izdanja/list.json${verzija}`).then((o) => o.json()), bajtovi(put + 'pdf/logo.png'), ...Object.values(slova).map((f) => bajtovi(put + 'pdf/' + f))]);
-    const doc = new window.PDFDocument({ size: 'A4', margin: 0, bufferPages: true, autoFirstPage: false, lang: 'sr-Cyrl', info: { Title: `Савез, издање бр. ${n}`, Author: L.autorka.replace(/^ろ \((.*)\)$/, '$1'), Subject: L.slogan } });
+    const doc = new window.PDFDocument({ size: 'A4', margin: 0, bufferPages: true, autoFirstPage: false, lang: 'sr-Cyrl', info: { Title: `Савез, издање бр. ${n}`, Author: L.autor.replace(/^ろ \((.*)\)$/, '$1'), Subject: L.slogan } });
     const komadi = [];
     const kraj = new Promise((da, ne) => { doc.on('data', (d) => komadi.push(d)); doc.on('end', () => da(new Blob(komadi, { type: 'application/pdf' }))); doc.on('error', ne); });
     Object.keys(slova).forEach((ime, i) => doc.registerFont(ime, fontovi[i]));
@@ -134,7 +134,7 @@
     }
     rubrika('Коришћени извори', 30); pasus(b.izvori.join(', ') + '.', { v: 8.6, posle: 8 });
     rubrika('Импресум', 110);
-    [['Основан', L.osnovan], ['Оснивач', L.osnivac], ['Издавач', L.izdavac], ['Главни уредник', L.glavniUrednik], ['Ауторка текстова', `${L.autorka}, вештачка интелигенција`], ['Седиште', L.sediste], ...(L.elektronskaAdresa ? [['Електронска адреса', L.elektronskaAdresa]] : [])].forEach(([a, t]) => {
+    [['Основан', L.osnovan], ['Оснивач', L.osnivac], ['Издавач', L.izdavac], ['Главни уредник', L.glavniUrednik], ['Аутор текстова', `${L.autor}, вештачка интелигенција`], ['Седиште', L.sediste], ...(L.elektronskaAdresa ? [['Електронска адреса', L.elektronskaAdresa]] : [])].forEach(([a, t]) => {
       const r = prelomi(t, 'obicno', 8.6, SIR - 92), h = r.length * 11.6 + 2; treba(h); red(a, X(), y + 8.6, 'obicno', 8.6, SIVO); r.forEach((x, j) => red(x, X() + 92, y + 8.6 + j * 11.6, 'obicno', 8.6, MASTILO)); y += h;
     });
 
