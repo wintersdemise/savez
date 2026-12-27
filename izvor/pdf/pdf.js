@@ -57,6 +57,7 @@
         y += 4; return;
       }
       if (d.t === 'medjunaslov') { treba(42); y += 3; return pasus(d.tekst, { f: 'naslov', v: 10.6, k: 1.2, posle: 2 }); }
+      if (d.t === 'stavovi') { naslov(24); d.redovi.forEach((r) => { treba(36); pasus(r.tema, { f: 'srednje', v: 8.6, boja: BORDO, posle: 1 }); pasus(r.tekst, { posle: r.izvor.length ? 1 : 5 }); if (r.izvor.length) pasus(r.izvor.map((x) => x[0]).join(', '), { v: 7.6, boja: SIVO, posle: 5 }); }); if (d.napomena) pasus(d.napomena, { v: 7.6, boja: SIVO, posle: 7 }); return; }
       if (d.t === 'lista') return d.stavke.forEach((x) => { treba(14); crta(X(), y + 6.5, 6, BORDO, 1.2); pasus(x, { dx: 12, posle: 2 }); });
       if (d.t === 'stubici') {
         naslov(d.redovi.length * 14);
@@ -76,7 +77,7 @@
       if (d.t === 'rezultati') {
         deo({ t: 'stubici', naslov: `${d.konacno ? 'Коначни' : 'Прелиминарни'} резултати, у процентима`, redovi: d.redovi, najvise: d.najvise, istakni: -1 }, i, svi); y -= 5;
         if (d.ishod) pasus(`${d.ishod} ${d.potvrda}`, { f: 'srednje', posle: 3 });
-        return pasus(`Обрађено је ${d.obradjeno.toLocaleString('de-DE')} одсто ${d.jedinica || 'гласова'}, пресек у ${d.presek}. Извор: ${d.izvor}.`, { v: 7.6, boja: SIVO, posle: 7 });
+        return pasus(d.opis ? `${d.opis} Извор: ${d.izvor}.` : `Обрађено је ${d.obradjeno.toLocaleString('de-DE')} одсто ${d.jedinica || 'гласова'}, пресек у ${d.presek}. Извор: ${d.izvor}.`, { v: 7.6, boja: SIVO, posle: 7 });
       }
       if (d.t === 'tabela') {
         naslov(26);

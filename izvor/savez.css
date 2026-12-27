@@ -302,6 +302,21 @@ main > section.traka-vreme { padding-top: var(--space-2xl); }
 .grupa .liga + .liga::before { display: none; }
 .prikaz h2 + p { margin-top: var(--space-sm); } .prikaz .stubici + .sitno { margin-top: var(--space-sm); }
 .ishod { margin-top: var(--space-sm); font-weight: 500; }
+.portreti { display: grid; gap: var(--space-xl); margin-top: var(--space-sm); }
+.dvojica .portreti { grid-template-columns: repeat(2, minmax(0, 20rem)); gap: var(--space-lg); }
+.portret { margin: 0; display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: var(--space-lg); align-items: end; }
+.portret:not(:has(img)), .dvojica .portret { grid-template-columns: minmax(0, 1fr); gap: var(--space-sm); align-items: start; }
+.portret img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; background: var(--color-paper-2); }
+.portret b { display: block; font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-lead); line-height: 1.15; }
+.portret .udeo { display: block; font-family: var(--font-display); font-weight: var(--display-weight); font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.05; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.portret small { display: block; margin-top: var(--space-xs); font-size: 0.8125rem; line-height: 1.4; color: var(--color-muted); }
+.mali .portret { grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); } .mali .portret img { max-width: 15rem; } .dvojica.mali .portret { grid-template-columns: minmax(0, 1fr); }
+.pobednici > .sitno { margin-top: var(--space-md); } .clanak .pobednici { margin-top: var(--space-lg); margin-bottom: var(--space-lg); }
+
+.stavovi { margin-top: var(--space-lg); } .stavovi dl { margin: var(--space-sm) 0; }
+.stavovi dl > div { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: var(--space-2xs) var(--space-md); padding-block: var(--space-sm); border-top: 1px solid var(--color-rule); }
+.stavovi dt { font-weight: 500; } .stavovi dd { margin: 0; } .stavovi dd .sitno { display: block; } .stavovi dd a { display: inline-block; padding-block: 4px; }
+@media (max-width: 40rem) { .stavovi dl > div { grid-template-columns: minmax(0, 1fr); } }
 
 /* Чланак */
 .clanak { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); column-gap: var(--space-2xl); padding-top: var(--space-2xl); align-items: start; }
@@ -410,6 +425,7 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
   .slogan { font-size: var(--text-md); }
   .traka nav ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   main > .glavna { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); padding-block: var(--space-xl); }
+  .portret { grid-template-columns: minmax(0, 1fr); gap: var(--space-sm); } .portret img { max-width: 20rem; }
   .glavna .slika { order: -1; }
   .prikaz { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); padding-block: var(--space-lg); }
   .misao { padding-left: 0; border-left: 0; }

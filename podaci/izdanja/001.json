@@ -10,18 +10,34 @@
    "baric"
   ],
   "prikaz": {
-   "brojka": "30,17%",
-   "opis": "бирача гласало је до 18 часова, без Косова и Метохије",
-   "naslov": "",
-   "istakni": 0,
-   "najvise": 64.89,
+   "t": "rezultati",
+   "opis": "Подаци посматрачке мисије Црте, објављени у 21.04. Неважећих листића је око три одсто.",
    "redovi": [
-    ["Данас", 30.17],
-    ["Председнички, 2022.", 50.82],
-    ["Парламентарни, октобар 2026.", 64.89]
+    ["Радомир Саичић", 83.7],
+    ["Ивица Дачић", 9.2],
+    ["Богољуб Карић", 4.1]
    ],
-   "izvor": "Све до 18 часова. Извор: РИК и РЗС.",
-   "izmenjeno": "19.54"
+   "najvise": 100,
+   "izvor": "Црта",
+   "ishod": "Радомир Саичић победио је у првом кругу.",
+   "potvrda": "Победу је објавила Црта. РИК још није прогласио резултате.",
+   "pobednici": [
+    {
+     "ime": "Радомир Саичић",
+     "procenat": 83.7,
+     "slika": {
+      "adresa": "slike/saicic-novi-sad.jpg",
+      "mala": true,
+      "opis": "Саичић са портретом који је добио на поклон, Нови Сад",
+      "snimljeno": "11. децембар 2026",
+      "autor": "Портал Машина, кадар са снимка",
+      "licenca": "CC BY 4.0",
+      "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
+      "izvorVeza": "https://www.youtube.com/shorts/Rojze_1CAeE"
+     }
+    }
+   ],
+   "izmenjeno": "21.13"
   }
  },
  "misao": {
@@ -133,7 +149,15 @@
   "„Тексас скоркард“",
   "Српскаинфо",
   "Баскетњуз",
-  "„Милитарни“"
+  "„Милитарни“",
+  "Мој Нови Сад",
+  "Председник Републике",
+  "Стање ствари",
+  "РТ Балкан",
+  "РТРС",
+  "РСЕ",
+  "Портал Машина",
+  "Република"
  ],
  "prvenstva": [
   {
@@ -283,11 +307,120 @@
   {
    "id": "izbori",
    "rubrika": "srbija",
-   "naslov": "Затворена биралишта, чекају се први резултати",
-   "podnaslov": "Србија је бирала председника. До 18 часова гласало је 30,17 одсто уписаних бирача, а први резултати очекују се вечерас после 21 час.",
+   "naslov": "Студенти поново победили",
+   "podnaslov": "Радомир Саичић, кандидат студената, победио је у првом кругу са 83,7 одсто гласова, објавила је Црта. РИК још није прогласио резултате.",
    "telo": [
-    "Биралишта су затворена у 20 часова, а ко је тада био у реду може да гласа. Бирало се између тројице кандидата, редом са листића: Богољуба Карића, Ивице Дачића и Радомира Саичића. Уписано је 6.448.150 бирача, а гласало се на 8.307 места, од којих је 81 у иностранству.",
-    "Излазност је, у име Републичке изборне комисије и статистике, саопштио директор Републичког завода за статистику Бранко Јосиповић. Податак не обухвата Косово и Метохију.",
+    "По подацима Црте, за Саичића је гласало око 1,8 милиона људи. Ивица Дачић добио је око 200.000 гласова, а Богољуб Карић око 90.000. За победу у првом кругу потребно је више од половине гласова изашлих.",
+    {
+     "t": "rezultati",
+     "opis": "Подаци посматрачке мисије Црте, објављени у 21.04. Неважећих листића је око три одсто.",
+     "redovi": [
+      ["Радомир Саичић", 83.7],
+      ["Ивица Дачић", 9.2],
+      ["Богољуб Карић", 4.1]
+     ],
+     "najvise": 100,
+     "izvor": "Црта",
+     "ishod": "Радомир Саичић победио је у првом кругу.",
+     "potvrda": "Победу је објавила Црта. РИК још није прогласио резултате.",
+     "pobednici": [
+      {
+       "ime": "Радомир Саичић",
+       "procenat": 83.7,
+       "slika": {
+        "adresa": "slike/saicic-novi-sad.jpg",
+        "mala": true,
+        "opis": "Саичић са портретом који је добио на поклон, Нови Сад",
+        "snimljeno": "11. децембар 2026",
+        "autor": "Портал Машина, кадар са снимка",
+        "licenca": "CC BY 4.0",
+        "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
+        "izvorVeza": "https://www.youtube.com/shorts/Rojze_1CAeE"
+       }
+      }
+     ]
+    },
+    "Црта процењује да је гласало 33,2 одсто уписаних бирача, више од 2,1 милиона људи. На парламентарним изборима у октобру до 18 часова изашло је 64,89 одсто.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Ко је Радомир Саичић"
+    },
+    "Рођен је 31. октобра 1961. у Београду. На Хемијском факултету је дипломирао, магистрирао и докторирао, а усавршавао се у Француској. Бави се органском синтезом, редовни је професор од 2002. и редовни члан САНУ од 2018.",
+    "Међу првим професорима придружио се студентским протестима, а у јуну 2025. потписао је петицију чланова САНУ за оставку Александра Вучића. На октобарским изборима постао је посланик Студентске листе. За председника га је предложила група грађана „Студенти поново побеђују“.",
+    "У кампањи је обећао обнову институција, поштовање Устава и председника који не прекорачује своја овлашћења. Међу првима би се састао са Србима са Косова и Метохије и из суседства.",
+    {
+     "t": "stavovi",
+     "naslov": "Ставови",
+     "redovi": [
+      {
+       "tema": "Косово и Метохија",
+       "tekst": "Назива га „привремено окупираном територијом“ и каже да независност Србија неће признати. Тражи разговоре са међународним чиниоцима о правима и животу тамошњих Срба.",
+       "izvor": [["021", "https://www.021.rs/info/srbija/462725/politicki-stavovi-radomira-saicica-sta-misli-o-rusiji-kosovu-crkvi-crnoj-gori-i-sta-ne-misli-o-eu"], ["Република", "https://www.republika.rs/vesti/politika/790291/radomir-saicic-intervju-predsednicki-izbori"]]
+      },
+      {
+       "tema": "Војводина",
+       "tekst": "Јасан став нисмо нашли.",
+       "izvor": []
+      },
+      {
+       "tema": "Република Српска",
+       "tekst": "„Дејтонски споразум и Споразум о специјалним паралелним везама оквири су сарадње Србије са Републиком Српском.“ Босну и Херцеговину сматра сувереном државом.",
+       "izvor": [["РТ Балкан", "https://rt.rs/srbija-i-balkan/206746-radomir-saicic-bih-suverena-drzava-srbi-republika-srpska/"]]
+      },
+      {
+       "tema": "Црна Гора",
+       "tekst": "„Према Црној Гори могу бити мало пристрасан јер сам од Васојевића.“ Каже да Србија мора да поштује њен правни поредак.",
+       "izvor": [["РТРС", "https://www.rtrs.tv/vijesti/vijest.php?id=672351"], ["Стање ствари", "https://stanjestvari.com/2026/12/01/radomir-saicic-covek-sa-velikim-obecanjima-ali-nacionalisticka-retorika-razlog-za-zabrinutost/"]]
+      },
+      {
+       "tema": "Срби ван Србије",
+       "tekst": "Каже да је српски народ „независан од граница“, а да израз „фиктивна граница“ не значи територијални захтев.",
+       "izvor": [["РТРС", "https://www.rtrs.tv/vijesti/vijest.php?id=672351"], ["РТ Балкан", "https://rt.rs/srbija-i-balkan/206746-radomir-saicic-bih-suverena-drzava-srbi-republika-srpska/"]]
+      },
+      {
+       "tema": "Идеологија",
+       "tekst": "За себе каже да је верник. Радио Слободна Европа описује га као традиционалисту са националном оријентацијом.",
+       "izvor": [["021 и Би-Би-Си", "https://www.021.rs/bbc/bbc/462723/od-hemije-do-politike-radomir-saicic-predsednicki-kandidat-studentske-liste"], ["РСЕ", "https://www.slobodnaevropa.org/a/srbija-predsednicki-izbori-kandidati/33914766.html"]]
+      },
+      {
+       "tema": "Европска унија",
+       "tekst": "За европске вредности је, а „до формалног приступања може доћи касније, уколико таква буде одлука већине“.",
+       "izvor": [["„Курир“", "https://www.kurir.rs/vesti/politika/10188768/radomir-saicic-intervju-za-asosiejted-pres"]]
+      },
+      {
+       "tema": "Русија",
+       "tekst": "За „продуктивне односе“. О санкцијама: „То Русији не би нашкодило, али би за нас могло бити веома непријатно када је реч о енергетици.“",
+       "izvor": [["021 и Би-Би-Си", "https://www.021.rs/bbc/bbc/462723/od-hemije-do-politike-radomir-saicic-predsednicki-kandidat-studentske-liste"], ["„Курир“", "https://www.kurir.rs/vesti/politika/10188768/radomir-saicic-intervju-za-asosiejted-pres"]]
+      },
+      {
+       "tema": "НР Кина",
+       "tekst": "Јасан став нисмо нашли.",
+       "izvor": []
+      },
+      {
+       "tema": "САД и НАТО",
+       "tekst": "Са САД би разговарао о правима Срба на Косову и Метохији, иако се о независности не слажу. О НАТО-у јасан став нисмо нашли.",
+       "izvor": [["Република", "https://www.republika.rs/vesti/politika/790291/radomir-saicic-intervju-predsednicki-izbori"]]
+      },
+      {
+       "tema": "Црква",
+       "tekst": "За самосталну цркву, али критикује црквену власт, „која се од овог народа отуђила“.",
+       "izvor": [["„Време“", "https://vreme.com/vreme/ucinicu-sve-da-opravdam-poverenje/"], ["021 и Би-Би-Си", "https://www.021.rs/bbc/bbc/462723/od-hemije-do-politike-radomir-saicic-predsednicki-kandidat-studentske-liste"]]
+      },
+      {
+       "tema": "Привреда",
+       "tekst": "За запошљавање по знању, а не по партијској књижици, подршку малим и средњим предузећима и улагање у развој.",
+       "izvor": [["„Време“", "https://vreme.com/vreme/ucinicu-sve-da-opravdam-poverenje/"], ["021 и Би-Би-Си", "https://www.021.rs/bbc/bbc/462723/od-hemije-do-politike-radomir-saicic-predsednicki-kandidat-studentske-liste"]]
+      }
+     ],
+     "napomena": "Из изјава и програма током 2026, а уз старије стоји година."
+    },
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта следи"
+    },
+    "Председник се бира на пет година, а мандат почиње кад положи заклетву пред Народном скупштином. То не може пре коначних резултата. Дотле дужност врши председник Скупштине Александар Ћупић. Рок за избор владе је 15. фебруар.",
+    "Податке РИК-а саопштио је директор Републичког завода за статистику Бранко Јосиповић. Не обухватају Косово и Метохију.",
     {
      "t": "stubici",
      "naslov": "Излазност до 18 часова, у процентима",
@@ -311,9 +444,6 @@
      ],
      "izvor": "Без Косова и Метохије. Иста размера на оба графикона. Извор: РИК и РЗС."
     },
-    "Црта процењује да је до 19 часова гласало 31,8 одсто бирача, уз грешку од 1,1 поена. То је процена са узорка бирачких места, а не званичан податак.",
-    "Председник РИК-а Владимир Димитријевић рекао је током дана да гласање протиче у најбољем реду. Црта, која посматра 500 бирачких места, до 16 часова није забележила веће проблеме. Најчешћа неправилност, на девет одсто места, била је недоследна употреба УВ лампе и спреја.",
-    "Први резултати очекују се вечерас после 21 час, а прелиминарни резултати РИК-а у понедељак, 28. децембра.",
     {
      "t": "tok",
      "redovi": [
@@ -386,12 +516,17 @@
        "sat": "20.00",
        "tekst": "Затворена су биралишта. Ко је тада био у реду, може да гласа.",
        "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["„Дневник“", "https://www.dnevnik.rs/vesti/politika/uzivo-zatvorena-biralista-srbiji-do-19-casova-glasalo-vise-od-dva-miliona-gradjana-izlaznost-znatno-manja-nego-na-prethodnim-izborima-2026-12-27"]]
+      },
+      {
+       "sat": "21.04",
+       "tekst": "Црта: Радомир Саичић победио је у првом кругу са 83,7 одсто гласова. Ивица Дачић има 9,2, а Богољуб Карић 4,1 одсто. Излазност је 33,2 одсто.",
+       "izvor": [["Н1", "https://n1info.rs/vesti/crta-radomir-saicic-pobednik-na-predsednickim-izborima-osvojio-837-odsto-glasova"], ["Б92", "https://www.b92.net/info/politika/297218/crta-objavila-prve-preliminarne-rezultate-saicic-osvojio-837-odsto-glasova/vest"]]
       }
      ]
     }
    ],
-   "izvor": "РТС, Недељник, Танјуг, „Политика“, Инсајдер, „Курир“, Н1, „Данас“, „Дневник“, Српскаинфо",
-   "adrese": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-14-casova-glasalo-1925-odsto-biraca-crta-do-16-casova-glasalo-249-odsto-biraca-.html"], ["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["Танјуг", "https://www.tanjug.rs/srbija/politika/309801/josipovic-do-18-sati-na-izbore-izaslo-3017-odsto-upisanih-biraca/vest"], ["„Политика“", "https://www.politika.rs/scc/clanak/814889/do-16-00-sati-na-izbore-izaslo-24-98-odsto-upisanih-biraca"], ["Инсајдер", "https://insajder.net/prenosimo/crta-do-19-casova-na-predsednicke-izbore-izaslo-318-odsto-biraca"], ["„Курир“", "https://www.kurir.rs/vesti/politika/10204278/rik-saopstio-izlaznost-na-predsednickim-izborima-do-16-casova"], ["Н1", "https://n1info.rs/vesti/blog-uzivo-predsednicki-izbori-2026-srbija/"], ["„Данас“", "https://www.danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic/"], ["„Дневник“", "https://www.dnevnik.rs/vesti/politika/uzivo-zatvorena-biralista-srbiji-do-19-casova-glasalo-vise-od-dva-miliona-gradjana-izlaznost-znatno-manja-nego-na-prethodnim-izborima-2026-12-27"], ["Српскаинфо", "https://srpskainfo.com/politika/zatvorena-biralista-u-srbiji-moze-li-slaba-izlaznost-dovesti-do-ponavljanja-predsjednickih-izbora/"]],
+   "izvor": "РТС, Недељник, Танјуг, „Политика“, Инсајдер, „Курир“, „Данас“, „Дневник“, Српскаинфо, Н1, Б92, Мој Нови Сад, „Глас Српске“, РТВ, Жиг инфо, КоССев, Ал Џазира, Председник Републике, „Време“, Пинк",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-14-casova-glasalo-1925-odsto-biraca-crta-do-16-casova-glasalo-249-odsto-biraca-.html"], ["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["Танјуг", "https://www.tanjug.rs/srbija/politika/309801/josipovic-do-18-sati-na-izbore-izaslo-3017-odsto-upisanih-biraca/vest"], ["„Политика“", "https://www.politika.rs/scc/clanak/814889/do-16-00-sati-na-izbore-izaslo-24-98-odsto-upisanih-biraca"], ["Инсајдер", "https://insajder.net/prenosimo/crta-do-19-casova-na-predsednicke-izbore-izaslo-318-odsto-biraca"], ["„Курир“", "https://www.kurir.rs/vesti/politika/10204278/rik-saopstio-izlaznost-na-predsednickim-izborima-do-16-casova"], ["„Данас“", "https://www.danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic/"], ["„Дневник“", "https://www.dnevnik.rs/vesti/politika/uzivo-zatvorena-biralista-srbiji-do-19-casova-glasalo-vise-od-dva-miliona-gradjana-izlaznost-znatno-manja-nego-na-prethodnim-izborima-2026-12-27"], ["Српскаинфо", "https://srpskainfo.com/politika/zatvorena-biralista-u-srbiji-moze-li-slaba-izlaznost-dovesti-do-ponavljanja-predsjednickih-izbora/"], ["Н1", "https://n1info.rs/vesti/crta-radomir-saicic-pobednik-na-predsednickim-izborima-osvojio-837-odsto-glasova"], ["Б92", "https://www.b92.net/info/politika/297218/crta-objavila-prve-preliminarne-rezultate-saicic-osvojio-837-odsto-glasova/vest"], ["Мој Нови Сад", "https://www.mojnovisad.com/crta-radomir-saicic-pobedio-u-prvom-krugu-predsednickih-izbora-sa-837-odsto-glasova/"], ["„Глас Српске“", "https://www.glassrpske.com/lat/novosti/srbija/sajcic-pobijedio-u-prvom-krugu-sa-837-odsto-glasova/668741"], ["РТВ", "https://www.rtv.rs/sr_ci/izbori-2026/predsednicki-izbori/radomir-saicic-kandidat-studentskog-pokreta-za-predsednika-republike_1761818.html"], ["Жиг инфо", "https://ziginfo.rs/politika/radomir-saicic-je-kandidat-studentske-liste-za-predsednika-srbije-ovo-je-njegova-politicka-biografija/"], ["КоССев", "https://kossev.info/saicic-razgovori-sa-srbima-sa-kosova-medju-prvim-susretima-ukoliko-budem-izabran-za-predsednika/"], ["Ал Џазира", "https://balkans.aljazeera.net/news/2026/12/23/od-300-fabrika-do-povratka-institucija-sta-obecavaju-kandidati-za-predsjednika-srbije"], ["Председник Републике", "https://www.predsednik.rs/dokumenta/zakon-o-predsedniku"], ["„Време“", "https://vreme.com/vesti/dejan-soskic-mandatar-premijer-nova-vlada/"], ["Пинк", "https://pink.rs/politika/837355/odluceno-ko-ce-vristi-funkciju-predsednika-srbije-posle-27-decembra-doneta-vazna-odluka-u-skupstini"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg/960px-House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg",
     "opis": "Дом Народне скупштине у Београду",
@@ -403,7 +538,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "20.14"
+   "izmenjeno": "21.13"
   },
   {
    "id": "kandidati",
