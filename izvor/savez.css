@@ -147,8 +147,13 @@ main > section.depesa-najava { padding-top: var(--space-2xl); }
 .grupa article > .oznake { margin: 0 0 var(--space-2xs); }
 .nema-vesti { margin-top: var(--space-lg); font-size: var(--text-read); color: var(--color-muted); }
 .jos-odeljci { margin-top: var(--space-lg); } .jos-odeljci a { display: inline-block; padding-block: var(--space-2xs); }
-.dopune { margin-top: var(--space-lg); padding-bottom: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); } .dopune h2 { font-family: var(--font-body); font-size: var(--text-md); font-weight: 500; letter-spacing: 0; line-height: 1.4; }
-.dopune li { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); align-items: baseline; margin-top: var(--space-xs); } .dopune time { font-size: var(--text-sm); color: var(--color-label); font-variant-numeric: tabular-nums; }
+.tok { margin: 0; padding: 0; list-style: none; border-left: 2px solid var(--color-rule); }
+.tok li { position: relative; display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); align-items: baseline; padding: 0 0 var(--space-md) var(--space-lg); }
+.tok li::before { content: ""; position: absolute; left: -6px; top: 0.55em; width: 10px; height: 10px; border-radius: 50%; background: var(--color-paper); border: 2px solid var(--color-mark); box-sizing: border-box; } .tok li:first-child::before { background: var(--color-mark); }
+.tok time { font-weight: 500; color: var(--color-label); font-variant-numeric: tabular-nums; } .tok p + p { margin-top: var(--space-2xs); } .tok .ispravka { font-weight: 500; } .tok .sitno a { display: inline-block; padding-block: 4px; }
+.tok li:last-child { padding-bottom: 0; }
+.tok.kratak { margin-top: var(--space-lg); font-size: var(--text-md); line-height: 1.4; } .tok.kratak li { padding-bottom: var(--space-sm); } .tok.kratak li:last-child { padding-bottom: 0; }
+.tok-dana { scroll-margin-top: var(--space-lg); } .tok-dana .tok { margin-top: var(--space-md); }
 
 /* Православни календар */
 .kal { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }

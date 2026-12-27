@@ -130,6 +130,14 @@
   "„Ступид доуп“",
   "„Отаку стади“",
   "„Гејмдејли“",
+  "Жиг инфо",
+  "„Дифенс пост“",
+  "„Вашингтон тајмс“",
+  "Уна",
+  "„Франс Жапон“",
+  "„Аниме корнер“",
+  "Јаху њуз",
+  "„Пинк њуз“",
   "Народна банка Србије",
   "„Црквени календар“",
   "„Православно.рс“"
@@ -567,7 +575,6 @@
   {
    "id": "izbori",
    "rubrika": "srbija",
-   "dopune": [{ "sat": "15.15", "tekst": "До 14 часова гласало је 19,25 одсто бирача, највише у Београду, 22,82 одсто" }],
    "naslov": "Србија данас бира председника",
    "podnaslov": "Биралишта су отворена до 20 часова. До 14 часова гласало је 19,25 одсто уписаних бирача.",
    "telo": [
@@ -619,9 +626,24 @@
     },
     "Црта процењује да је до 13 часова гласало 16 одсто бирача, уз грешку од 0,7 поена, а највише у Београду. То је процена са узорка бирачких места, а не званичан податак.",
     "Председник РИК-а Владимир Димитријевић каже да гласање протиче у најбољем реду. Црта, која посматра 500 бирачких места, до 10 часова није забележила озбиљне неправилности, а осам одсто места отворено је са закашњењем.",
-    "Ко је у реду у 20 часова, моћи ће да гласа."
+    "Ко је у реду у 20 часова, моћи ће да гласа.",
+    {
+     "t": "tok",
+     "redovi": [
+      { "sat": "7.00", "tekst": "Отворена су биралишта. Гласа се на 8.307 места, од којих је 81 у иностранству.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"]] },
+      { "sat": "8.03", "tekst": "Ивица Дачић гласао је на Дедињу.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] },
+      { "sat": "8.45", "tekst": "РИК: сва бирачка места су отворена, а мањи технички проблеми решени.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"]] },
+      { "sat": "8.50", "tekst": "Радомир Саичић гласао је на Вождовцу.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] },
+      { "sat": "11.00", "tekst": "Црта: осам одсто бирачких места отворено је са закашњењем, а озбиљних неправилности до 10 часова није било. Њена процена излазности је пет одсто.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] },
+      { "sat": "11.06", "tekst": "РИК: до 10 часова гласало је 5,01 одсто бирача. На председничким изборима 2022. било је 9,59.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] },
+      { "sat": "13.15", "tekst": "РИК: до 12 часова гласало је 12,32 одсто бирача, највише у Београду, 14,59.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] },
+      { "sat": "13.30", "tekst": "Црта процењује да је до 13 часова гласало 16 одсто бирача.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] },
+      { "sat": "15.08", "tekst": "РИК: до 14 часова гласало је 19,25 одсто бирача, највише у Београду, 22,82.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] }
+     ]
+    }
    ],
-   "izvor": "РИК, РЗС, Црта, РТВ, РТС, Бета, „Новости“, Телеграф",
+   "izvor": "РИК, РЗС, Црта, РТВ, РТС, Бета, „Новости“, Телеграф, Недељник",
+   "adrese": [["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"], ["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg/960px-House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg",
     "opis": "Дом Народне скупштине у Београду",
@@ -658,7 +680,8 @@
     "Рођен 1961. у Београду. Хемичар, редовни професор Хемијског факултета и члан САНУ. Предложила га је група грађана „Студенти поново побеђују!“. Изабран је за посланика у октобру, па се повукао из Скупштине због кандидатуре.",
     "Редослед је са гласачког листића."
    ],
-   "izvor": "РИК, Н1 и Фонет преко КоССева",
+   "izvor": "РИК, Н1 и Фонет преко КоССева, РТС",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6104832/predsednicki-izbori-2026-rik-zreb.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Stari_i_Novi_dvor.jpg/960px-Stari_i_Novi_dvor.jpg",
     "opis": "Стари двор и парк између њега и Новог двора, у којем је седиште председника",
@@ -681,7 +704,8 @@
     "Побеђује кандидат за кога гласа већина изашлих. Не успе ли то никоме, двојица првих иду у други круг, који се одржава у року од 15 дана.",
     "Најмања излазност није прописана, па избори важе колико год људи изашло. Укупне резултате РИК објављује најкасније 96 сати пошто прими збирне извештаје."
    ],
-   "izvor": "РТВ, „Данас“, „Време“",
+   "izvor": "РТВ, „Данас“, „Време“, „Политика“",
+   "adrese": [["„Политика“", "https://www.politika.rs/scc/clanak/814684/srbija-sutra-bira-predsednika-republike"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Beograd_-_Novi_Dvor_%2830011870327%29.jpg/960px-Beograd_-_Novi_Dvor_%2830011870327%29.jpg",
     "opis": "Нови двор у Београду, седиште председника Републике",
@@ -740,6 +764,7 @@
     }
    ],
    "izvor": "„Политика“, „Правда“, Нова, ТВ Инсајдер",
+   "adrese": [["Нова", "https://nova.rs/vesti/politika/otkrivamo-dva-predloga-za-izbor-ministara-ovo-su-datumi-kada-bismo-mogli-da-dobijemo-novu-vladu/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Belgrade_-_Nemanjina.jpg/960px-Belgrade_-_Nemanjina.jpg",
     "opis": "Немањина улица у Београду",
@@ -763,6 +788,7 @@
     "Садашње уређење назвала је неодрживим, али договора о подели још нема."
    ],
    "izvor": "Фонет преко РТС-а",
+   "adrese": [["РТС-а", "https://www.rts.rs/vesti/politika/6115558/scepanovic-ministarstvo-prosvete-trebalo-bi-podeliti-na-dva-resora.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/O%C5%A0_Oslobodioci_Beograda_07.jpg/960px-O%C5%A0_Oslobodioci_Beograda_07.jpg",
     "opis": "Основна школа „Ослободиоци Београда“",
@@ -831,7 +857,8 @@
      "izvor": "Извори: Градски завод за јавно здравље, Батут, РТВ."
     }
    ],
-   "izvor": "РТС, РТВ, Бета, Танјуг",
+   "izvor": "РТС, РТВ, Бета, Танјуг, Жиг инфо",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/drustvo/6115769/baric-eksplozija-posledice-steta-procena-pomoc-.html"], ["Жиг инфо", "https://ziginfo.rs/drustvo/oko-270-stranih-drzavljana-iz-barica-odlazi-u-indiju/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg/960px-Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg",
     "opis": "Барич и Сава из ваздуха",
@@ -854,6 +881,7 @@
     "Због експлозије је пресељено једанаест бирачких места. Барич гласа у Обреновцу, а део Умке у другим зградама."
    ],
    "izvor": "Нова, Недељник",
+   "adrese": [["Нова", "https://nova.rs/vesti/politika/zbog-eksplozije-u-prvoj-iskri-promenjena-biracka-mesta-u-baricu-i-umci-evo-gde-ce-gradjani-glasati-27-decembra"], ["Недељник", "https://www.nedeljnik.rs/gde-glasaju-gradjani-barica-ovo-su-nove-lokacije-11-birackih-mesta-u-obrenovcu-i-na-cukarici/"]],
    "grafika": "11",
    "objavljeno": "13.20",
    "izmenjeno": "14.16"
@@ -870,6 +898,7 @@
     "Министарство просвете најављује да ће одлуку спровести: школе ће добити налог да спорне одредбе не примењују, пописаће се оштећени, па ће се тражити начин да им се плати разлика. Моли их да не туже, да трошкови не би расли. Најмање стотину чланова Независног синдиката већ је поднело тужбе."
    ],
    "izvor": "РТС, 27. децембар",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/drustvo/6115595/ustavni-sud-prosveta-jubilarne-nagrade-otpremnina.html"]],
    "grafika": "Уставни суд",
    "objavljeno": "13.20"
   },
@@ -883,7 +912,8 @@
     "Материце падају у другу недељу пред Божић, између Детињаца и Отаца. На Детињце родитељи везују децу, а на Оце, идуће недеље, на ред долазе очеви.",
     "Поклон не мора да буде скуп. Обичај је ту да се породица окупи и да се мајци каже хвала."
    ],
-   "izvor": "РТВ, КоССев",
+   "izvor": "РТВ, КоССев, „Дневник“",
+   "adrese": [["„Дневник“", "https://www.dnevnik.rs/vesti/drustvo/danas-su-materice-ovaj-obicaj-mnogi-zaboravljaju-nekada-strogo-postovao-veruje-da-donosi-potomstvo-2026-12-27"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Presentation_of_the_Mother_of_God_in_the_Temple%2C_Church_of_St._Joachim_and_Anne%2C_King%27s_Church_in_Studenica%2C_1313-14.jpg/960px-The_Presentation_of_the_Mother_of_God_in_the_Temple%2C_Church_of_St._Joachim_and_Anne%2C_King%27s_Church_in_Studenica%2C_1313-14.jpg",
     "opis": "Ваведење Пресвете Богородице, фреска у Краљевој цркви у Студеници",
@@ -904,7 +934,8 @@
    "telo": [
     "Полиција подсећа да је продаја петарди млађима од 18 година забрањена и моли родитеље да их деци не купују. „Не ризикујте њихову безбедност због неколико секунди забаве“, поручује МУП."
    ],
-   "izvor": "Фонет преко РТВ-а",
+   "izvor": "Фонет преко РТВ-а, „Правда“",
+   "adrese": [["„Правда“", "https://pravda.rs/srbija/mup-srbije-upozorava-ne-kupujte-deci-petarde-2026-12-27"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Small_firecrackers_%282026%29.jpg/960px-Small_firecrackers_%282026%29.jpg",
     "opis": "Мале петарде",
@@ -926,7 +957,8 @@
    "telo": [
     "Председник Скупштине Александар Чупић позвао је фирме да се придруже посланицима и донирају готове новогодишње и божићне пакетиће за децу из Барича и из свратишта. Примају се у згради Скупштине до среде, 30. децембра, у 18 часова, а деле се у четвртак у 10."
    ],
-   "izvor": "Скупштина Србије, преко КоССева",
+   "izvor": "Скупштина Србије, преко КоССева, РТВ",
+   "adrese": [["РТВ", "https://www.rtv.rs/sr_ci/politika/cupic-pozvao-kompanije-da-se-ukljuce-u-humanitarnu-akciju-paketici-za-decu-iz-barica-i-svratista_1769689.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Christmastime_Traditions_%28Unsplash%29.jpg/960px-Christmastime_Traditions_%28Unsplash%29.jpg",
     "opis": "Празнични поклон",
@@ -951,7 +983,8 @@
     "КоССев наводи да је за министарство одбране привремене владе у Приштини и КБС у предлогу буџета за 2027. предвиђено 224,16 милиона евра, од чега око 122,4 милиона за улагања.",
     "Исти портал подсећа да слање тих јединица северно од Ибра и даље тражи претходну сагласност команданта Кфора. Министар одбране у привременој влади у Приштини Ејуп Маћедонци најавио је и фабрику муниције код Ђаковице, са до 20 милиона метака годишње, у првој половини 2027."
    ],
-   "izvor": "РТС, КоССев",
+   "izvor": "РТС, КоССев, РТВ",
+   "adrese": [["РТВ", "https://www.rtv.rs/sr_ci/politika/dok-srbija-upozorava-na-ugrozavanje-bezbednosti-sad-opremaju-kurtijeve-snage-novim-naoruzanjem_1769687.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kosovo_Government_Building_and_Parliament%2C_Prishtina.jpg/960px-Kosovo_Government_Building_and_Parliament%2C_Prishtina.jpg",
     "opis": "Зграда у којој су привремене институције у Приштини",
@@ -999,6 +1032,7 @@
     }
    ],
    "izvor": "КоССев, Црта, „Време“",
+   "adrese": [["КоССев", "https://kossev.info/godinama-organizovano-na-glasanje-sada-bez-najave-prevoza-kako-ce-biraci-sa-kosova-u-nedelju-do-biralista/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Mitrovica_Bridge_1.JPG/960px-Mitrovica_Bridge_1.JPG",
     "opis": "Мост на Ибру у Косовској Митровици",
@@ -1023,6 +1057,7 @@
     "Такозвано тужилаштво у Приштини сумњичи их за ратни злочин над 23 цивила албанске националности 1999. године. Пресуде нема. Адвокат Јелена Кривокапић каже да се у решењу углавном понављају стари разлози и најављује жалбу."
    ],
    "izvor": "РТС, 25. децембар",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/politika/6115153/sud-u-pristini-devetoro-srba-zubin-potok.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Holy_Trinity_Church%2C_Zubin_Potok.jpg/960px-Holy_Trinity_Church%2C_Zubin_Potok.jpg",
     "opis": "Црква Свете Тројице у Зубином Потоку",
@@ -1047,6 +1082,7 @@
     "Удружење новинара Србије то назива цензуром, а Канцеларија за Косово и Метохију срамним притиском. Комисија тврди да садржај подстиче мржњу. Сличан допис раније је добила и ТВ Херц из Штрпца."
    ],
    "izvor": "РТС, 25. децембар",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/politika/6115214/puls-televizija-silovo-pristina.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gjilani_pas_dite.jpg/960px-Gjilani_pas_dite.jpg",
     "opis": "Гњилане",
@@ -1070,6 +1106,7 @@
     "Приштински снабдевач КЕСКО упозорио је да оператор преноса КОСТТ већ уводи ограничења, јер је преносни систем преоптерећен. Становници се позивају да штеде, нарочито у сатима највеће потрошње."
    ],
    "izvor": "КоССев, 26. децембар",
+   "adrese": [["КоССев", "https://kossev.info/ogranicenja-u-snabdevanju-strujom-zbog-preopterecenja-prenosnog-sistema/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kosovo_Obilic_Power_Plant.JPG/960px-Kosovo_Obilic_Power_Plant.JPG",
     "opis": "Термоелектрана у Обилићу",
@@ -1093,6 +1130,7 @@
     "Удружење „Шапа“ је у суботу са волонтерима правило топле кућице за напуштене псе, од картона, стиропора и свега што су грађани донели. Дошло је мање људи него што су се надали, али настављају."
    ],
    "izvor": "КоССев",
+   "adrese": [["КоССев", "https://kossev.info/volonteri-severna-mitrovica-kucice-za-napustene-pse/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Dog_House_-_panoramio.jpg/960px-Dog_House_-_panoramio.jpg",
     "opis": "Кућица за пса од брвана",
@@ -1119,6 +1157,7 @@
     "Радуновић, Зечевић и Вранеш су функционери Нове српске демократије. Њен лидер и председник Скупштине Андрија Мандић назвао је хапшења хибридним нападом на странку. Скупови подршке одржани су у Подгорици и Пљевљима."
    ],
    "izvor": "Портал Аналитика, РТС, „Новости“",
+   "adrese": [["Портал Аналитика", "https://www.portalanalitika.me/clanak/zecevicu-i-vranesu-odreden-pritvor-do-30-dana"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Pljevlja_View.jpg/960px-Pljevlja_View.jpg",
     "opis": "Поглед на Пљевља",
@@ -1143,6 +1182,7 @@
     "Рок у којем је Председништво БиХ требало да предложи председавајућег истекао је 16. децембра. СНСД не одустаје од захтева да се укине Канцеларија високог представника, али каже да тиме неће условљавати избор власти."
    ],
    "izvor": "РТС, 23. децембар",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/region/6113362/susret-milorada-dodika-i-bakira-izetbegovica-posle-dve-godine--formiranje-vlasti-u-bih-bez-uslovljavanja.html"]],
    "slika": {
     "adresa": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Te%C5%A1anj%2C_mesto_z_hradniho_pahorku.jpg",
     "opis": "Тешањ, поглед са тврђаве",
@@ -1166,6 +1206,7 @@
     "Ватру је гасило 45 до 50 ватрогасаца са 13 возила. Објекат је готово потпуно изгорео, а кров се урушио. Незванично, међу погинулима су и двојица држављана Турске."
    ],
    "izvor": "РТС, Н1",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/region/6115354/poceo-uvidjaj-u-restoranu-bazeni-u-sarajevu-potvrdjena-smrt-tri-osobe.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bembasa%2C_Sarajevo_%2842457663171%29.jpg/960px-Bembasa%2C_Sarajevo_%2842457663171%29.jpg",
     "opis": "Миљацка код Бентбаше у Сарајеву",
@@ -1188,6 +1229,7 @@
     "У првој фази неће бити међународних ни регионалних возова. Брзина би за неколико недеља требало да порасте на 160 километара на час, а тада би могли да крену и возови за Београд. Датум за то није наведен."
    ],
    "izvor": "РТС, 22. децембар",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/region/6112613/vitezi-putnicki-saobracaj-na-madjarskom-delu-zeleznicke-pruge-budimpesta-beograd-krece-9-januara.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%C5%BDelezni%C4%8Dko_stajali%C5%A1te_Altina_Soko.jpg/960px-%C5%BDelezni%C4%8Dko_stajali%C5%A1te_Altina_Soko.jpg",
     "opis": "Воз на стајалишту Алтина",
@@ -1201,6 +1243,54 @@
    "objavljeno": "13.20"
   },
   {
+   "id": "hezbolah",
+   "rubrika": "svet",
+   "naslov": "Израел убио војног команданта Хезболаха јужно од Бејрута",
+   "podnaslov": "Први је то напад код Бејрута од јунског примирја.",
+   "telo": [
+    "Израелска војска објавила је у суботу, 26. децембра, да је у ваздушном нападу убила Билала Абу Ису, начелника штаба Хезболаха од новембра 2025. Хезболах је потврдио смрт и наводи га као Мухамеда Алија Шарафа, познатог као хаџи Абу Иса.",
+    "Либанска државна агенција јавља да је погођена стамбена зграда у Доха ел Хосу, непосредно јужно од Бејрута. Израелска војска каже да је гађала скровиште у области Планине Либан, а да остаје при договорима о примирју.",
+    "Званичан број других погинулих није објављен."
+   ],
+   "izvor": "Еуроњуз, „Дифенс пост“",
+   "adrese": [
+    [
+     "Еуроњуз",
+     "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"
+    ],
+    [
+     "„Дифенс пост“",
+     "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/"
+    ]
+   ],
+   "grafika": "Либан",
+   "objavljeno": "15.45"
+  },
+  {
+   "id": "kamerun",
+   "rubrika": "svet",
+   "naslov": "Камерун: девет мртвих у гужви пред концерт француског репера",
+   "podnaslov": "Све жртве су младе жене. Званичног броја повређених нема, а бројка може да порасте.",
+   "telo": [
+    "Најмање девет младих жена погинуло је у суботу око 19 часова по локалном времену у стиски на улазу у војни стадион Нгоа Екеле у Јаундеу. Тела је примила Централна болница, рекао је њен патолог државној телевизији CRTV.",
+    "Очекивало се око 15.000 људи, а дошло их је више, рекао је за АФП члан особља концерта. Репер Тиакола није наступио.",
+    "Министар територијалне управе Пол Атанга Нжи говорио је о гужви на улазу и трагичним догађајима, али број жртава није потврдио."
+   ],
+   "izvor": "Јаху њуз, „Пинк њуз“",
+   "adrese": [
+    [
+     "Јаху њуз",
+     "https://uk.news.yahoo.com/least-nine-killed-stadium-crush-100835880.html"
+    ],
+    [
+     "„Пинк њуз“",
+     "https://www.thepinknews.com/2026/12/27/tiakola-concert-crush-cameroon-2026/"
+    ]
+   ],
+   "grafika": "9",
+   "objavljeno": "15.45"
+  },
+  {
    "id": "kijev",
    "rubrika": "svet",
    "naslov": "Кијев опет под ракетама чим је истекло божићно примирје",
@@ -1211,7 +1301,8 @@
     "Руско министарство одбране саопштило је да гађа војну индустрију и енергетику. Руска страна оптужује Украјину за напад на аутобус на линији од Мелитопоља до Москве, у којем је погинуло троје људи. Украјински медији јављају о погоцима на фабрику у Карачеву и барутану у Перму.",
     "Друго примирје од 48 сати требало би да траје од 31. децембра до 2. јануара. Већину података дају саме зараћене стране и нису независно потврђени."
    ],
-   "izvor": "Еуроњуз, РТС",
+   "izvor": "Еуроњуз, РТС, РТВ",
+   "adrese": [["Еуроњуз", "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"], ["РТВ", "https://www.rtv.rs/sr_ci/evropa/ukrajinska-kriza-eskalacija-nakon-primirja-napadi-na-kijev-i-ruski-autobus-u-zaporoskoj-oblasti_1769749.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_%289644947002%29.jpg/960px-%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_%289644947002%29.jpg",
     "opis": "Дњепар у Кијеву",
@@ -1234,6 +1325,7 @@
     "Исте вечери израелска војска је у граду Гази убила вишег члана Хамаса задуженог за Западну обалу. Хамас је потврдио смрт. Примирје формално важи од октобра 2025."
    ],
    "izvor": "Еуроњуз, РТС",
+   "adrese": [["Еуроњуз", "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel"], ["РТС", "https://www.rts.rs/vesti/svet/6115801/izraelski-napad-u-gazi---ubijen-visoki-komandant-hamasa-sakib-el-avivi.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/126277_tel_aviv_sunrise_PikiWiki_Israel.jpg/960px-126277_tel_aviv_sunrise_PikiWiki_Israel.jpg",
     "opis": "Тел Авив",
@@ -1277,6 +1369,7 @@
     "Договор је постигнут у суботу у Бечу, пет дана пре истека швајцарског мандата. Важиће ако до 31. децембра ниједна од 57 држава не уложи приговор."
    ],
    "izvor": "Еуроњуз",
+   "adrese": [["Еуроњуз", "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/OSCE_Hofburg_Wien_2013.jpg/960px-OSCE_Hofburg_Wien_2013.jpg",
     "opis": "Табла ОЕБС-а на Хофбургу у Бечу",
@@ -1297,7 +1390,8 @@
    "telo": [
     "У Доминиканској Републици заплењено је око 265.000 литара дизела намењеног Куби, а амерички ратни брод виђен је близу њене обале. Доналд Трамп каже да ће у наредним недељама одлучити да ли је војна акција потребна. Мигел Дијаз-Канел поручује да предаје неће бити. Одлука о нападу није потврђена."
    ],
-   "izvor": "РТВ и Танјуг",
+   "izvor": "РТВ и Танјуг, РТС",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/svet/6115906/havana-odgovara-na-pretnje-vasingtona-dijaz-kanel-kuba-se-nece-predati.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Skyline_of_Havana_DSC01711_%2837621328844%29.jpg/960px-Skyline_of_Havana_DSC01711_%2837621328844%29.jpg",
     "opis": "Хавана са морске стране",
@@ -1372,6 +1466,7 @@
     }
    ],
    "izvor": "РЗС, РТС, РТ Балкан",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/ekonomija/6115592/platni-jaz-izmedju-juga-i-prestonice--u-starom-gradu-duplo-vece-plate-nego-u-trgovistu.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Knez_Mihailova_ulica_Beograd.jpg/960px-Knez_Mihailova_ulica_Beograd.jpg",
     "opis": "Кнез Михаилова улица на Старом граду",
@@ -1394,6 +1489,7 @@
     "Плате и пензије се исплаћују. Нови капитални пројекти, зајмови и гаранције чекају нову владу. Слично је било и 2007."
    ],
    "izvor": "РТС, Фискални савет",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/ekonomija/6106609/privremeno-finansiranje-budzet-fisklani-savet-radojka-nikolic-marko-milanovic.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ministarstvo_finansija.jpg/960px-Ministarstvo_finansija.jpg",
     "opis": "Зграда Владе Србије у Београду, некадашње Министарство финансија",
@@ -1417,6 +1513,7 @@
     "Руски гас је такође уговорен само до краја јануара. Дугорочног споразума Гаспрома и Србијагаса још нема."
    ],
    "izvor": "Танјуг преко РТС-а, Блумберг Адрија",
+   "adrese": [["РТС-а", "https://www.rts.rs/vesti/ekonomija/6115745/zabrana-izvoza-nafte-i-naftnih-derivata-produzena-do-31-januara.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Rafinerija_nafte_Pancevo_iz_vazduha.jpg/960px-Rafinerija_nafte_Pancevo_iz_vazduha.jpg",
     "opis": "Рафинерија нафте у Панчеву",
@@ -1441,6 +1538,7 @@
     "Оружане снаге БиХ сада углавном лете на старијим хеликоптерима UH-1H и „газела“."
    ],
    "izvor": "РТВ БН, Мондо, „Дифенс блог“",
+   "adrese": [["Мондо", "https://mondo.ba/Info/Politika/a1530435/bih-nabavlja-nove-helikoptere-iz-sad-a.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wagners_%28VH-WJY%29_AgustaWestland_AW119Kx_on_display_at_the_2015_Australian_International_Airshow.jpg/960px-Wagners_%28VH-WJY%29_AgustaWestland_AW119Kx_on_display_at_the_2015_Australian_International_Airshow.jpg",
     "opis": "Цивилни хеликоптер типа AW119Kx на аеромитингу у Аустралији",
@@ -1461,7 +1559,8 @@
    "telo": [
     "Руски војни авион је у петак увече вероватно накратко ушао у фински ваздушни простор код Порвоа. Два дана раније фински ловац оборио је над средиштем земље летелицу за коју власти кажу да је најпре била руска крстарећа ракета Х-101. Хелсинки не види основ да то сматра намерним нападом."
    ],
-   "izvor": "„Новаја газета Европа“",
+   "izvor": "„Новаја газета Европа“, „Дифенс пост“",
+   "adrese": [["„Дифенс пост“", "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Porvoo_Old_Town_Hall_in_September_2024.jpg/960px-Porvoo_Old_Town_Hall_in_September_2024.jpg",
     "opis": "Стара градска већница у Порвоу",
@@ -1484,7 +1583,8 @@
     "Влада Србије у техничком мандату именовала је Душана Ђурковића за вршиоца дужности директора Југоимпорта – СДПР од 31. децембра. Одлуку је потписао Ђуро Мацут.",
     "Дан раније истиче мандат Југославу Петковићу, који је на чело тог државног предузећа први пут постављен у новембру 2012."
    ],
-   "izvor": "Танјуг преко РТВ-а",
+   "izvor": "Танјуг преко РТВ-а, „Данас“",
+   "adrese": [["„Данас“", "https://www.danas.rs/vesti/ekonomija/vlada-srbije-u-tehnickom-mandatu-imenovala-novog-v-d-ditektora-kompanije-jugoimport-sdpr/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Lazar_2_SDPR.jpg/960px-Lazar_2_SDPR.jpg",
     "opis": "Оклопно возило „Лазар 2“ Југоимпорта",
@@ -1508,6 +1608,7 @@
     "Ниједан од текстова које смо прочитали не наводи саопштење Министарства одбране, војске или полиције. До закључења издања званичну потврду нисмо нашли."
    ],
    "izvor": "Пинк, преко „Новости“ и „Правде“",
+   "adrese": [["„Новости“", "https://www.novosti.rs/drustvo/vesti/1684530/vojska-srbije-dron-obaranje-baric-prva-iskra-eksplozija"]],
    "grafika": "Непотврђено",
    "objavljeno": "13.20",
    "izmenjeno": "14.16"
@@ -1524,6 +1625,7 @@
     "Закон је уследио после саслушања о томе како је НР Кина долазила до забрањених чипова."
    ],
    "izvor": "АБЦ њуз, Аксиос, „Мануфакчуринг дајв“, од 22. до 24. децембра",
+   "adrese": [["Аксиос", "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Turing_Chips_TU104_TU106_TU116_DSC09169-DSC09169_%2850914923407%29.jpg/960px-Turing_Chips_TU104_TU106_TU116_DSC09169-DSC09169_%2850914923407%29.jpg",
     "opis": "Графички чипови компаније Енвидија, старија серија",
@@ -1547,6 +1649,7 @@
     "За свако се види ко га води, шта држи и шта је у кругу од 500 метара, једног и три километра. Подаци су из јавних регистара. Највише их је у Београду."
    ],
    "izvor": "СРДА, РТС",
+   "adrese": [["СРДА", "https://srda.rs/nova-aplikacija-xeco-seveso-svih-117-seveso-postrojenja-u-srbiji-na-interaktivnoj-mapi/"], ["РТС", "https://www.rts.rs/vesti/drustvo/6115676/baric-upozorenje-za-celu-srbiju---koliko-opasnih-postrojenja-je-nadomak-naselja.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/16._2025_May_17_Vojlovica_%2824%29_Azotara_Laslovarga.jpg/960px-16._2025_May_17_Vojlovica_%2824%29_Azotara_Laslovarga.jpg",
     "opis": "Азотара у Панчеву",
@@ -1571,6 +1674,7 @@
     "Трагове „Пегаза“ потврдили су, наводе, Фондација Шер и Ситизен лаб из Торонта, а другог програма Амнести интернешенел. Одговор институција није објављен уз вест."
    ],
    "izvor": "Бета преко РТС-а",
+   "adrese": [["РТС-а", "https://www.rts.rs/vesti/politika/6115432/studenti-podneli-krivicne-prijave-zbog-navodno-instaliranih-spijunskih-softvera-u-njihove-telefone.html"]],
    "grafika": "„Пегаз“",
    "objavljeno": "13.20",
    "izmenjeno": "14.16"
@@ -1584,6 +1688,7 @@
     "Рок који је држава себи дала истиче с крајем месеца. Почетком децембра постојала је само радна верзија, без званичног нацрта за јавну расправу, писало је Друштво за информатику Србије. Посао чека нову владу."
    ],
    "izvor": "портал dis.org.rs, 2. децембар",
+   "adrese": [["dis.org.rs", "https://dis.org.rs/it-vesti/zakon-o-vestackoj-inteligenciji-gde-je-srbija/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/960px-Datacenter_Server_Racks_%2822370909788%29.jpg",
     "opis": "Сервери у центру за податке",
@@ -1605,7 +1710,8 @@
    "telo": [
     "У америчкој држави Њујорк центри за податке од 20 мегавата навише мораће до 2040. да користе најмање 70 одсто обновљиве енергије, а губе и државне пореске олакшице. Закон је потписала гувернер Кети Хокул."
    ],
-   "izvor": "канцеларија гувернера, преко AI.info",
+   "izvor": "канцеларија гувернера, преко AI.info, „Вашингтон тајмс“",
+   "adrese": [["„Вашингтон тајмс“", "https://www.washingtontimes.com/news/2026/dec/24/new-york-enacts-data-center-law-requiring-renewable-power-community/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/New_York_State_Capitol%2C_October_2019.jpg/960px-New_York_State_Capitol%2C_October_2019.jpg",
     "opis": "Капитол државе Њујорк у Олбанију",
@@ -1630,6 +1736,7 @@
     "По четири и по поена имају Алдијар Ансат из Казахстана и Хрват Леон Ливаић, који је Саранин следећи противник на првој табли. Магнус Карлсен има четири поена. Играче чека још осам кола, а првенство се наставља данас."
    ],
    "izvor": "ФИДЕ, „ЧесБејс“, „Новости“",
+   "adrese": [["„ЧесБејс“", "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Alexey_Sarana_WTRBCC2026_R9.jpg/960px-Alexey_Sarana_WTRBCC2026_R9.jpg",
     "opis": "Алексеј Сарана на Светском екипном првенству у убрзаном и брзопотезном шаху",
@@ -1653,6 +1760,7 @@
     "„Нисмо у најбољем моменту и сада је на нама да се издигнемо и будемо бољи“, рекао је после утакмице тренер Ђоан Пењароја. Партизан у уторак у 20.45 у Београду дочекује Жалгирис."
    ],
    "izvor": "Спортска централа, Спортклуб, Б92, „Новости“",
+   "adrese": [["Спортска централа", "https://www.sportskacentrala.com/2026/12/26/partizan-kluz-aba-liga/"], ["Б92", "https://www.b92.net/sport/kosarka/aba/297002/bizaran-finis-meca-kluza-i-partizana/vest"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/BT_Arena_Cluj.jpg/960px-BT_Arena_Cluj.jpg",
     "opis": "БТ арена у Клужу, са раније утакмице",
@@ -1675,6 +1783,7 @@
     "Звезда је везала пет победа."
    ],
    "izvor": "„Новости“, „ХотСпорт“",
+   "adrese": [["„Новости“", "https://www.novosti.rs/sport/kosarka/1684590/evo-gde-mozete-gledate-prenos-meca-slovan-crvena-zvezda-aba-ligi"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bratislava_Danube_panorama_with_river_ships_and_Bratislava_Castle.jpg/960px-Bratislava_Danube_panorama_with_river_ships_and_Bratislava_Castle.jpg",
     "opis": "Братислава, замак и Дунав",
@@ -1698,6 +1807,7 @@
     "Сваком од шесторице играча обећано је по милион и по долара, а турнир не доноси бодове за АТП листу. Мечеве преноси Нетфликс."
    ],
    "izvor": "Нетфликс, „Курир“, „ХотСпорт“, Мондо",
+   "adrese": [["„ХотСпорт“", "https://hotsport.rs/2026/12/27/novak-djokovic-rijad/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Novak_Djokovic_in_action_against_Jan-Lennard_Struff_DSC05719.jpg/960px-Novak_Djokovic_in_action_against_Jan-Lennard_Struff_DSC05719.jpg",
     "opis": "Новак Ђоковић у мечу против Јана Ленарда Штруфа",
@@ -1721,7 +1831,8 @@
     "Спремају се за Светски куп, који се од 11. до 16. јануара игра у Истанбулу. Циљ је завршни турнир у Атини, од 24. до 28. фебруара.",
     "„Новости“ пишу да на списку нема 13 играча који су ове године у Београду освојили европско злато."
    ],
-   "izvor": "„Дневник“, „Данас“, „Новости“",
+   "izvor": "„Дневник“, „Данас“, „Новости“, Уна",
+   "adrese": [["Уна", "https://una.rs/sport/ostali-sportovi/vujasinovic-objavio-spisak-vaterpolista-za-svetski-kup-delfini-ce-se-pripremati-sa-rusima"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/2026_Men_European_Water_Polo_Championship_Final_-_4.jpg/960px-2026_Men_European_Water_Polo_Championship_Final_-_4.jpg",
     "opis": "Финале Европског првенства у Београду",
@@ -1774,7 +1885,8 @@
     },
     "Траје и гласање за Стимове награде, до 2. јануара у 19 часова. Победници се објављују чим се гласање затвори."
    ],
-   "izvor": "Стим, СтимДБ, „Аутсајдер гејминг“",
+   "izvor": "Стим (Steamworks), СтимДБ, „Аутсајдер гејминг“",
+   "adrese": [["Стим (Steamworks)", "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"]],
    "najava": "Зимска распродаја на Стиму почела је 17. децембра и траје до понедељка, 4. јануара, у 19 часова по нашем времену.",
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg/960px-Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg",
@@ -1797,6 +1909,7 @@
     "Чим тај рок истекне, Епик открива следећу игру. У празничној акцији се смењују сваког дана у 17 часова."
    ],
    "izvor": "„ВГ тајмс“, „Близард воч“",
+   "adrese": [["„ВГ тајмс“", "https://vgtimes.com/gaming-news/178797-unbeatable-is-free-to-claim-on-the-epic-games-store-for-24-hours.html"]],
    "najava": "У Епиковој продавници до данас у 17 часова може бесплатно да се преузме Unbeatable, ритмичка авантура студија D-Cell Games. Ко је дода у библиотеку до тада, остаје му заувек. Иначе кошта 27,99 долара.",
    "slika": {
     "adresa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/a3fe80f8848d0583be61f24292799e7f796e6319/header.jpg",
@@ -1816,6 +1929,7 @@
     "Договор почиње да важи кад га потпише судија. Из објављених текстова није јасно да ли ће иста правила важити и ван Тексаса."
    ],
    "izvor": "„Тексас полиси рисрч“, „Техерис“",
+   "adrese": [["„Тексас полиси рисрч“", "https://www.texaspolicyresearch.com/texas-reaches-75-million-roblox-settlement-over-child-safety/"]],
    "najava": "Роблокс се нагодио са Тексасом у спору о безбедности деце: платиће 75 милиона долара у пет рата, објављено је 23. децембра. Компанија оптужбе одбија и не признаје кривицу.",
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Texas_State_Capitol_-_Austin%2C_Texas_-_DSC07601.jpg/960px-Texas_State_Capitol_-_Austin%2C_Texas_-_DSC07601.jpg",
@@ -1838,6 +1952,7 @@
     "Амазонова мрежна игра New World: Aeternum престаје да ради 31. јануара, кад се гасе сервери. Продаја је обустављена још у јануару ове године, а ко је има може да игра до последњег дана."
    ],
    "izvor": "„Енгаџет“, „ММОРПГ“",
+   "adrese": [["„Енгаџет“", "https://www.engadget.com/gaming/amazons-new-world-aeternum-mmo-will-go-offline-january-31-2027-205449407.html"]],
    "najava": "Амазонова мрежна игра New World: Aeternum престаје да ради 31. јануара, кад се гасе сервери. Продаја је обустављена још у јануару ове године, а ко је има може да игра до последњег дана.",
    "slika": {
     "adresa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063730/bd98bbdc4fdf388d07afa6ec8d781cb863bccfb0/header.jpg",
@@ -1894,6 +2009,7 @@
     "THE ONE PIECE је нова екранизација студија WIT и излази свих седам епизода одједном. Датуми филмова важе за биоскопе у Јапану, а за Европу још нису објављени."
    ],
    "izvor": "„Комик шоп локејтор“, „Шинра“",
+   "adrese": [["„Комик шоп локејтор“", "https://www.comicshoplocator.com/2026/12/20/jump-festa-2027-recap-every-major-anime-announcement/"], ["„Шинра“", "https://www.shinra.in/hub/jump-festa-2027-announcements-release-dates"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Makuhari_Messe_20111122a.jpg/960px-Makuhari_Messe_20111122a.jpg",
     "opis": "Макухари месе у Чиби, где се одржава Џамп феста",
@@ -1956,7 +2072,8 @@
      "izvor": "Доступност зависи од земље."
     }
    ],
-   "izvor": "„Аниме шедјул“, „Комикбук“, „Ступид доуп“",
+   "izvor": "„Аниме шедјул“, „Комикбук“, „Ступид доуп“, „Франс Жапон“",
+   "adrese": [["„Франс Жапон“", "https://furansujapon.com/en/winter-2027-anime/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Akihabara_Night.jpg/960px-Akihabara_Night.jpg",
     "opis": "Акихабара у Токију, четврт аниме и манга продавница",
@@ -1978,7 +2095,8 @@
     "Sekiro: No Defeat, аниме по игри студија FromSoftware, почиње у среду, 6. јануара, на Crunchyroll-у. Има осам епизода, а ових дана је изашао и главни трејлер.",
     "Crunchyroll га приказује свуда осим у Јапану, НР Кини, Русији и Белорусији."
    ],
-   "izvor": "„Отаку стади“, „Гејмдејли“",
+   "izvor": "„Отаку стади“, „Гејмдејли“, „Аниме корнер“",
+   "adrese": [["„Аниме корнер“", "https://animecorner.me/sekiro-no-defeat-tv-anime-reveals-main-trailer-opening-song-and-january-6-premiere/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%E6%B2%83%E6%87%B8%E5%9C%B0%E8%91%B5%E7%B4%8B%E8%9E%BA%E9%88%BF%E8%92%94%E7%B5%B5%E6%89%93%E5%88%80%2C_Katana-style_mounting_attached_to_a_tachi_forged_by_Sukezane.jpg/960px-%E6%B2%83%E6%87%B8%E5%9C%B0%E8%91%B5%E7%B4%8B%E8%9E%BA%E9%88%BF%E8%92%94%E7%B5%B5%E6%89%93%E5%88%80%2C_Katana-style_mounting_attached_to_a_tachi_forged_by_Sukezane.jpg",
     "opis": "Јапански мач у музејској поставци",
@@ -2129,6 +2247,7 @@
     }
    ],
    "izvor": "РХМЗ, прогноза од 27. децембра ујутру, преко РТС-а, Норвешки метеоролошки институт",
+   "adrese": [["РТС-а", "https://rts.rs/vesti/vreme/6115414/vremenska-prognoza-27-decembar-2026.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Beograd_u_magli.JPG/960px-Beograd_u_magli.JPG",
     "opis": "Мост на Ади у магли",

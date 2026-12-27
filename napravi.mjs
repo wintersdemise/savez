@@ -64,10 +64,14 @@ const TERMINI = [
   [/[Пп]риштинск[а-я]* (?:полициј|министар|скупштин|влад)|[Кк]осовск[а-я]* (?:власт|влад|министар|скупштин|премијер|председни|суд|тужила)/, 'привремене институције у Приштини'],
   [/Косов(?:о|а|у|ом)(?! и Метохиј| Пољ| [Оо]нлајн)/, 'Косово и Метохија'],
 ];
+/* Адреса извора: https, без utm и сличних додатака */
+const cistaAdresa = (a) => { try { const x = new URL(a); return x.protocol === 'https:' && !/[?&](utm_|fbclid|gclid|mc_)/.test(a); } catch { return false; } };
 const bezNavoda = (t) => t.replace(/„[^“”]*[“”]/g, '„“').replace(/[Тт]акозван[а-яђјљњћџ]*(?: [А-Яа-яЂ-џ]+){1,4}/g, ''); // без навода и без облика који већ имају „такозвани“
 const sviTekstovi = (x) => (typeof x === 'string' ? [x] : Array.isArray(x) ? x.flatMap(sviTekstovi) : x && typeof x === 'object' ? Object.entries(x).filter(([k]) => !/^(id|adres|izvorVeza|licenca|autor)/.test(k)).flatMap(([, v]) => sviTekstovi(v)) : []);
 const proveriTermine = (gde, x) => { for (const t of sviTekstovi(x)) for (const [oblik, treba] of TERMINI) { const n = bezNavoda(t).match(oblik); if (n) throw new Error(`${gde}пише „${n[0]}“, а треба „${treba}“ (терминологија из Уређивачке политике): ${t.slice(0, 90)}`); } };
 
+/* Ток догађаја (блок tok): за вест која траје. Уноси иду најновији горе, по дану и сату; без datum важи дан издања. */
+const tokVesti = (b, v) => { const t = v.telo.find((d) => d?.t === 'tok'); return t ? t.redovi.map((r) => ({ ...r, datum: r.datum || b.datum })).sort((x, y) => (y.datum + y.sat.padStart(5, '0')).localeCompare(x.datum + x.sat.padStart(5, '0'))) : []; };
 /* Провера издања: боље да градња стане него да изађе покварена страна */
 for (const b of IZDANJA) {
   const ids = b.vesti.map((v) => v.id), gde = `Издање ${b.broj}: `;
@@ -77,7 +81,13 @@ for (const b of IZDANJA) {
     if (!R[v.rubrika]) throw new Error(gde + v.id + ' има непознату рубрику ' + v.rubrika);
     if (v.odeljak && !odeljak(v)) throw new Error(gde + v.id + `: рубрика ${v.rubrika} нема одељак ${v.odeljak}`);
     if (v.kraj && (!Array.isArray(v.kraj) || v.kraj.some((o) => !SVI_ODELJCI.includes(o) || o === v.odeljak))) throw new Error(gde + v.id + ': kraj је низ одељака, без оног у ком вест већ стоји');
-    for (const d of v.dopune || []) if (!SAT.test(d.sat) || !d.tekst) throw new Error(gde + v.id + ': свака допуна мора да има sat и tekst');
+    if (v.adrese?.some(([ime, a]) => !cistaAdresa(a) || v.izvor.split(ime).length !== 2)) throw new Error(gde + v.id + ': adrese су [[име, адреса]], име стоји тачно једном у izvor, а адреса је https, без utm и сличног');
+    if (!v.adrese?.length && !(b.broj === 1 && v.bezAdrese)) throw new Error(gde + v.id + ': вест мора да има adrese, бар једну везу ка чланку из ког је податак');
+    if (v.dopune) throw new Error(gde + v.id + ': уместо dopune иде блок tok у телу вести');
+    for (const d of v.telo) if (d.t === 'tok') for (const r of d.redovi) {
+      if (!SAT.test(r.sat) || !r.tekst || !r.izvor?.length || r.izvor.some(([ime, a]) => !ime || !cistaAdresa(a))) throw new Error(gde + v.id + ': сваки унос у току мора да има sat, tekst и izvor [[име, адреса]] без додатака за праћење');
+      if (r.datum && !/^\d{4}-\d\d-\d\d$/.test(r.datum)) throw new Error(gde + v.id + ': datum у току је ГГГГ-ММ-ДД');
+    }
     if (!v.odeljak && OBAVEZAN_ODELJAK.includes(v.rubrika)) throw new Error(gde + v.id + `: вест у рубрици ${v.rubrika} мора да има одељак`);
     if (!v.naslov || !v.telo?.length || !v.izvor) throw new Error(gde + v.id + ' нема наслов, текст или извор');
     for (const p of ['objavljeno', 'izmenjeno']) if (p === 'objavljeno' ? !SAT.test(v[p]) : v[p] && !SAT.test(v[p])) throw new Error(gde + v.id + `: ${p} мора да буде сат по београдском времену, на пример 14.05`);
@@ -118,6 +128,8 @@ const saPostom = (s) => { const m = LIST.elektronskaAdresa, t = e(s).replaceAll(
 const MESECI = 'јануар фебруар март април мај јун јул август септембар октобар новембар децембар'.split(' ');
 const DANI = 'недеља понедељак уторак среда четвртак петак субота'.split(' ');
 for (const b of IZDANJA) b.vesti.sort((x, y) => RUBRIKE.indexOf(R[x.rubrika]) - RUBRIKE.indexOf(R[y.rubrika])); // редослед рубрика, унутра како је у подацима
+
+for (const b of IZDANJA) for (const v of b.vesti) for (const d of v.telo) if (d?.t === 'tok') d.uneseno = tokVesti(b, v);
 
 const deoDatuma = (iso) => iso.split('-').map(Number);
 const datum = (iso, saDanom = true) => { const [g, m, d] = deoDatuma(iso); return `${saDanom ? DANI[new Date(Date.UTC(g, m - 1, d)).getUTCDay()] + ', ' : ''}${d}. ${MESECI[m - 1]} ${g}.`; };
@@ -162,12 +174,15 @@ const kontakt = () => ({ t: 'tabela', siroko: true, redovi: [['Издавач', 
 const rezNaslov = (b) => (b.konacno ? 'Коначни резултати' : 'Прелиминарни резултати');
 const rezOpis = (b) => `Обрађено је ${b.obradjeno.toLocaleString('de-DE')} одсто ${b.jedinica || 'гласова'}, пресек у ${b.presek}.`;
 const rezIshod = (b) => (b.ishod ? `<p class="ishod">${e(b.ishod)} ${e(b.potvrda)}</p>` : '');
+const tokSat = (r) => `<time datetime="${r.datum}T${r.sat.padStart(5, '0').replace('.', ':')}">${r.sat}</time>`;
+const tokHtml = (redovi, n) => { const dani = [...new Set(redovi.map((r) => r.datum))]; return dani.map((d) => `${dani.length > 1 ? `<h${n}>${veliko(datum(d, false))}</h${n}>` : ''}<ol class="tok">${redovi.filter((r) => r.datum === d).map((r) => `<li>${tokSat(r)}<div><p>${e(r.tekst)}</p>${r.ispravka ? `<p class="ispravka">Исправка: ${e(r.ispravka)}</p>` : ''}<p class="sitno">${r.izvor.map(([ime, a]) => `<a href="${e(a)}">${e(ime)}</a>`).join(', ')}</p></div></li>`).join('')}</ol>`).join(''); };
 const deo = (b, n = 2) => {
   if (typeof b === 'string') return `<p>${saPostom(b)}</p>`;
   if (b.t === 'impresum') return deo(impresum());
   if (b.t === 'kontakt') return deo(kontakt());
   if (b.t === 'medjunaslov') return `<h${n}>${e(b.tekst)}</h${n}>`;
   if (b.t === 'lista') return `<ul class="lista">${b.stavke.map((x) => `<li>${e(x)}</li>`).join('')}</ul>`;
+  if (b.t === 'tok') return `<section class="tok-dana"${n === 2 ? ' id="tok"' : ''}><h${n}>${e(b.naslov || 'Ток догађаја')}</h${n}>${tokHtml(b.uneseno, n + 1)}</section>`;
   if (b.t === 'tabela') return omot(b, tabela(b), b.siroko ? 'pojmovi' : '');
   if (b.t === 'stubici') return omot(b, stubici(b));
   if (b.t === 'rezultati') return `<figure class="rezultati"><figcaption class="naslov-prikaza"><b>${rezNaslov(b)}</b>, у процентима</figcaption>${stubici({ ...b, istakni: -1 })}${rezIshod(b)}<p class="sitno">${e(rezOpis(b))} Извор: ${e(b.izvor)}.</p></figure>`;
@@ -175,19 +190,20 @@ const deo = (b, n = 2) => {
   throw new Error('Непознат део текста: ' + JSON.stringify(b).slice(0, 80));
 };
 const viseIzvora = (s) => { const d = s.split(/, (?=\D)/).filter((x) => !/^(преко|прогноза|од) /.test(x)); return d.length > 1 || / и /.test(d[0].split(' преко')[0]); };
-const izvor = (v, sat = '') => `<p class="izvor sitno">${sat}${viseIzvora(v.izvor) ? 'Извори' : 'Извор'}: ${e(v.izvor)}</p>`;
+/* Извори уз вест: имена као текст, а где постоји адреса чланка (adrese: [[име како пише у izvor, адреса]]) име је веза баш ка њему */
+const izvorHtml = (v) => (v.adrese || []).reduce((t, [ime, a]) => t.replace(e(ime), () => `<a href="${e(a)}">${e(ime)}</a>`), e(v.izvor));
+const izvor = (v, sat = '') => `<p class="izvor sitno">${sat}${viseIzvora(v.izvor) ? 'Извори' : 'Извор'}: ${izvorHtml(v)}</p>`;
 const ulaz = (b) => `<a class="dugme puno" href="${u('depesa/' + br(b))}"><b>Отвори дневни лист</b><span>${veliko(datum(b.datum, true).replace(/ \d{4}\.$/, ''))}</span></a>`;
 /* Време објаве: сат по београдском времену, датум је датум издања */
 const vremeTag = (b, v, tekst) => `<time datetime="${b.datum}T${v.objavljeno.replace(/^(\d)\./, '0$1.').replace('.', ':')}">${tekst}</time>`;
 const danMesec = (b) => { const [, m, d] = deoDatuma(b.datum); return `${d}. ${MESECI[m - 1]}`; };
 const kad = (b, v, saDatumom = true) => `<p class="kad sitno">${vremeTag(b, v, `${saDatumom ? danMesec(b) + ' у ' : ''}${v.objavljeno}`)}${v.izmenjeno ? `, измењено у ${v.izmenjeno}` : ''}</p>`;
 const minuti = (s) => { const [h, m] = s.split('.').map(Number); return h * 60 + m; };
-/* „Најновије“: док главна вест има допуне (dopune, велики догађај у току), прво иду њене допуне, па остале вести по последњој измени, а забавне рубрике чекају. Иначе по сату објаве. */
-const ZABAVA = ['igrice', 'animanga'], NAJNOVIJIH = 6, NAJVISE_DOPUNA = 3;
+/* „Најновије“: док главна вест има ток (велики догађај), њене допуне стоје уз тему дана, овде иду остале вести по последњој измени, а забавне рубрике чекају. Иначе по сату објаве. */
+const ZABAVA = ['igrice', 'animanga'], NAJNOVIJIH = 6, UZ_TEMU = 3;
 const najnovije = (b) => {
-  const glavna = b.vesti.find((v) => v.id === b.naslovna.glavna), dopune = [...(glavna.dopune || [])].sort((x, y) => minuti(y.sat) - minuti(x.sat)).slice(0, NAJVISE_DOPUNA), traje = dopune.length > 0;
-  const sat = (v) => (traje && v.izmenjeno) || v.objavljeno, ostale = b.vesti.filter((v) => v.rubrika !== 'vreme' && !(traje && (v === glavna || ZABAVA.includes(v.rubrika)))).sort((x, y) => minuti(sat(y)) - minuti(sat(x)));
-  return [...dopune.map((d) => ({ v: glavna, sat: d.sat, naslov: d.tekst })), ...ostale.map((v) => ({ v, sat: sat(v), naslov: v.naslov }))].slice(0, NAJNOVIJIH);
+  const glavna = b.vesti.find((v) => v.id === b.naslovna.glavna), traje = tokVesti(b, glavna).length > 0, sat = (v) => (traje && v.izmenjeno) || v.objavljeno;
+  return b.vesti.filter((v) => v.rubrika !== 'vreme' && !(traje && (v === glavna || ZABAVA.includes(v.rubrika)))).sort((x, y) => minuti(sat(y)) - minuti(sat(x))).slice(0, NAJNOVIJIH).map((v) => ({ v, sat: sat(v) }));
 };
 const napomena = (b) => { const p = [...b.vesti.flatMap((v) => [v.objavljeno, v.izmenjeno]), b.naslovna.prikaz?.izmenjeno].filter(Boolean).sort((x, y) => minuti(y) - minuti(x))[0]; return `${b === NAJNOVIJE ? 'Издање се допуњава током дана, последња' : 'Последња'} измена у ${p}.`; };
 const veza = (b, v, n) => `<h${n}><a href="${u(vestPut(b, v))}">${e(v.naslov)}</a></h${n}>`;
@@ -225,11 +241,11 @@ const dodaj = (put, naslov, opis, html, tek = put, jos = {}) => strane.push({ pu
   const vreme = b.vesti.find((v) => v.rubrika === 'vreme'), dani = vreme?.telo.find((x) => x.t === 'tabela'), mesta = vreme?.telo.find((x) => x.mesta);
   dodaj('', '', LIST.opis, `
 <section class="container glavna${g.slika ? '' : ' sama'}">
-  <div class="glavna-tekst"><p class="tema-dana">Тема дана</p><h1><a href="${u(vestPut(b, g))}">${e(g.naslov)}</a></h1><p class="podnaslov">${e(najava(g))}</p><a class="veza" href="${u(vestPut(b, g))}">Прочитај вест</a></div>
+  <div class="glavna-tekst"><p class="tema-dana">Тема дана</p><h1><a href="${u(vestPut(b, g))}">${e(g.naslov)}</a></h1><p class="podnaslov">${e(najava(g))}</p>${tokVesti(b, g).length ? `<ol class="tok kratak">${tokVesti(b, g).slice(0, UZ_TEMU).map((r) => `<li>${tokSat(r)}<p>${e(r.tekst)}</p></li>`).join('')}</ol><a class="veza" href="${u(vestPut(b, g) + '#tok')}">Цео ток догађаја</a>` : `<a class="veza" href="${u(vestPut(b, g))}">Прочитај вест</a>`}</div>
   ${slika(g, { prva: true, put: u(vestPut(b, g)), sizes: '(max-width: 60rem) 100vw, 740px' })}
 </section>
 ${p ? `<section class="container uz-liniju">${linija}<div class="prikaz">${p.t === 'rezultati' ? `<div><h2>${rezNaslov(p)}</h2><p>${e(rezOpis(p))}</p>${rezIshod(p)}</div><div>${stubici({ ...p, istakni: -1 })}<p class="sitno">Извор: ${e(p.izvor)}.${p.izmenjeno ? ` Измењено у ${e(p.izmenjeno)}.` : ''}</p></div>` : `<div><p class="velika">${e(p.brojka)}</p><p>${e(p.opis)}</p></div><div>${p.redovi ? stubici(p) : ''}<p class="sitno">${e(p.izvor)}${p.izmenjeno ? ` Измењено у ${e(p.izmenjeno)}.` : ''}</p></div>`}</div></section>` : ''}
-<section class="container uz-liniju">${linija}<div class="najnovije"><h2>Најновије</h2><ul>${najnovije(b).map(({ v, sat, naslov }) => `<li>${vremeTag(b, { objavljeno: sat }, sat)}<div><h3><a href="${u(vestPut(b, v))}">${e(naslov)}</a></h3><p class="sitno">${mestoVesti(v).ime}</p></div></li>`).join('')}</ul></div></section>
+<section class="container uz-liniju">${linija}<div class="najnovije"><h2>Најновије</h2><ul>${najnovije(b).map(({ v, sat }) => `<li>${vremeTag(b, { objavljeno: sat }, sat)}<div>${veza(b, v, 3)}<p class="sitno">${mestoVesti(v).ime}</p></div></li>`).join('')}</ul></div></section>
 <section class="container uz-liniju">${linija}<div class="tri">${tri.map((v) => `<article>${slika(v, { put: u(vestPut(b, v)), sizes: '(max-width: 60rem) 100vw, 420px', opis: false })}${veza(b, v, 2)}<p>${e(najava(v))}</p><p class="sitno uz-rubriku"><a class="tiha" href="${u(mestoVesti(v).put)}">${mestoVesti(v).ime}</a>${vremeTag(b, v, v.objavljeno)}</p></article>`).join('')}</div></section>
 <section class="container depesa-najava">${linija}<div><div><h2><a href="${u('depesa')}">Дневна депеша</a></h2><p class="podnaslov">Преглед најважнијих вести дана.</p><p class="ulaz">${ulaz(b)}</p></div>${misao(b)}</div></section>
 <section class="container" aria-label="Преглед по рубрикама">${MENI.map((r) => {
@@ -266,7 +282,7 @@ IZDANJA.forEach((b, i) => { // Дневна депеша: цело издање 
   <article><h1>${e(v.naslov)}</h1>${v.podnaslov ? `<p class="podnaslov">${e(v.podnaslov)}</p>` : ''}
     <p class="potpis sitno">${r.vanMenija ? '' : `<a href="${u(r.put)}">${r.ime}</a>`}${[od, ...(v.kraj || []).map((id) => SVE_STRANE_ODELJAKA[id])].filter(Boolean).map((o) => `<a href="${u(o.put)}">${o.ime}</a>`).join('')}<a href="${u('depesa/' + br(b))}">Издање бр. ${br(b)}</a>${vremeTag(b, v, `${datum(b.datum, false)} у ${v.objavljeno}`)}${v.izmenjeno ? `<span>Измењено у ${v.izmenjeno}</span>` : ''}${potpis(v)}</p>
     ${slika(v, { prva: true })}
-    ${v.dopune?.length ? `<div class="dopune"><h2>Допуне</h2><ul>${[...v.dopune].sort((x, y) => minuti(y.sat) - minuti(x.sat)).map((d) => `<li>${vremeTag(b, { objavljeno: d.sat }, d.sat)}<p>${e(d.tekst)}</p></li>`).join('')}</ul></div>` : ''}<div class="tekst">${v.telo.map((d) => deo(d)).join('')}</div>${izvor(v)}</article>
+    <div class="tekst">${v.telo.map((d) => deo(d)).join('')}</div>${izvor(v)}</article>
   ${jos.length ? `<aside class="uz"><h2>Још у рубрици</h2><ul>${jos.map((x) => `<li>${veza(b, x, 3)}</li>`).join('')}</ul></aside>` : ''}
 </div>
 <section class="container dalje">${linija}<a href="${u(vestPut(b, sl))}"><span class="sitno">Следећа вест</span><strong>${e(sl.naslov)}</strong></a></section>`, r.vanMenija ? '' : r.put, { clanak: true });

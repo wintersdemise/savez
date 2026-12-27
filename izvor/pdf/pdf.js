@@ -50,6 +50,12 @@
       if (typeof d === 'string') return pasus(d, { uz: i === svi.length - 1 ? 24 : 0 });
       const naslov = (rezerva) => { if (d.naslov) { treba(18 + rezerva); y += 3; pasus(d.naslov, { f: 'srednje', v: 9.4, posle: 3 }); } };
       const izvor = () => { if (d.izvor) pasus(d.izvor, { v: 7.6, boja: SIVO, posle: 7 }); else y += 5; };
+      if (d.t === 'tok') {
+        treba(42); y += 3; pasus(d.naslov || 'Ток догађаја', { f: 'naslov', v: 10.6, k: 1.2, posle: 3 });
+        const vise = new Set(d.uneseno.map((r) => r.datum)).size > 1;
+        d.uneseno.forEach((r) => { const t = `${r.tekst}${/[.!?]$/.test(r.tekst) ? '' : '.'}${r.ispravka ? ` Исправка: ${r.ispravka}` : ''}`; treba(24); red(r.sat, X(), y + 8.6, 'srednje', 8.6, BORDO); pasus(`${vise ? datum(r.datum).split(', ')[1].replace(/ \d{4}\.$/, '') + ': ' : ''}${t}`, { dx: 34, posle: 3 }); });
+        y += 4; return;
+      }
       if (d.t === 'medjunaslov') { treba(42); y += 3; return pasus(d.tekst, { f: 'naslov', v: 10.6, k: 1.2, posle: 2 }); }
       if (d.t === 'lista') return d.stavke.forEach((x) => { treba(14); crta(X(), y + 6.5, 6, BORDO, 1.2); pasus(x, { dx: 12, posle: 2 }); });
       if (d.t === 'stubici') {
