@@ -74,7 +74,11 @@ main > .glavna { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 
 /* Фотографије */
 .slika { margin: 0; }
 .slika img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--color-paper-2); }
-.slika a:has(img) { display: block; }
+.slika > a { display: block; text-decoration: none; }
+.grafika { display: none; container-type: inline-size; aspect-ratio: 3 / 2; background: var(--color-field); color: var(--color-field-ink); }
+.bez .grafika { display: grid; place-content: center; justify-items: center; text-align: center; } .bez img, .bez figcaption { display: none; }
+.grafika b { font-family: var(--font-display); font-weight: var(--display-weight); font-size: 38cqi; line-height: 1; letter-spacing: -0.04em; } .grafika.srednja b { font-size: 17cqi; } .grafika.duga b { font-size: 12cqi; letter-spacing: -0.02em; }
+.grafika span { margin-top: 3cqi; font-size: max(0.8125rem, 3.4cqi); }
 .slika figcaption { margin-top: var(--space-xs); font-size: 0.8125rem; line-height: 1.4; color: var(--color-muted); }
 .slika figcaption a { text-decoration-color: var(--color-rule); } .slika figcaption a:hover { color: var(--color-accent); }
 .tri .slika { margin-bottom: var(--space-md); }
@@ -277,7 +281,8 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
 .podnozje a:active, .puno:active { color: var(--color-field-ink); opacity: 0.78; }
 
 @media (min-width: 60.01rem) and (max-width: 75rem) { .prvenstva { column-gap: var(--space-xl); } .liga + .liga::before { left: calc(var(--space-xl) / -2); } }
-@media (min-width: 60.01rem) and (max-width: 70rem) { .traka nav a { font-size: var(--text-sm); } .traka nav ul { column-gap: var(--space-sm); } }
+@media (min-width: 60.01rem) and (max-width: 64rem) { .traka nav a { font-size: 0.875rem; } .traka nav ul { column-gap: var(--space-xs); } }
+@media (min-width: 64.01rem) and (max-width: 73rem) { .traka nav a { font-size: var(--text-sm); } .traka nav ul { column-gap: var(--space-sm); } }
 @media (min-width: 60.01rem) { .js .sadrzaj li:not(.sada) > ol { display: none; } }
 @media (max-width: 60rem) {
   .glava, [data-strana="naslovna"] .glava { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto; align-items: center; column-gap: var(--space-lg); padding-block: var(--space-md); }
@@ -328,6 +333,6 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
   .slozi thead { display: none; } .slozi tr { display: block; padding-block: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule); }
   .slozi th, .slozi td { display: block; border: 0; padding: var(--space-3xs) 0; } .slozi td::before { content: attr(data-l) ": "; color: var(--color-muted); }
 }
-@media (max-width: 24rem) { .traka nav ul { grid-template-columns: max-content minmax(0, 1fr); column-gap: var(--space-md); } .traka nav a { font-size: var(--text-sm); } }
+@media (max-width: 30rem) { .traka nav ul { grid-template-columns: max-content minmax(0, 1fr); column-gap: var(--space-md); } .traka nav a { font-size: var(--text-sm); } }
 @media (max-width: 21rem) { .traka nav ul { column-gap: var(--space-xs); letter-spacing: -0.01em; } .traka nav a { font-size: 0.875rem; } }
 @media (max-width: 22rem) { .dani { grid-template-columns: minmax(0, 1fr); } .dani li { padding-inline: 0; border-left: 0; } }

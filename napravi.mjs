@@ -16,7 +16,7 @@ const NAJNOVIJE = IZDANJA[0], IZDANJA_U_RUBRICI = 7;
 const RUBRIKE = [
   ['srbija', 'Србија', 'Домаћа политика, институције и друштво.'], ['kim', 'Косово и Метохија', '', 'kosovo-i-metohija'], ['region', 'Регион', 'Земље у окружењу.'],
   ['svet', 'Свет', 'Међународни догађаји.'], ['ekonomija', 'Економија', 'Привреда, тржиште и финансије.'], ['bezbednost', 'Безбедност', 'Одбрана и геополитика.'],
-  ['tehnologija', 'Технологија', 'ИТ, наука и вештачка интелигенција.'], ['sport', 'Спорт', 'Домаћи и светски спорт.'], ['analize', 'Анализе', 'Детаљнији прегледи и политички коментари, одвојени од вести.'],
+  ['tehnologija', 'Технологија', 'ИТ, наука и вештачка интелигенција.'], ['sport', 'Спорт', 'Домаћи и светски спорт.'], ['igrice', 'Игрице', 'Видео-игре, распродаје и најаве.'], ['analize', 'Анализе', 'Детаљнији прегледи и политички коментари, одвојени од вести.'],
   ['vreme', 'Време', '', '', true],
 ].map(([id, ime, opis, put, vanMenija]) => ({ id, ime, opis, put: put || id, vanMenija }));
 const R = Object.fromEntries(RUBRIKE.map((r) => [r.id, r]));
@@ -33,7 +33,7 @@ for (const b of IZDANJA) {
   }
   for (const { id, slika: s } of b.vesti) if (s) {
     if (!s.opis || !s.autor || !s.licenca || !s.izvorVeza || !s.licencaVeza) throw new Error(gde + id + ': слика мора да има опис, аутора, лиценцу и везе');
-    for (const n of ['', '-m']) if (!fs.existsSync(path.join(K, 'izvor/slike', s.datoteka + n + '.jpg'))) throw new Error(gde + id + ': нема датотеке ' + s.datoteka + n + '.jpg');
+    if (!/^https:\/\/(thumb|upload)\.wikimedia\.org\/wikipedia\/commons\//.test(s.adresa) || !s.izvorVeza.startsWith('https://commons.wikimedia.org/wiki/File:')) throw new Error(gde + id + ': слика сме да буде само са Викимедијине оставе');
   }
   for (const l of b.prvenstva || []) {
     if (!l.id || !l.naziv || !l.stanje || !l.izvor || !l.presek) throw new Error(gde + 'првенство мора да има id, назив, стање, извор и пресек');
@@ -93,10 +93,14 @@ const viseIzvora = (s) => { const d = s.split(/, (?=\D)/).filter((x) => !/^(пр
 const izvor = (v) => `<p class="izvor sitno">${viseIzvora(v.izvor) ? 'Извори' : 'Извор'}: ${e(v.izvor)}</p>`;
 const ulaz = (b) => `<a class="dugme puno" href="${u('depesa/' + br(b))}"><b>Отвори дневни лист</b><span>${veliko(datum(b.datum, true).replace(/ \d{4}\.$/, ''))}</span></a>`;
 const veza = (b, v, n) => `<h${n}><a href="${u(vestPut(b, v))}">${e(v.naslov)}</a></h${n}>`;
-/* Фотографија: аутор и лиценца стоје испод сваке, а ко није са самог догађаја носи ознаку архивске */
-const slika = (v, { sizes, prva, put, opis } = {}) => { const s = v.slika; if (!s) return '';
-  const img = `<img src="%%slike/${s.datoteka}.jpg" srcset="%%slike/${s.datoteka}-m.jpg 640w, %%slike/${s.datoteka}.jpg ${s.sirina}w" sizes="${sizes || '(max-width: 60rem) 100vw, 55vw'}" width="${s.sirina}" height="${Math.round(s.sirina / 1.5)}" alt="${put ? '' : e(s.opis)}"${prva ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
-  return `<figure class="slika">${put ? `<a href="${put}" tabindex="-1" aria-hidden="true">${img}</a>` : img}<figcaption>${opis === false ? '' : `${e(s.opis)}, `}${s.arhivska ? `${opis === false ? 'Архивска' : 'архивска'} фотографија, ` : ''}${e(s.snimljeno)}. <a href="${e(s.izvorVeza)}">Фото: ${e(s.autor)}</a>, <a href="${e(s.licencaVeza)}">${e(s.licenca)}</a></figcaption></figure>`; };
+/* Фотографије се не чувају у репоу: адреса води на Викимедијину оставу. Ако се слика не учита, на њено место долази графика у боји листа.
+   Аутор и лиценца стоје испод сваке, а ко није са самог догађаја носи ознаку архивске */
+const grafika = (v) => { const t = v.grafika || R[v.rubrika].ime; return `<div class="grafika${t.length > 8 ? ' duga' : t.length > 3 ? ' srednja' : ''}" aria-hidden="true"><b>${e(t)}</b>${v.grafika ? `<span>${R[v.rubrika].ime}</span>` : ''}</div>`; };
+const slika = (v, { sizes, prva, put, opis } = {}) => { const s = v.slika, uVezu = (x) => (put ? `<a href="${put}" tabindex="-1" aria-hidden="true">${x}</a>` : x);
+  if (!s) return `<figure class="slika bez">${uVezu(grafika(v))}</figure>`;
+  const mala = s.adresa.includes('/960px-') ? ` srcset="${e(s.adresa.replace('/960px-', '/500px-'))} 500w, ${e(s.adresa)} 960w" sizes="${sizes || '(max-width: 60rem) 100vw, 55vw'}"` : '';
+  const img = `<img src="${e(s.adresa)}"${mala} width="960" height="640" alt="${put ? '' : e(s.opis)}"${s.polozaj ? ` style="object-position: ${e(s.polozaj)}"` : ''}${prva ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async" onerror="this.closest('figure').classList.add('bez')">`;
+  return `<figure class="slika">${uVezu(img + grafika({ rubrika: v.rubrika }))}<figcaption>${opis === false ? '' : `${e(s.opis)}, `}${s.arhivska ? `${opis === false ? 'Архивска' : 'архивска'} фотографија, ` : ''}${e(s.snimljeno)}. <a href="${e(s.izvorVeza)}">Фото: ${e(s.autor)}</a>, <a href="${e(s.licencaVeza)}">${e(s.licenca)}</a></figcaption></figure>`; };
 const linija = '<hr class="dupla">';
 const misao = (b) => { const m = b.misao; if (!m) return ''; const [, mes, d] = deoDatuma(b.datum);
   return `<figure class="misao"><figcaption><span class="tema-dana">Мисао дана</span><time datetime="${b.datum}">${d}. ${MESECI[mes - 1]}</time></figcaption><blockquote>„${e(m.citat)}“</blockquote><p>${e(m.autor)}<br><cite>${e(m.delo)}</cite>${m.prevod ? `, превод: ${e(m.prevod)}` : ''}</p></figure>`; };
