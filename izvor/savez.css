@@ -146,13 +146,19 @@ main > section.traka-vreme { padding-top: var(--space-2xl); }
 .dani b { display: block; font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-section); line-height: 1.1; letter-spacing: var(--tracking-display); white-space: nowrap; }
 .dani .sitno { margin-top: var(--space-xs); }
 
-/* Курс евра и православни календар */
+/* Курсна листа и православни календар */
 .uz-dan { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); margin-top: var(--space-xl); }
 .traka-vreme .uz-dan { padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
 .traka-vreme .uz-dan h2, .grupa .uz-dan h3 { font-family: var(--font-body); font-size: var(--text-md); font-weight: 500; letter-spacing: 0; line-height: 1.4; }
 .uz-dan p { margin-top: var(--space-xs); max-width: 46ch; }
 .uz-dan .vece { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-section); line-height: 1.1; letter-spacing: var(--tracking-display); }
 .uz-dan.sam .vece { font-size: var(--text-display-s); }
+.kursevi { margin-block: var(--space-md); } .uz-dan.sam .kursevi { margin-block: 0; font-size: var(--text-read); }
+.kursevi :is(th, td) { padding: 7px 0; white-space: normal; } .uz-dan.sam .kursevi :is(th, td) { padding-block: var(--space-sm); }
+.kursevi thead th { border-top: 0; font-weight: 400; font-size: var(--text-sm); color: var(--color-muted); }
+.kursevi span { font-weight: 400; font-size: var(--text-sm); color: var(--color-muted); }
+.kursevi :is(th, td):nth-child(n + 2) { width: 1%; padding-left: var(--space-md); text-align: right; white-space: nowrap; }
+.kursevi td:last-child { font-weight: 500; }
 .uz-dan .vece span { font-size: 0.5em; letter-spacing: 0; } .uz-dan .crveno { width: fit-content; color: var(--color-accent); box-shadow: 0 3px 0 var(--color-hover); }
 
 /* Врх стране */
@@ -304,7 +310,7 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
 .puno:active { color: var(--color-field-ink); opacity: 0.78; }
 
 @media (min-width: 60.01rem) and (max-width: 75rem) { .prvenstva { column-gap: var(--space-xl); } .liga + .liga::before { left: calc(var(--space-xl) / -2); } }
-@media (min-width: 72.01rem) and (max-width: 84rem) { .traka nav a { font-size: var(--text-sm); } .traka nav ul { column-gap: var(--space-sm); } .pomocni { gap: var(--space-md); } }
+@media (min-width: 72.01rem) and (max-width: 84rem) { .traka nav a { font-size: var(--text-sm); } .traka nav ul { column-gap: var(--space-sm); } .pomocni { gap: clamp(12px, 3.3vw - 26px, 24px); } }
 @media (max-width: 72rem) { /* Дванаест рубрика стаје у један ред тек изнад ове ширине, дотле је мени */
   .pomocni a { display: none; }
   .pomocni { gap: var(--space-md); }

@@ -125,10 +125,11 @@
       });
     }
     if (b.uzDan) {
-      rubrika('Курс и календар', 90);
+      rubrika('Курсна листа и календар', 90);
       b.uzDan.forEach((d, i) => {
         treba(80); if (i) { crta(X(), y, SIR); y += 8; }
         pasus(d.ime, { f: 'srednje', v: 8.6, boja: BORDO, posle: 1 }); pasus(d.veliko + (d.jedinica ? ` ${d.jedinica}` : ''), { f: 'naslov', v: 15, k: 1.12, posle: 4 });
+        if (d.valute) deo({ t: 'tabela', redovi: [['', 'Јединица', 'Динара'], ...d.valute.slice(1).map(([ime, , j, x]) => [ime, j, x])] });
         d.redovi.forEach((t) => pasus(t, { posle: 3 })); pasus(`${viseIzvora(d.izvor) ? 'Извори' : 'Извор'}: ${d.izvor}.`, { v: 7.6, boja: SIVO, posle: 6 });
       });
     }
