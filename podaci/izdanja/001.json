@@ -10,18 +10,18 @@
    "baric"
   ],
   "prikaz": {
-   "brojka": "19,25%",
-   "opis": "бирача гласало је до 14 часова, без Косова и Метохије",
+   "brojka": "30,17%",
+   "opis": "бирача гласало је до 18 часова, без Косова и Метохије",
    "naslov": "",
    "istakni": 0,
-   "najvise": 46.53,
+   "najvise": 64.89,
    "redovi": [
-    ["Данас", 19.25],
-    ["Председнички, 2022.", 31.56],
-    ["Парламентарни, октобар 2026.", 46.53]
+    ["Данас", 30.17],
+    ["Председнички, 2022.", 50.82],
+    ["Парламентарни, октобар 2026.", 64.89]
    ],
-   "izvor": "Све до 14 часова. Извор: РИК и РЗС.",
-   "izmenjeno": "15.15"
+   "izvor": "Све до 18 часова. Извор: РИК и РЗС.",
+   "izmenjeno": "19.54"
   }
  },
  "misao": {
@@ -281,35 +281,35 @@
    "id": "izbori",
    "rubrika": "srbija",
    "naslov": "Србија данас бира председника",
-   "podnaslov": "Биралишта су отворена до 20 часова. До 14 часова гласало је 19,25 одсто уписаних бирача.",
+   "podnaslov": "Биралишта се затварају у 20 часова. До 18 часова гласало је 30,17 одсто уписаних бирача.",
    "telo": [
     "Гласање је почело у 7 часова. На листићу су тројица кандидата, редом који је одредио жреб: Богољуб Карић, Ивица Дачић и Радомир Саичић. Уписано је 6.448.150 бирача, а гласа се на 8.307 места, од којих је 81 у иностранству.",
     "Излазност је, у име Републичке изборне комисије и статистике, саопштио директор Републичког завода за статистику Бранко Јосиповић. Податак не обухвата Косово и Метохију.",
     {
      "t": "stubici",
-     "naslov": "Излазност до 14 часова, у процентима",
+     "naslov": "Излазност до 18 часова, у процентима",
      "istakni": 0,
-     "najvise": 46.53,
+     "najvise": 64.89,
      "redovi": [
-      ["Данас", 19.25],
-      ["Председнички, 2022.", 31.56],
-      ["Парламентарни, октобар 2026.", 46.53]
+      ["Данас", 30.17],
+      ["Председнички, 2022.", 50.82],
+      ["Парламентарни, октобар 2026.", 64.89]
      ]
     },
     {
      "t": "stubici",
-     "naslov": "По регионима до 14 часова, у процентима",
-     "najvise": 46.53,
+     "naslov": "По регионима до 18 часова, у процентима",
+     "najvise": 64.89,
      "redovi": [
-      ["Београд", 22.82],
-      ["Војводина", 19.39],
-      ["Шумадија и западна Србија", 18.17],
-      ["Јужна и источна Србија", 16.22]
+      ["Београд", 34.67],
+      ["Војводина", 29.72],
+      ["Шумадија и западна Србија", 29.45],
+      ["Јужна и источна Србија", 26.25]
      ],
      "izvor": "Без Косова и Метохије. Иста размера на оба графикона. Извор: РИК и РЗС."
     },
-    "Црта процењује да је до 13 часова гласало 16 одсто бирача, уз грешку од 0,7 поена, а највише у Београду. То је процена са узорка бирачких места, а не званичан податак.",
-    "Председник РИК-а Владимир Димитријевић каже да гласање протиче у најбољем реду. Црта, која посматра 500 бирачких места, до 10 часова није забележила озбиљне неправилности, а осам одсто места отворено је са закашњењем.",
+    "Црта процењује да је до 19 часова гласало 31,8 одсто бирача, уз грешку од 1,1 поена. То је процена са узорка бирачких места, а не званичан податак.",
+    "Председник РИК-а Владимир Димитријевић рекао је да гласање протиче у најбољем реду. Црта, која посматра 500 бирачких места, до 16 часова није забележила веће проблеме. Најчешћа неправилност, на девет одсто места, била је недоследна употреба УВ лампе и спреја.",
     "Ко је у реду у 20 часова, моћи ће да гласа.",
     {
      "t": "tok",
@@ -358,12 +358,32 @@
        "sat": "15.08",
        "tekst": "РИК: до 14 часова гласало је 19,25 одсто бирача, највише у Београду, 22,82.",
        "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]]
+      },
+      {
+       "sat": "16.32",
+       "tekst": "Црта процењује да је до 16 часова гласало 24,9 одсто бирача, највише у Београду, а најмање на југу Србије.",
+       "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-14-casova-glasalo-1925-odsto-biraca-crta-do-16-casova-glasalo-249-odsto-biraca-.html"]]
+      },
+      {
+       "sat": "17.07",
+       "tekst": "РИК: до 16 часова гласало је 24,98 одсто бирача, највише у Београду, 29,25.",
+       "izvor": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-14-casova-glasalo-1925-odsto-biraca-crta-do-16-casova-glasalo-249-odsto-biraca-.html"], ["„Курир“", "https://www.kurir.rs/vesti/politika/10204278/rik-saopstio-izlaznost-na-predsednickim-izborima-do-16-casova"]]
+      },
+      {
+       "sat": "19.11",
+       "tekst": "РИК: до 18 часова гласало је 30,17 одсто бирача, највише у Београду, 34,67. На председничким изборима 2022. било је 50,82.",
+       "izvor": [["Танјуг", "https://www.tanjug.rs/srbija/politika/309801/josipovic-do-18-sati-na-izbore-izaslo-3017-odsto-upisanih-biraca/vest"], ["„Политика“", "https://www.politika.rs/scc/clanak/814889/do-16-00-sati-na-izbore-izaslo-24-98-odsto-upisanih-biraca"]]
+      },
+      {
+       "sat": "19.27",
+       "tekst": "Црта процењује да је до 19 часова гласало 31,8 одсто бирача.",
+       "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["Инсајдер", "https://insajder.net/prenosimo/crta-do-19-casova-na-predsednicke-izbore-izaslo-318-odsto-biraca"]]
       }
      ]
     }
    ],
-   "izvor": "РТС, Недељник, Н1, „Данас“, Телеграф, Црта",
-   "adrese": [["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"], ["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["Н1", "https://n1info.rs/vesti/blog-uzivo-predsednicki-izbori-2026-srbija/"], ["„Данас“", "https://www.danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic/"], ["Телеграф", "https://politika.telegraf.rs/izbori-2026/4459039-rik-saopstio-kolika-je-izlaznost-na-predsednickim-izborima-do-14-casova"], ["Црта", "https://crta.rs/do-13-casova-na-predsednickim-izborima-glasalo-16-odsto-biraca/"]],
+   "izvor": "РТС, Недељник, Танјуг, „Политика“, Инсајдер, „Курир“, Н1, „Данас“",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-14-casova-glasalo-1925-odsto-biraca-crta-do-16-casova-glasalo-249-odsto-biraca-.html"], ["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["Танјуг", "https://www.tanjug.rs/srbija/politika/309801/josipovic-do-18-sati-na-izbore-izaslo-3017-odsto-upisanih-biraca/vest"], ["„Политика“", "https://www.politika.rs/scc/clanak/814889/do-16-00-sati-na-izbore-izaslo-24-98-odsto-upisanih-biraca"], ["Инсајдер", "https://insajder.net/prenosimo/crta-do-19-casova-na-predsednicke-izbore-izaslo-318-odsto-biraca"], ["„Курир“", "https://www.kurir.rs/vesti/politika/10204278/rik-saopstio-izlaznost-na-predsednickim-izborima-do-16-casova"], ["Н1", "https://n1info.rs/vesti/blog-uzivo-predsednicki-izbori-2026-srbija/"], ["„Данас“", "https://www.danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg/960px-House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg",
     "opis": "Дом Народне скупштине у Београду",
@@ -375,7 +395,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "15.15"
+   "izmenjeno": "19.54"
   },
   {
    "id": "kandidati",
