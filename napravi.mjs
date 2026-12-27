@@ -227,6 +227,13 @@ for (const [put, s] of Object.entries(STRANICE)) dodaj(put, s.naslov, s.opis || 
 <section class="container vrh-strane"><h1>${e(s.naslov)}</h1></section>
 <section class="container">${linija}<div class="tekst stranica">${s.telo.map((d) => deo(d)).join('')}${s.veze ? `<p class="brojevi-veze">${s.veze.map(([a, t]) => `<a class="veza" href="${u(a)}">${e(t)}</a>`).join('')}</p>` : ''}</div></section>`);
 
+/* Курс и календар дана имају своје стране, на које води заглавље. Подаци су из најновијег издања */
+const DNEVNO = [['pravoslavni-kalendar', 'Православни календар', 'Празник, светитељи и пост за данашњи дан.'], ['kurs-evra', 'Курс евра', 'Званични средњи курс евра Народне банке Србије.']];
+DNEVNO.forEach(([put, ime, opis], i) => { const d = uzDan(NAJNOVIJE).find((x) => x.ime === ime), [dr, drIme] = DNEVNO[1 - i];
+  dodaj(put, ime, opis, `
+<section class="container vrh-strane"><h1>${ime}</h1></section>
+<section class="container">${linija}<div class="uz-dan sam"><p class="vece${d.crveno ? ' crveno' : ''}">${e(d.veliko)}${d.jedinica ? ` <span>${d.jedinica}</span>` : ''}</p><div>${d.redovi.map((r) => `<p>${e(r)}</p>`).join('')}<p class="sitno">${viseIzvora(d.izvor) ? 'Извори' : 'Извор'}: ${e(d.izvor)}.</p><p><a class="veza" href="${u(dr)}">${drIme}</a></p></div></div></section>`); });
+
 const NEMA = { put: '404', naslov: 'Нема те стране', opis: 'Нема те стране.', tek: '404', html: `<section class="container vrh-strane"><h1>Нема те стране</h1><p class="podnaslov">Веза води на издање или вест које лист нема.</p><p><a class="veza" href="${u('depesa')}">Отвори Дневну депешу</a></p></section>` };
 
 /* Омот стране */
@@ -234,6 +241,7 @@ const VEZE = [...MENI.map((r) => [r.put, r.ime]), ['depesa', 'Дневна де�
 const DODATNE = [['arhiva', 'Архива'], ['o-nama', 'О нама'], ['uredjivacka-politika', 'Уређивачка политика'], ['impresum', 'Импресум'], ['ispravke', 'Исправке'], ['kontakt', 'Контакт']];
 const omotStrane = (s, koren, { glava = '', kraj = '' } = {}) => {
   const a = ([h, t], k = '') => `<li${k}><a href="${u(h)}"${h === s.tek ? ' aria-current="page"' : ''}>${t}</a></li>`;
+  const dnevno = DNEVNO.map(([h, t]) => `<a href="${u(h)}"${h === s.tek ? ' aria-current="page"' : ''}>${t}</a>`).join('');
   const naslov = s.naslov ? `${s.naslov} | Савез` : `Савез | ${LIST.vrsta}`;
   const put = s.glavna || s.put, adresa = `${LIST.adresa}/${put ? put + '/' : ''}`;
   return `<!DOCTYPE html>
@@ -265,6 +273,7 @@ ${s === NEMA ? '<meta name="robots" content="noindex">' : `<meta property="og:ur
   <div class="container glava">
     <a class="logo" href="${u('')}" aria-label="Савез, насловна"><span></span></a>
     <div class="pomocni">
+      ${dnevno}
       <a href="${u('arhiva')}"${s.tek === 'arhiva' ? ' aria-current="page"' : ''}>Архива</a>
       <a href="${u('o-nama')}"${s.tek === 'o-nama' ? ' aria-current="page"' : ''}>О нама</a>
       <button class="tema" type="button">Тамна<span> тема</span></button>
@@ -273,7 +282,7 @@ ${s === NEMA ? '<meta name="robots" content="noindex">' : `<meta property="og:ur
     <div class="izdanje"><p class="slogan">${e(LIST.slogan)}</p>${ulaz(NAJNOVIJE)}</div>
   </div>
   <div class="container"><hr class="dupla"></div>
-  <div class="container"><div class="traka"><nav id="navigacija" aria-label="Рубрике"><ul>${VEZE.map((v) => a(v, v[0] === 'depesa' ? ' class="depesa-veza"' : '')).join('')}${DODATNE.map((v) => a(v, ' class="samo-meni"')).join('')}</ul></nav></div></div>
+  <div class="container"><div class="traka"><div class="dnevno">${dnevno}</div><nav id="navigacija" aria-label="Рубрике"><ul>${VEZE.map((v) => a(v, v[0] === 'depesa' ? ' class="depesa-veza"' : '')).join('')}${DODATNE.map((v) => a(v, ' class="samo-meni"')).join('')}</ul></nav></div></div>
 </header>
 <main id="sadrzaj" tabindex="-1">${s.html}<div class="kraj"></div></main>
 <footer class="podnozje"><div class="container">

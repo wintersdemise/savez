@@ -43,6 +43,10 @@ a:active, button:active { color: var(--color-accent); } .slika a:active img { op
 [aria-current="page"] { color: var(--color-accent); }
 .traka nav [aria-current="page"] { border-bottom-color: var(--color-mark); }
 .samo-meni { display: none; }
+/* Календар и курс: на рачунару горе уз Архиву, а испод 1152 px у свом реду испод двоструке линије */
+.dnevno { display: none; gap: 0 var(--space-lg); }
+.dnevno a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; font-size: var(--text-sm); text-decoration: none; }
+.dnevno a:hover, .dnevno [aria-current="page"], .pomocni [aria-current="page"] { text-decoration: underline 2px var(--color-mark); text-underline-offset: 0.3em; }
 
 .preskoci { position: absolute; left: var(--gutter); top: 0; z-index: 20; padding: var(--space-sm) var(--space-md); background: var(--color-field); color: var(--color-field-ink); transform: translateY(-120%); }
 .preskoci:focus { transform: none; }
@@ -148,6 +152,7 @@ main > section.traka-vreme { padding-top: var(--space-2xl); }
 .traka-vreme .uz-dan h2, .grupa .uz-dan h3 { font-family: var(--font-body); font-size: var(--text-md); font-weight: 500; letter-spacing: 0; line-height: 1.4; }
 .uz-dan p { margin-top: var(--space-xs); max-width: 46ch; }
 .uz-dan .vece { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-section); line-height: 1.1; letter-spacing: var(--tracking-display); }
+.uz-dan.sam .vece { font-size: var(--text-display-s); }
 .uz-dan .vece span { font-size: 0.5em; letter-spacing: 0; } .uz-dan .crveno { width: fit-content; color: var(--color-accent); box-shadow: 0 3px 0 var(--color-hover); }
 
 /* Врх стране */
@@ -299,7 +304,7 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
 .puno:active { color: var(--color-field-ink); opacity: 0.78; }
 
 @media (min-width: 60.01rem) and (max-width: 75rem) { .prvenstva { column-gap: var(--space-xl); } .liga + .liga::before { left: calc(var(--space-xl) / -2); } }
-@media (min-width: 72.01rem) and (max-width: 84rem) { .traka nav a { font-size: var(--text-sm); } .traka nav ul { column-gap: var(--space-sm); } }
+@media (min-width: 72.01rem) and (max-width: 84rem) { .traka nav a { font-size: var(--text-sm); } .traka nav ul { column-gap: var(--space-sm); } .pomocni { gap: var(--space-md); } }
 @media (max-width: 72rem) { /* Дванаест рубрика стаје у један ред тек изнад ове ширине, дотле је мени */
   .pomocni a { display: none; }
   .pomocni { gap: var(--space-md); }
@@ -309,6 +314,8 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
   .traka nav ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 var(--space-lg); }
   .traka nav a { min-height: 46px; font-size: var(--text-md); border: 0; }
   .samo-meni { display: block; }
+  .dnevno { display: flex; }
+  .traka.otvoren nav { border-top: var(--rule-hair) solid var(--color-rule); }
 }
 @media (min-width: 60.01rem) { .js .sadrzaj li:not(.sada) > ol { display: none; } }
 @media (max-width: 60rem) {
