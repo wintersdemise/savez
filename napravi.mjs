@@ -115,7 +115,7 @@ const uzDan = (b) => {
     { ime: 'Курсна листа', veliko: cetiri(k.valute.EUR[1]), jedinica: 'динара за евро', valute: Object.entries(VALUTE).map(([x, ime]) => [ime, x, String(k.valute[x][0]), cetiri(k.valute[x][1])]), redovi: [
       `Званични средњи курс Народне банке Србије, листа бр. ${k.broj}, важи ${k.od === b.datum ? 'од данас' : `од ${odDana(k.od)}`}.`,
       ...(k.sledeci ? [`Од ${odDana(k.sledeci.od)}, евро ће вредети ${cetiri(k.sledeci.vrednost)} динара. Нова листа за остале валуте још није објављена.`] : [])], izvor: k.izvor },
-    { ime: 'Православни календар', veliko: c.naziv || c.sveti[0], crveno: !!c.crveno, redovi: [
+    { ime: 'Православни календар', veliko: c.naziv || c.kratko, crveno: !!c.crveno, redovi: [
       `${veliko(datum(b.datum).replace(/ \d{4}\.$/, ''))}, по јулијанском календару ${julijanski(b.datum)}.${c.crveno ? ' Црвено слово.' : ''}`,
       ...(c.nedelja || sveti ? [[c.nedelja, sveti].filter(Boolean).join('. ') + '.'] : []),
       `${c.postTekst}.`, `Следећи велики празник: ${c.veliki.naziv}, ${DANI[p.getUTCDay()]}, ${p.getUTCDate()}.\u00a0${MESECI[p.getUTCMonth()]}.`], izvor: c.izvor }];
@@ -290,8 +290,8 @@ dodaj('kursna-lista', kursna.ime, 'Званични средњи курс дин
   const [g, m] = deoDatuma(danas), od = new Date(Date.UTC(g, m - 2, 1)).toISOString().slice(0, 7), meseci = Object.keys(KALENDAR).filter((x) => x >= od);
   const imeMeseca = (x) => { const [gg, mm] = x.split('-').map(Number); return `${veliko(MESECI[mm - 1])} ${gg}.`; };
   const OZNAKE = { voda: 'вода', ulje: 'уље', riba: 'риба', post: 'пост' };
-  const opisDana = (iso) => { const c = zaDan(iso), x = uDatum(iso), sveti = c.sveti || [], glavni = c.naziv || sveti[0];
-    return { broj: String(x.getUTCDate()), dan: veliko(DANI[x.getUTCDay()]), mesec: `${MESECI[x.getUTCMonth()]} ${x.getUTCFullYear()}.`, stari: `${julijanski(iso)} по јулијанском`, naziv: glavni, opis: [c.nedelja, ...(c.naziv ? sveti : sveti.slice(1))].filter(Boolean).map((t) => t + '.').join(' '), post: c.postTekst + '.', slovo: c.crveno ? 'Црвено слово.' : '' }; };
+  const opisDana = (iso) => { const c = zaDan(iso), x = uDatum(iso), sveti = c.sveti || [], glavni = c.naziv || c.kratko;
+    return { broj: String(x.getUTCDate()), dan: veliko(DANI[x.getUTCDay()]), mesec: `${MESECI[x.getUTCMonth()]} ${x.getUTCFullYear()}.`, stari: `${julijanski(iso)} по јулијанском`, naziv: glavni, opis: [c.nedelja, ...sveti].filter((x) => x && x !== glavni).map((t) => t + '.').join(' '), post: c.postTekst + '.', slovo: c.crveno ? 'Црвено слово.' : '' }; };
   const doDana = (iso) => { const n = Math.round((uDatum(iso) - uDatum(danas)) / DAN_MS); return n === 0 ? 'данас' : n === 1 ? 'сутра' : `за ${n} ${n % 10 === 1 && n % 100 !== 11 ? 'дан' : 'дана'}`; };
   const polja = Object.fromEntries(meseci.flatMap((x) => KALENDAR[x].dani.map((d) => [isoDan(x, d.dan), opisDana(isoDan(x, d.dan))]))), t = polja[danas];
   const slede = PRAZNICI.praznici.filter((p) => p.datum > danas);
@@ -306,7 +306,7 @@ dodaj('kursna-lista', kursna.ime, 'Званични средњи курс дин
     <div class="kal-datum"><b data-p="broj">${t.broj}</b><p><span data-p="dan">${t.dan}</span><br><span data-p="mesec">${t.mesec}</span><br><small data-p="stari">${t.stari}</small></p></div>
     <h2 data-p="naziv">${e(t.naziv)}</h2><p data-p="opis">${e(t.opis)}</p><p class="kal-post"><span data-p="post">${t.post}</span> <span data-p="slovo">${t.slovo}</span></p></div>
   <div class="kal-slede"><h2>Следећи празници</h2><ul>${slede.map((p, i) => { const x = uDatum(p.datum); return `<li data-datum="${p.datum}"${i > 6 ? ' hidden' : ''}><b>${e(p.naziv)}</b><span>${x.getUTCDate()}. ${MESECI[x.getUTCMonth()]}</span><span class="jos">${doDana(p.datum)}</span></li>`; }).join('')}</ul></div>
-  <div class="kal-meseci">${meseci.map((x, i) => `<section class="mesec${x === danas.slice(0, 7) ? ' vidi' : ''}" id="mesec-${x}"><div class="mesec-vrh"><h2 tabindex="-1">${imeMeseca(x)}</h2><p>${meseci[i - 1] ? `<a class="veza" href="#mesec-${meseci[i - 1]}"><span aria-hidden="true">← </span>${imeMeseca(meseci[i - 1])}</a>` : ''}${meseci[i + 1] ? `<a class="veza" href="#mesec-${meseci[i + 1]}">${imeMeseca(meseci[i + 1])}<span aria-hidden="true"> →</span></a>` : ''}</p></div>
+  <div class="kal-meseci">${meseci.map((x, i) => `<section class="mesec${x === danas.slice(0, 7) ? ' vidi' : ''}" id="mesec-${x}"><div class="mesec-vrh"><h2 tabindex="-1">${imeMeseca(x)}</h2><p>${meseci[i - 1] ? `<a class="veza" href="#mesec-${meseci[i - 1]}"><span aria-hidden="true">←</span>${imeMeseca(meseci[i - 1])}</a>` : ''}${meseci[i + 1] ? `<a class="veza" href="#mesec-${meseci[i + 1]}">${imeMeseca(meseci[i + 1])}<span aria-hidden="true">→</span></a>` : ''}</p></div>
     <table class="mreza"><caption class="visually-hidden">${imeMeseca(x)}</caption><thead><tr>${[1, 2, 3, 4, 5, 6, 0].map((d) => `<th scope="col"><span class="visually-hidden">${DANI[d]}</span><span class="dugo" aria-hidden="true">${veliko(DANI[d])}</span><span class="kratko" aria-hidden="true">${veliko(DANI[d].slice(0, 3))}</span></th>`).join('')}</tr></thead><tbody>${mreza(x)}</tbody></table></section>`).join('')}
     <p class="kal-legenda sitno"><span class="post voda">пост на води</span><span class="post ulje">дозвољено уље</span><span class="post riba">дозвољена риба</span><span class="slovo">црвено слово</span><span>Мали број је датум по јулијанском календару.</span></p>
     <p class="sitno">Извори: ${e(KALENDAR[danas.slice(0, 7)].izvor)}. Крстовдан је посни дан, а врста поста се у изворима разликује.</p></div>

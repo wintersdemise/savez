@@ -164,7 +164,7 @@ main > .kal-vrh { padding-bottom: 0; } .kal-vrh + section { padding-top: var(--s
 .kal-slede b { font-family: var(--font-display); font-weight: var(--display-weight); font-size: 1.25rem; line-height: 1.2; } .kal-slede li span { font-size: var(--text-sm); font-variant-numeric: tabular-nums; white-space: nowrap; } .kal-slede .jos { text-align: right; }
 .kal-meseci { grid-column: 1 / -1; padding-top: var(--space-2xl); }
 .js .mesec:not(.vidi) { display: none; } .mesec + .mesec:not(.vidi) { margin-top: var(--space-2xl); }
-.mesec-vrh { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 var(--space-lg); margin-bottom: var(--space-md); } .mesec-vrh p { display: flex; gap: var(--space-lg); }
+.mesec-vrh { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 var(--space-lg); margin-bottom: var(--space-md); } .mesec-vrh p { display: flex; gap: var(--space-lg); } .mesec-vrh .veza { gap: 0.4em; }
 .mreza { width: 100%; table-layout: fixed; border-collapse: collapse; }
 .mreza th { padding: var(--space-xs) var(--space-sm); font-size: var(--text-sm); font-weight: 400; text-align: left; color: var(--color-muted); } .mreza th:last-child { color: var(--color-label); } .mreza .kratko { display: none; }
 .mreza td { height: 1px; padding: 0; border: var(--rule-hair) solid var(--color-rule); }
