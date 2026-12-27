@@ -2,7 +2,6 @@
  "broj": 1,
  "datum": "2026-12-27",
  "mesto": "Београд и Косовска Митровица",
- "napomena": "Издање је закључено у 14.45.",
  "naslovna": {
   "glavna": "izbori",
   "istaknute": [
@@ -30,14 +29,14 @@
      34.55
     ]
    ],
-   "izvor": "Све до 12 часова. Извор: РИК и РЗС."
+   "izvor": "Све до 12 часова. Извор: РИК и РЗС. Процена Црте до 13 часова: 16 одсто.",
+   "izmenjeno": "14.16"
   }
  },
  "misao": {
   "citat": "Нека буде што бити не може.",
   "autor": "Петар II Петровић Његош",
-  "delo": "Горски вијенац",
-  "mesto": "стих 659, говори владика Данило"
+  "delo": "Горски вијенац"
  },
  "izvori": [
   "РИК",
@@ -102,7 +101,15 @@
   "„Тексас полиси рисрч“",
   "„Техерис“",
   "„Енгаџет“",
-  "„ММОРПГ“"
+  "„ММОРПГ“",
+  "Норвешки метеоролошки институт",
+  "„Комик шоп локејтор“",
+  "„Шинра“",
+  "„Аниме шедјул“",
+  "„Комикбук“",
+  "„Ступид доуп“",
+  "„Отаку стади“",
+  "„Гејмдејли“"
  ],
  "prvenstva": [
   {
@@ -586,10 +593,11 @@
      ],
      "izvor": "Без Косова и Метохије. Иста размера на оба графикона. Извор: РИК и РЗС."
     },
+    "Црта процењује да је до 13 часова гласало 16 одсто бирача, уз грешку од 0,7 поена, а највише у Београду. То је процена са узорка бирачких места, а не званичан податак.",
     "Председник РИК-а Владимир Димитријевић каже да гласање протиче у најбољем реду. Црта, која посматра 500 бирачких места, до 10 часова није забележила озбиљне неправилности, а осам одсто места отворено је са закашњењем.",
     "Ко је у реду у 20 часова, моћи ће да гласа."
    ],
-   "izvor": "РИК, РЗС, Црта, РТВ, Бета, „Данас“, Еспресо",
+   "izvor": "РИК, РЗС, Црта, РТВ, РТС, Бета, „Данас“, Еспресо",
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg/960px-House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg",
     "opis": "Дом Народне скупштине у Београду",
@@ -599,12 +607,14 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "kandidati",
    "rubrika": "srbija",
-   "naslov": "Тројица на листићу",
+   "naslov": "Тројица кандидата за председника Србије",
    "najava": "Богољуб Карић, Ивица Дачић и Радомир Саичић, редом са гласачког листића.",
    "telo": [
     {
@@ -634,12 +644,14 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Stari_i_Novi_dvor.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "posle-20",
    "rubrika": "srbija",
-   "naslov": "Шта бива после 20 часова",
+   "naslov": "Председнички избори: шта бива после 20 часова",
    "najava": "Побеђује кандидат за кога гласа већина изашлих.",
    "telo": [
     "Побеђује кандидат за кога гласа већина изашлих. Не успе ли то никоме, двојица првих иду у други круг, који се одржава у року од 15 дана.",
@@ -655,12 +667,14 @@
     "licencaVeza": "https://creativecommons.org/licenses/by/2.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Beograd_-_Novi_Dvor_(30011870327).jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "vlada",
    "rubrika": "srbija",
-   "naslov": "Шошкић: влада одмах после празника",
+   "naslov": "Шошкић: нова влада Србије одмах после празника",
    "podnaslov": "Краћи пут води до гласања 13. јануара, дужи до одлуке 17. јануара. Који ће бити изабран, још није одлучено.",
    "telo": [
     "Дејан Шошкић, кандидат за мандатара, очекује да нова влада буде изабрана одмах после новогодишњих и божићних празника. Предложио га је Александар Чупић, вршилац дужности председника Републике. Уставни рок истиче 15. фебруара.",
@@ -711,7 +725,9 @@
     "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Belgrade_-_Nemanjina.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "prosveta",
@@ -732,7 +748,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:O%C5%A0_Oslobodioci_Beograda_07.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "baric",
@@ -799,18 +816,21 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "preseljena-biralista",
    "rubrika": "srbija",
-   "naslov": "Пресељена биралишта",
+   "naslov": "Због експлозије у Баричу пресељено 11 бирачких места",
    "najava": "Због експлозије је пресељено једанаест бирачких места.",
    "telo": [
     "Због експлозије је пресељено једанаест бирачких места. Барич гласа у Обреновцу, а део Умке у другим зградама."
    ],
    "izvor": "Нова, Недељник",
-   "grafika": "11"
+   "grafika": "11",
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "ustavni-sud",
@@ -824,7 +844,8 @@
     "Министарство просвете најављује да ће одлуку спровести: школе ће добити налог да спорне одредбе не примењују, пописаће се оштећени, па ће се тражити начин да им се плати разлика. Моли их да не туже, да трошкови не би расли. Најмање стотину чланова Независног синдиката већ је поднело тужбе."
    ],
    "izvor": "РТС, 27. децембар",
-   "grafika": "Уставни суд"
+   "grafika": "Уставни суд",
+   "objavljeno": "13.20"
   },
   {
    "id": "materice",
@@ -846,7 +867,8 @@
     "licencaVeza": "https://commons.wikimedia.org/wiki/File:The_Presentation_of_the_Mother_of_God_in_the_Temple,_Church_of_St._Joachim_and_Anne,_King%27s_Church_in_Studenica,_1313-14.jpg",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:The_Presentation_of_the_Mother_of_God_in_the_Temple,_Church_of_St._Joachim_and_Anne,_King%27s_Church_in_Studenica,_1313-14.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "petarde",
@@ -866,7 +888,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Small_firecrackers_(2026).jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "paketici",
@@ -886,7 +909,8 @@
     "licencaVeza": "https://creativecommons.org/publicdomain/zero/1.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Christmastime_Traditions_(Unsplash).jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "oruzje",
@@ -909,12 +933,13 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Kosovo_Government_Building_and_Parliament,_Prishtina.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "prevoz",
    "rubrika": "kim",
-   "naslov": "Са Косова и Метохије без организованог превоза",
+   "naslov": "Са Косова и Метохије без организованог превоза на гласање",
    "najava": "Бирачи са Косова и Метохије ни данас не гласају код куће.",
    "telo": [
     "Бирачи са Косова и Метохије ни данас не гласају код куће. За њих је отворено 55 бирачких места у Рашкој, Куршумлији, Врању и Тутину, пет мање него у октобру.",
@@ -954,12 +979,14 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Mitrovica_Bridge_1.JPG",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "pritvor",
    "rubrika": "kim",
-   "naslov": "Деветорици Срба притвор до 2. фебруара",
+   "naslov": "Приштински суд: деветорици Срба притвор до 2. фебруара",
    "najava": "Основни суд у Приштини продужио је за два месеца притвор деветорици Срба из села Калудра и Дрен код Зубиног Потока.",
    "telo": [
     "Основни суд у Приштини продужио је за два месеца притвор деветорици Срба из села Калудра и Дрен код Зубиног Потока. Ухапшени су крајем септембра.",
@@ -975,12 +1002,14 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Holy_Trinity_Church,_Zubin_Potok.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "tv-puls",
    "rubrika": "kim",
-   "naslov": "ТВ Пулс има три дана да одговори",
+   "naslov": "Приштина дала ТВ Пулс три дана да одговори",
    "najava": "Приштинска Независна комисија за медије прети телевизији Пулс из Шилова код Гњилана одузимањем дозволе.",
    "telo": [
     "Приштинска Независна комисија за медије прети телевизији Пулс из Шилова код Гњилана одузимањем дозволе. Замера јој, између осталог, емитовање страначких спотова из Србије и натпис „Кос. Митровица“.",
@@ -996,12 +1025,14 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Gjilani_pas_dite.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "struja",
    "rubrika": "kim",
-   "naslov": "Мреже преоптерећене, струја се искључује",
+   "naslov": "Косово и Метохија: мреже преоптерећене, струја се искључује",
    "najava": "Приштински снабдевач КЕСКО упозорио је да оператор преноса КОСТТ већ уводи ограничења, јер је преносни систем преоптерећен.",
    "telo": [
     "Приштински снабдевач КЕСКО упозорио је да оператор преноса КОСТТ већ уводи ограничења, јер је преносни систем преоптерећен. Становници се позивају да штеде, нарочито у сатима највеће потрошње."
@@ -1016,7 +1047,9 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Kosovo_Obilic_Power_Plant.JPG",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "kucice",
@@ -1036,7 +1069,9 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Dog_House_-_panoramio.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "13.27"
   },
   {
    "id": "cg-pritvor",
@@ -1059,7 +1094,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Pljevlja_View.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "bih-vlast",
@@ -1081,7 +1117,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by/3.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Te%C5%A1anj,_mesto_z_hradniho_pahorku.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "sarajevo-pozar",
@@ -1103,7 +1140,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by/2.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Bembasa,_Sarajevo_(42457663171).jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "pruga",
@@ -1124,7 +1162,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:%C5%BDelezni%C4%8Dko_stajali%C5%A1te_Altina_Soko.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "kijev",
@@ -1147,7 +1186,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/2.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_(9644947002).jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "izrael",
@@ -1169,7 +1209,8 @@
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:126277_tel_aviv_sunrise_PikiWiki_Israel.jpg",
     "arhivska": true,
     "polozaj": "50% 70%"
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "oebs",
@@ -1210,7 +1251,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:OSCE_Hofburg_Wien_2013.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "kuba",
@@ -1230,7 +1272,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by/2.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Skyline_of_Havana_DSC01711_(37621328844).jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "plate",
@@ -1302,12 +1345,13 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Knez_Mihailova_ulica_Beograd.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "budzet",
    "rubrika": "ekonomija",
-   "naslov": "Година почиње без буџета",
+   "naslov": "Србија почиње годину без усвојеног буџета",
    "najava": "Буџет за 2027. није усвојен до 20. децембра, па Србија од 1. јануара прелази на привремено финансирање.",
    "telo": [
     "Буџет за 2027. није усвојен до 20. децембра, па Србија од 1. јануара прелази на привремено финансирање. Прва три месеца сме да се потроши највише четвртина износа из ребаланса за 2026.",
@@ -1323,15 +1367,17 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Ministarstvo_finansija.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "nafta",
    "rubrika": "ekonomija",
-   "naslov": "Нафта не иде у извоз ни у јануару",
-   "najava": "Влада је за још месец дана, до 31. јануара, продужила забрану извоза нафте и деривата.",
+   "naslov": "Влада Србије продужила забрану извоза нафте за јануар",
+   "najava": "Влада Србије је за још месец дана, до 31. јануара, продужила забрану извоза нафте и деривата.",
    "telo": [
-    "Влада је за још месец дана, до 31. јануара, продужила забрану извоза нафте и деривата. Мера треба да сачува домаће тржиште од несташица и скокова цена.",
+    "Влада Србије је за још месец дана, до 31. јануара, продужила забрану извоза нафте и деривата. Мера треба да сачува домаће тржиште од несташица и скокова цена.",
     "Руски гас је такође уговорен само до краја јануара. Дугорочног споразума Гаспрома и Србијагаса још нема."
    ],
    "izvor": "Танјуг преко РТС-а, Блумберг Адрија",
@@ -1344,7 +1390,9 @@
     "licencaVeza": "https://creativecommons.org/licenses/by/3.0/rs/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Rafinerija_nafte_Pancevo_iz_vazduha.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "helikopteri",
@@ -1366,12 +1414,13 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Wagners_(VH-WJY)_AgustaWestland_AW119Kx_on_display_at_the_2015_Australian_International_Airshow.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "finska",
    "rubrika": "bezbednost",
-   "naslov": "Финска испитује још један прелет",
+   "naslov": "Финска испитује могући прелет руског војног авиона",
    "najava": "Руски војни авион је у петак увече вероватно накратко ушао у фински ваздушни простор код Порвоа.",
    "telo": [
     "Руски војни авион је у петак увече вероватно накратко ушао у фински ваздушни простор код Порвоа. Два дана раније фински ловац оборио је над средиштем земље летелицу за коју власти кажу да је најпре била руска крстарећа ракета Х-101. Хелсинки не види основ да то сматра намерним нападом."
@@ -1386,7 +1435,9 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Porvoo_Old_Town_Hall_in_September_2024.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "jugoimport",
@@ -1407,28 +1458,31 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Lazar_2_SDPR.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20"
   },
   {
    "id": "dron",
    "rubrika": "bezbednost",
-   "naslov": "Непотврђено: оборен дрон",
+   "naslov": "Непотврђено: оборен дрон код фабрике у Баричу",
    "najava": "Пинк је у суботу објавио да је војска оборила дрон у црвеној зони око фабрике и да га полиција тражи на терену.",
    "telo": [
     "Пинк је у суботу објавио да је војска оборила дрон у црвеној зони око фабрике и да га полиција тражи на терену. Вест су пренели бројни медији.",
     "Ниједан од текстова које смо прочитали не наводи саопштење Министарства одбране, војске или полиције. До закључења издања званичну потврду нисмо нашли."
    ],
    "izvor": "Пинк, преко „Новости“ и „Правде“",
-   "grafika": "Непотврђено"
+   "grafika": "Непотврђено",
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "cipovi",
    "rubrika": "tehnologija",
-   "naslov": "Конгрес затеже извоз чипова у НР Кину, Трамп каже да ће потписати",
+   "naslov": "Амерички Конгрес затеже извоз чипова у НР Кину, Трамп каже да ће потписати",
    "najava": "Оба дома америчког Конгреса усвојила су закон који пооштрава контролу извоза чипова за вештачку интелигенцију.",
    "telo": [
     "Оба дома америчког Конгреса усвојила су закон који пооштрава контролу извоза чипова за вештачку интелигенцију. У Представничком дому било је 331 према 0, а у Сенату нико није био против.",
-    "Најјачи процесори, међу њима „Блеквел“ Енвидије, више не би могли да добију дозволу за Народну Републику Кину (НР Кину). За слабије, попут Х200, Конгрес би морао да буде обавештен 15 дана раније. Чипови би морали да имају и проверу локације, да не би завршили код другог купца.",
+    "Најјачи процесори, међу њима „Блеквел“ Енвидије, више не би могли да добију дозволу за Народну Републику Кину (НР Кину). За слабије, попут Х200, амерички Конгрес би морао да буде обавештен 15 дана раније. Чипови би морали да имају и проверу локације, да не би завршили код другог купца.",
     "„Мислим да тај закон може да изазове много проблема, али ћу га потписати“, рекао је Доналд Трамп за Ен-Би-Си. Деловима закона противе се и велики произвођачи чипова, а НР Кина је, према писању америчких медија, запретила одговором.",
     "Закон је уследио после саслушања о томе како је НР Кина долазила до забрањених чипова."
    ],
@@ -1442,12 +1496,14 @@
     "licencaVeza": "https://creativecommons.org/publicdomain/zero/1.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Turing_Chips_TU104_TU106_TU116_DSC09169-DSC09169_(50914923407).jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "seveso",
    "rubrika": "tehnologija",
-   "naslov": "Свих 117 опасних постројења на једној мапи",
+   "naslov": "Свих 117 опасних постројења у Србији на једној мапи",
    "najava": "После Барича је Дејан Лекић, аутор еколошке платформе xEco, направио апликацију xEco Seveso.",
    "telo": [
     "После Барича је Дејан Лекић, аутор еколошке платформе xEco, направио апликацију xEco Seveso. На мапи су сва 117 постројења у Србији која по прописима Севесо раде са већим количинама опасних материја.",
@@ -1464,24 +1520,28 @@
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:16._2025_May_17_Vojlovica_(24)_Azotara_Laslovarga.jpg",
     "arhivska": true,
     "polozaj": "50% 36%"
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "pegaz",
    "rubrika": "tehnologija",
-   "naslov": "Кривичне пријаве због шпијунских програма",
+   "naslov": "Кривичне пријаве у Србији због шпијунских програма",
    "najava": "Седморо чланова студентског покрета поднело је пријаве против непознатих особа у БИА, МУП-у, УКП-у и ВБА, као и одговорних у израелској фирми НСО.",
    "telo": [
     "Седморо чланова студентског покрета поднело је пријаве против непознатих особа у БИА, МУП-у, УКП-у и ВБА, као и одговорних у израелској фирми НСО. Тврде да су им телефони надзирани.",
     "Трагове „Пегаза“ потврдили су, наводе, Фондација Шер и Ситизен лаб из Торонта, а другог програма Амнести интернешенел. Одговор институција није објављен уз вест."
    ],
    "izvor": "Бета преко РТС-а",
-   "grafika": "„Пегаз“"
+   "grafika": "„Пегаз“",
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "zakon-ai",
    "rubrika": "tehnologija",
-   "naslov": "Закон о вештачкој интелигенцији касни",
+   "naslov": "Србија касни са законом о вештачкој интелигенцији",
    "najava": "Рок који је држава себи дала истиче с крајем месеца.",
    "telo": [
     "Рок који је држава себи дала истиче с крајем месеца. Почетком децембра постојала је само радна верзија, без званичног нацрта за јавну расправу, писало је Друштво за информатику Србије. Посао чека нову владу."
@@ -1496,15 +1556,17 @@
     "licencaVeza": "https://creativecommons.org/licenses/by/2.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "njujork",
    "rubrika": "tehnologija",
-   "naslov": "Њујорк тражи зелену струју за сервере",
-   "najava": "Центри за податке од 20 мегавата навише мораће до 2040. да користе најмање 70 одсто обновљиве енергије, а губе и државне пореске олакшице.",
+   "naslov": "Америчка држава Њујорк тражи зелену струју за сервере",
+   "najava": "У америчкој држави Њујорк центри за податке од 20 мегавата навише мораће до 2040. да користе најмање 70 одсто обновљиве енергије, а губе и државне пореске олакшице.",
    "telo": [
-    "Центри за податке од 20 мегавата навише мораће до 2040. да користе најмање 70 одсто обновљиве енергије, а губе и државне пореске олакшице. Закон је потписала гувернерка Кети Хокул."
+    "У америчкој држави Њујорк центри за податке од 20 мегавата навише мораће до 2040. да користе најмање 70 одсто обновљиве енергије, а губе и државне пореске олакшице. Закон је потписала гувернерка Кети Хокул."
    ],
    "izvor": "канцеларија гувернерке, преко AI.info",
    "slika": {
@@ -1516,7 +1578,9 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:New_York_State_Capitol,_October_2019.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   },
   {
    "id": "sarana",
@@ -1538,7 +1602,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "arhivska": true,
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Alexey_Sarana_WTRBCC2026_R9.jpg"
-   }
+   },
+   "objavljeno": "13.45"
   },
   {
    "id": "partizan",
@@ -1560,7 +1625,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:BT_Arena_Cluj.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.45"
   },
   {
    "id": "zvezda",
@@ -1581,7 +1647,8 @@
     "licencaVeza": "https://commons.wikimedia.org/wiki/File:Bratislava_Danube_panorama_with_river_ships_and_Bratislava_Castle.jpg",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Bratislava_Danube_panorama_with_river_ships_and_Bratislava_Castle.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.45"
   },
   {
    "id": "djokovic",
@@ -1603,7 +1670,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "arhivska": true,
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_in_action_against_Jan-Lennard_Struff_DSC05719.jpg"
-   }
+   },
+   "objavljeno": "13.45"
   },
   {
    "id": "vaterpolo",
@@ -1626,7 +1694,8 @@
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:2026_Men_European_Water_Polo_Championship_Final_-_4.jpg",
     "arhivska": true,
     "polozaj": "50% 60%"
-   }
+   },
+   "objavljeno": "13.45"
   },
   {
    "id": "stim",
@@ -1678,7 +1747,8 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg",
     "arhivska": true
-   }
+   },
+   "objavljeno": "14.04"
   },
   {
    "id": "epik",
@@ -1691,15 +1761,12 @@
    "izvor": "„ВГ тајмс“, „Близард воч“",
    "najava": "У Епиковој продавници до данас у 17 часова може бесплатно да се преузме Unbeatable, ритмичка авантура студија D-Cell Games. Ко је дода у библиотеку до тада, остаје му заувек. Иначе кошта 27,99 долара.",
    "slika": {
-    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg/960px-Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg",
-    "opis": "Рачунари у играоници",
-    "snimljeno": "19. новембра 2022",
-    "autor": "Shixart1985",
-    "licenca": "CC BY 2.0",
-    "licencaVeza": "https://creativecommons.org/licenses/by/2.0/",
-    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg",
-    "arhivska": true
-   }
+    "adresa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/a3fe80f8848d0583be61f24292799e7f796e6319/header.jpg",
+    "opis": "Насловна слика игре",
+    "izdavac": "Playstack",
+    "izvorVeza": "https://store.steampowered.com/app/2240620/UNBEATABLE/"
+   },
+   "objavljeno": "14.04"
   },
   {
    "id": "roblox",
@@ -1722,7 +1789,8 @@
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Texas_State_Capitol_-_Austin,_Texas_-_DSC07601.jpg",
     "arhivska": true,
     "polozaj": "50% 38%"
-   }
+   },
+   "objavljeno": "14.04"
   },
   {
    "id": "new-world",
@@ -1733,7 +1801,158 @@
    ],
    "izvor": "„Енгаџет“, „ММОРПГ“",
    "najava": "Амазонова мрежна игра New World: Aeternum престаје да ради 31. јануара, кад се гасе сервери. Продаја је обустављена још у јануару ове године, а ко је има може да игра до последњег дана.",
-   "grafika": "31. јануар"
+   "slika": {
+    "adresa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063730/bd98bbdc4fdf388d07afa6ec8d781cb863bccfb0/header.jpg",
+    "opis": "Насловна слика игре",
+    "izdavac": "Amazon Games",
+    "izvorVeza": "https://store.steampowered.com/app/1063730/New_World_Aeternum/"
+   },
+   "objavljeno": "14.04"
+  },
+  {
+   "id": "jump-festa",
+   "rubrika": "animanga",
+   "naslov": "Џамп феста: нови One Piece 4. фебруара, Kagurabachi у априлу",
+   "telo": [
+    "На Џамп фести, одржаној 19. и 20. децембра код Токија, објављени су датуми за највеће наслове 2027. године.",
+    {
+     "t": "tabela",
+     "naslov": "Кад шта стиже",
+     "redovi": [
+      [
+       "THE ONE PIECE, Netflix",
+       "4. фебруар"
+      ],
+      [
+       "Kagurabachi",
+       "3. април"
+      ],
+      [
+       "Haikyu!!, други филм",
+       "4. јун"
+      ],
+      [
+       "Dan Da Dan, трећа сезона",
+       "јул"
+      ],
+      [
+       "Chainsaw Man, наставак серије",
+       "лето"
+      ],
+      [
+       "One Piece Film: God Valley",
+       "6. август"
+      ],
+      [
+       "Jujutsu Kaisen, четврта сезона",
+       "октобар"
+      ],
+      [
+       "Spy x Family, четврта сезона",
+       "октобар"
+      ]
+     ]
+    },
+    "THE ONE PIECE је нова екранизација студија WIT и излази свих седам епизода одједном. Датуми филмова важе за биоскопе у Јапану, а за Европу још нису објављени."
+   ],
+   "izvor": "„Комик шоп локејтор“, „Шинра“",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Makuhari_Messe_20111122a.jpg/960px-Makuhari_Messe_20111122a.jpg",
+    "opis": "Макухари месе у Чиби, где се одржава Џамп феста",
+    "snimljeno": "22. новембра 2011",
+    "autor": "掬茶",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Makuhari_Messe_20111122a.jpg",
+    "arhivska": true
+   },
+   "najava": "На Џамп фести, одржаној 19. и 20. децембра код Токија, објављени су датуми за највеће наслове 2027. године.",
+   "objavljeno": "14.16"
+  },
+  {
+   "id": "zimska-sezona",
+   "rubrika": "animanga",
+   "naslov": "Зимска сезона: One-Punch Man и Mashle крећу 9. јануара",
+   "telo": [
+    "Зимска аниме сезона почиње првих дана јануара, а највећи повратници стижу од 9. јануара.",
+    {
+     "t": "tabela",
+     "naslov": "Повратници",
+     "redovi": [
+      [
+       "",
+       "Почетак",
+       "Где"
+      ],
+      [
+       "Marriagetoxin, 2. сезона",
+       "5. јануар",
+       "Crunchyroll"
+      ],
+      [
+       "One-Punch Man, 3. сезона, други део",
+       "9. јануар",
+       "Crunchyroll"
+      ],
+      [
+       "Mashle, 3. сезона",
+       "9. јануар",
+       "Crunchyroll"
+      ],
+      [
+       "Shangri-La Frontier, 3. сезона",
+       "10. јануар",
+       "Crunchyroll"
+      ],
+      [
+       "Spice and Wolf, 2. сезона",
+       "13. јануар",
+       "Crunchyroll"
+      ],
+      [
+       "Sakamoto Days, 2. сезона",
+       "18. јануар",
+       "Netflix"
+      ]
+     ],
+     "izvor": "Доступност зависи од земље."
+    }
+   ],
+   "izvor": "„Аниме шедјул“, „Комикбук“, „Ступид доуп“",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Akihabara_Night.jpg/960px-Akihabara_Night.jpg",
+    "opis": "Акихабара у Токију, четврт аниме и манга продавница",
+    "snimljeno": "23. марта 2013",
+    "autor": "ElHeineken",
+    "licenca": "CC BY 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Akihabara_Night.jpg",
+    "arhivska": true
+   },
+   "najava": "Зимска аниме сезона почиње првих дана јануара, а највећи повратници стижу од 9. јануара.",
+   "objavljeno": "14.16"
+  },
+  {
+   "id": "sekiro",
+   "rubrika": "animanga",
+   "naslov": "Аниме по игри Sekiro почиње 6. јануара",
+   "telo": [
+    "Sekiro: No Defeat, аниме по игри студија FromSoftware, почиње у среду, 6. јануара, на Crunchyroll-у. Има осам епизода, а пред Божић је изашао и главни трејлер.",
+    "Crunchyroll га приказује свуда осим у Јапану, НР Кини, Русији и Белорусији."
+   ],
+   "izvor": "„Отаку стади“, „Гејмдејли“",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%E6%B2%83%E6%87%B8%E5%9C%B0%E8%91%B5%E7%B4%8B%E8%9E%BA%E9%88%BF%E8%92%94%E7%B5%B5%E6%89%93%E5%88%80%2C_Katana-style_mounting_attached_to_a_tachi_forged_by_Sukezane.jpg/960px-%E6%B2%83%E6%87%B8%E5%9C%B0%E8%91%B5%E7%B4%8B%E8%9E%BA%E9%88%BF%E8%92%94%E7%B5%B5%E6%89%93%E5%88%80%2C_Katana-style_mounting_attached_to_a_tachi_forged_by_Sukezane.jpg",
+    "opis": "Јапански мач у музејској поставци",
+    "snimljeno": "22. јуна 2021",
+    "autor": "SLIMHANNYA",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:%E6%B2%83%E6%87%B8%E5%9C%B0%E8%91%B5%E7%B4%8B%E8%9E%BA%E9%88%BF%E8%92%94%E7%B5%B5%E6%89%93%E5%88%80,_Katana-style_mounting_attached_to_a_tachi_forged_by_Sukezane.jpg",
+    "arhivska": true
+   },
+   "najava": "Sekiro: No Defeat, аниме по игри студија FromSoftware, почиње у среду, 6. јануара, на Crunchyroll-у. Има осам епизода, а пред Божић је изашао и главни трејлер.",
+   "objavljeno": "14.16"
   },
   {
    "id": "vreme",
@@ -1779,7 +1998,57 @@
     "Јутрос је за део земље важило упозорење на густу маглу, са видљивошћу испод 200 метара. До 3. јануара биће облачно и нешто топлије, повремено са кишом.",
     {
      "t": "tabela",
-     "naslov": "Највише данас по градовима",
+     "mesta": "Косово и Метохија",
+     "naslov": "Косово и Метохија, °C",
+     "redovi": [
+      [
+       "",
+       "Данас",
+       "Пон",
+       "Уто",
+       "Сре"
+      ],
+      [
+       "Косовска Митровица",
+       "0 до 7",
+       "−1 до 6",
+       "1 до 9",
+       "2 до 9"
+      ],
+      [
+       "Звечан",
+       "−1 до 6",
+       "−1 до 6",
+       "1 до 9",
+       "1 до 9"
+      ],
+      [
+       "Зубин Поток",
+       "0 до 6",
+       "−1 до 7",
+       "1 до 9",
+       "2 до 10"
+      ],
+      [
+       "Зупче",
+       "−1 до 6",
+       "−2 до 6",
+       "1 до 9",
+       "1 до 9"
+      ],
+      [
+       "Приштина",
+       "−2 до 5",
+       "−2 до 5",
+       "0 до 7",
+       "1 до 9"
+      ]
+     ],
+     "izvor": "Извор: Норвешки метеоролошки институт (Yr), прогноза за координате сваког места, стање у 12.27. За данас од 14 часова до поноћи."
+    },
+    {
+     "t": "tabela",
+     "naslov": "Остали градови, највише данас",
      "redovi": [
       [
        "Суботица",
@@ -1814,17 +2083,14 @@
        "6 °C"
       ],
       [
-       "Приштина",
-       "5 °C"
-      ],
-      [
        "Копаоник",
        "0 °C"
       ]
-     ]
+     ],
+     "izvor": "Извор: РХМЗ."
     }
    ],
-   "izvor": "РХМЗ, прогноза од 27. децембра ујутру, преко РТС-а",
+   "izvor": "РХМЗ, прогноза од 27. децембра ујутру, преко РТС-а, Норвешки метеоролошки институт",
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Beograd_u_magli.JPG/960px-Beograd_u_magli.JPG",
     "opis": "Мост на Ади у магли",
@@ -1834,7 +2100,9 @@
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Beograd_u_magli.JPG",
     "arhivska": true
-   }
+   },
+   "objavljeno": "13.20",
+   "izmenjeno": "14.16"
   }
  ]
 }

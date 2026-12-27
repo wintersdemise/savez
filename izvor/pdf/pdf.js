@@ -5,7 +5,7 @@
   const MASTILO = '#1b1713', SIVO = '#6b6257', LINIJA = '#c9c0ae', TAMNA = '#5a5248', BORDO = '#6b1021', PAPIR = '#fbf6e8', STUB = '#b8ad97';
   const MESECI = 'јануар фебруар март април мај јун јул август септембар октобар новембар децембар'.split(' ');
   const DANI = 'недеља понедељак уторак среда четвртак петак субота'.split(' ');
-  const RUBRIKE = { srbija: 'Србија', kim: 'Косово и Метохија', region: 'Регион', svet: 'Свет', ekonomija: 'Економија', bezbednost: 'Безбедност', tehnologija: 'Технологија', sport: 'Спорт', igrice: 'Игрице', analize: 'Анализе', vreme: 'Време' };
+  const RUBRIKE = { srbija: 'Србија', kim: 'Косово и Метохија', region: 'Регион', svet: 'Свет', ekonomija: 'Економија', bezbednost: 'Безбедност', tehnologija: 'Технологија', sport: 'Спорт', igrice: 'Игрице', animanga: 'Аниманга', analize: 'Анализе', vreme: 'Време' };
   const viseIzvora = (s) => { const d = s.split(/, (?=\D)/).filter((x) => !/^(преко|прогноза|од) /.test(x)); return d.length > 1 || / и /.test(d[0].split(' преко')[0]); };
   const uzmi = async (p) => { const o = await fetch(p); if (!o.ok) throw new Error(p + ' ' + o.status); return o; };
   const bajtovi = async (p) => (await uzmi(p)).arrayBuffer();
@@ -121,7 +121,7 @@
         pasus(v.naslov, { f: 'naslov', v: f, k: 1.12, posle: 4 });
         if (v.podnaslov) pasus(v.podnaslov, { f: 'srednje', v: 9.4, k: 1.32, posle: 5 });
         v.telo.forEach(deo);
-        y -= 1; pasus(`${viseIzvora(v.izvor) ? 'Извори' : 'Извор'}: ${v.izvor}`, { v: 7.6, boja: SIVO, posle: 6 });
+        y -= 1; pasus(`Објављено у ${v.objavljeno}${v.izmenjeno ? `, измењено у ${v.izmenjeno}` : ''}. ${viseIzvora(v.izvor) ? 'Извори' : 'Извор'}: ${v.izvor}`, { v: 7.6, boja: SIVO, posle: 6 });
       });
     }
     rubrika('Коришћени извори', 30); pasus(b.izvori.join(', ') + '.', { v: 8.6, posle: 8 });

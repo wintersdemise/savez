@@ -75,6 +75,7 @@ main > .glavna { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 
 .slika { margin: 0; }
 .slika img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--color-paper-2); }
 .slika > a { display: block; text-decoration: none; }
+.slika.cela img { aspect-ratio: 460 / 215; }
 .grafika { display: none; container-type: inline-size; aspect-ratio: 3 / 2; background: var(--color-field); color: var(--color-field-ink); }
 .bez .grafika { display: grid; place-content: center; justify-items: center; text-align: center; } .bez img, .bez figcaption { display: none; }
 .grafika b { font-family: var(--font-display); font-weight: var(--display-weight); font-size: 38cqi; line-height: 1; letter-spacing: -0.04em; } .grafika.srednja b { font-size: 17cqi; } .grafika.duga b { font-size: 12cqi; letter-spacing: -0.02em; }
@@ -94,6 +95,15 @@ main > section.uz-liniju { padding-top: 0; }
 .tri > article { position: relative; }
 .tri > article + article::before { content: ""; position: absolute; inset-block: 0; left: calc(-1 * var(--gap-columns)); border-left: var(--rule-hair) solid var(--color-rule); }
 article h3 + p, article h2 + p { margin-top: var(--space-sm); }
+
+/* Насловна: најновије */
+.najnovije { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: var(--gap-columns); padding-block: var(--space-xl); }
+.najnovije ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md) var(--gap-columns); }
+.najnovije li, .rub li { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); align-items: baseline; }
+.najnovije time, .rub time { font-size: var(--text-sm); color: var(--color-accent); font-variant-numeric: tabular-nums; } .rub time { color: var(--color-muted); }
+.najnovije h3 { font-size: 1.1875rem; line-height: 1.22; }
+.uz-rubriku { display: flex; align-items: center; gap: var(--space-md); } .kad { margin-top: var(--space-xs); }
+.mesta { margin-top: var(--space-xl); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); } .mesta b { font-weight: 500; } .mesta span { white-space: nowrap; }
 
 /* Насловна: депеша */
 main > section.depesa-najava { padding-top: var(--space-2xl); }
@@ -281,23 +291,25 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
 .podnozje a:active, .puno:active { color: var(--color-field-ink); opacity: 0.78; }
 
 @media (min-width: 60.01rem) and (max-width: 75rem) { .prvenstva { column-gap: var(--space-xl); } .liga + .liga::before { left: calc(var(--space-xl) / -2); } }
-@media (min-width: 60.01rem) and (max-width: 64rem) { .traka nav a { font-size: 0.875rem; } .traka nav ul { column-gap: var(--space-xs); } }
-@media (min-width: 64.01rem) and (max-width: 73rem) { .traka nav a { font-size: var(--text-sm); } .traka nav ul { column-gap: var(--space-sm); } }
+@media (min-width: 72.01rem) and (max-width: 84rem) { .traka nav a { font-size: var(--text-sm); } .traka nav ul { column-gap: var(--space-sm); } }
+@media (max-width: 72rem) { /* Дванаест рубрика стаје у један ред тек изнад ове ширине, дотле је мени */
+  .pomocni a { display: none; }
+  .pomocni { gap: var(--space-md); }
+  .meni { display: inline-flex; }
+  .traka nav { display: none; }
+  .traka.otvoren nav { display: block; padding-block: var(--space-xs) var(--space-md); }
+  .traka nav ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 var(--space-lg); }
+  .traka nav a { min-height: 46px; font-size: var(--text-md); border: 0; }
+  .samo-meni { display: block; }
+}
 @media (min-width: 60.01rem) { .js .sadrzaj li:not(.sada) > ol { display: none; } }
 @media (max-width: 60rem) {
   .glava, [data-strana="naslovna"] .glava { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto; align-items: center; column-gap: var(--space-lg); padding-block: var(--space-md); }
   .glava .logo { width: 8.5rem; }
   [data-strana="naslovna"] .glava .logo { width: min(100%, 24rem); grid-row: auto; }
-  .pomocni a { display: none; }
-  .pomocni { gap: var(--space-md); }
-  .meni { display: inline-flex; }
   [data-strana="naslovna"] .izdanje { grid-column: 1 / -1; margin-top: var(--space-sm); flex-wrap: wrap; gap: var(--space-2xs) var(--space-lg); }
   .slogan { font-size: var(--text-md); }
-  .traka nav { display: none; }
-  .traka.otvoren nav { display: block; padding-block: var(--space-xs) var(--space-md); }
-  .traka nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--space-lg); }
-  .traka nav a { min-height: 46px; font-size: var(--text-md); border: 0; }
-  .samo-meni { display: block; }
+  .traka nav ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   main > .glavna { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); padding-block: var(--space-xl); }
   .glavna .slika { order: -1; }
   .prikaz { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); padding-block: var(--space-lg); }
@@ -305,7 +317,7 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
   .tri { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); }
   .tri > article + article::before { display: none; } .tri > article + article { border-top: var(--rule-hair) solid var(--color-rule); padding-top: var(--space-lg); }
   .prvenstva { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-2xl); } .liga + .liga::before, .grupa .liga + .liga::before { display: none; } .liga .stanje { min-height: 0; }
-  .rub { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); }
+  .rub, .najnovije { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); }
   .dani { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); }
   .dani li:nth-child(odd) { padding-left: 0; border-left: 0; }
   .clanak, .depesa-najava > div, .depesa { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); }
@@ -335,4 +347,6 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
 }
 @media (max-width: 30rem) { .traka nav ul { grid-template-columns: max-content minmax(0, 1fr); column-gap: var(--space-md); } .traka nav a { font-size: var(--text-sm); } }
 @media (max-width: 21rem) { .traka nav ul { column-gap: var(--space-xs); letter-spacing: -0.01em; } .traka nav a { font-size: 0.875rem; } }
+@media (max-width: 40rem) { .najnovije ul { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 40rem) { tbody th { white-space: normal; } .zbijena { font-size: clamp(0.8125rem, 3.7vw, 0.9375rem); } .tekst .zbijena :is(td, th) { padding-inline: 0 var(--space-xs); } .zbijena td { white-space: nowrap; } }
 @media (max-width: 22rem) { .dani { grid-template-columns: minmax(0, 1fr); } .dani li { padding-inline: 0; border-left: 0; } }
