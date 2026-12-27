@@ -51,6 +51,8 @@ const veliko = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const br = (b) => String(b.broj ?? b).padStart(3, '0');
 const u = (put) => `@@${put}@@`; // адреса странице, замењује се при писању
 const vestPut = (b, v) => `${br(b)}/${v.id}`;
+/* Ко је писао: поље autor уз вест, а без њега ауторка листа, са везом ка импресуму где пише да је вештачка интелигенција */
+const potpis = (v) => (v.autor && v.autor !== LIST.autorka ? `<span>Пише ${e(v.autor)}</span>` : `<a href="${u('impresum')}">Пише ${e(LIST.autorka)}</a>`);
 const najava = (v) => v.najava || v.podnaslov || '';
 
 /* Делови текста */
@@ -128,7 +130,7 @@ IZDANJA.forEach((b, i) => { // Дневна депеша: цело издање 
     dodaj(vestPut(b, v), v.naslov, najava(v), `
 <div class="container clanak">
   <article><h1>${e(v.naslov)}</h1>${v.podnaslov ? `<p class="podnaslov">${e(v.podnaslov)}</p>` : ''}
-    <p class="potpis sitno">${r.vanMenija ? '' : `<a href="${u(r.put)}">${r.ime}</a>`}<a href="${u('depesa/' + br(b))}">Издање бр. ${br(b)}</a><time datetime="${b.datum}">${datum(b.datum, false)}</time>${v.dopunjeno ? `<span>Допуњено у ${e(v.dopunjeno)}</span>` : ''}</p>
+    <p class="potpis sitno">${r.vanMenija ? '' : `<a href="${u(r.put)}">${r.ime}</a>`}<a href="${u('depesa/' + br(b))}">Издање бр. ${br(b)}</a><time datetime="${b.datum}">${datum(b.datum, false)}</time>${potpis(v)}${v.dopunjeno ? `<span>Допуњено у ${e(v.dopunjeno)}</span>` : ''}</p>
     ${slika(v, { prva: true })}
     <div class="tekst">${v.telo.map((d) => deo(d)).join('')}</div>${izvor(v)}</article>
   ${jos.length ? `<aside class="uz"><h2>Још у рубрици</h2><ul>${jos.map((x) => `<li>${veza(b, x, 3)}</li>`).join('')}</ul></aside>` : ''}
