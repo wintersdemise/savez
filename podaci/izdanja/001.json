@@ -20,7 +20,7 @@
    "najvise": 100,
    "izvor": "Црта",
    "ishod": "Радомир Саичић победио је у првом кругу.",
-   "potvrda": "Победу је објавила Црта. РИК још није прогласио резултате.",
+   "potvrda": "Победу је објавила Црта. РИК још није прогласио коначне резултате.",
    "pobednici": [
     {
      "ime": "Радомир Саичић",
@@ -37,7 +37,7 @@
      }
     }
    ],
-   "izmenjeno": "21.13"
+   "izmenjeno": "21.17"
   }
  },
  "misao": {
@@ -157,7 +157,8 @@
   "РТРС",
   "РСЕ",
   "Портал Машина",
-  "Република"
+  "Република",
+  "„Аваз“"
  ],
  "prvenstva": [
   {
@@ -308,7 +309,7 @@
    "id": "izbori",
    "rubrika": "srbija",
    "naslov": "Студенти поново победили",
-   "podnaslov": "Радомир Саичић, кандидат студената, победио је у првом кругу са 83,7 одсто гласова, објавила је Црта. РИК још није прогласио резултате.",
+   "podnaslov": "Радомир Саичић, кандидат студената, победио је у првом кругу са 83,7 одсто гласова, објавила је Црта. РИК још није прогласио коначне резултате.",
    "telo": [
     "По подацима Црте, за Саичића је гласало око 1,8 милиона људи. Ивица Дачић добио је око 200.000 гласова, а Богољуб Карић око 90.000. За победу у првом кругу потребно је више од половине гласова изашлих.",
     {
@@ -322,7 +323,7 @@
      "najvise": 100,
      "izvor": "Црта",
      "ishod": "Радомир Саичић победио је у првом кругу.",
-     "potvrda": "Победу је објавила Црта. РИК још није прогласио резултате.",
+     "potvrda": "Победу је објавила Црта. РИК још није прогласио коначне резултате.",
      "pobednici": [
       {
        "ime": "Радомир Саичић",
@@ -340,6 +341,9 @@
       }
      ]
     },
+    "Прве, непотпуне резултате објавио је и РИК. На 570 од 8.307 бирачких места Саичић има 77,11 одсто гласова, Дачић 12,95, а Карић 6,1.",
+    "„Искрено верујем да су сви они који су данас гласали, било да су свој глас дали мени или неком другом кандидату, желели бољу и лепшу Србију“, рекао је Саичић у првом обраћању после победе. „Желимо да Србија буде земља на коју ће се други угледати.“",
+    "Поручио је да ће Србија доследно бринути о правима Срба у региону и да ће поштовати улогу парламента. Од будућег мандатара и министара очекује да грађанима јасно кажу шта ће урадити и у ком року.",
     "Црта процењује да је гласало 33,2 одсто уписаних бирача, више од 2,1 милиона људи. На парламентарним изборима у октобру до 18 часова изашло је 64,89 одсто.",
     {
      "t": "medjunaslov",
@@ -419,7 +423,7 @@
      "t": "medjunaslov",
      "tekst": "Шта следи"
     },
-    "Председник се бира на пет година, а мандат почиње кад положи заклетву пред Народном скупштином. То не може пре коначних резултата. Дотле дужност врши председник Скупштине Александар Ћупић. Рок за избор владе је 15. фебруар.",
+    "Председник се бира на пет година, а мандат почиње кад положи заклетву пред Народном скупштином. То не може пре коначних резултата. Дотле дужност врши председник Скупштине Александар Чупић. Рок за избор владе је 15. фебруар.",
     "Податке РИК-а саопштио је директор Републичког завода за статистику Бранко Јосиповић. Не обухватају Косово и Метохију.",
     {
      "t": "stubici",
@@ -521,12 +525,22 @@
        "sat": "21.04",
        "tekst": "Црта: Радомир Саичић победио је у првом кругу са 83,7 одсто гласова. Ивица Дачић има 9,2, а Богољуб Карић 4,1 одсто. Излазност је 33,2 одсто.",
        "izvor": [["Н1", "https://n1info.rs/vesti/crta-radomir-saicic-pobednik-na-predsednickim-izborima-osvojio-837-odsto-glasova"], ["Б92", "https://www.b92.net/info/politika/297218/crta-objavila-prve-preliminarne-rezultate-saicic-osvojio-837-odsto-glasova/vest"]]
+      },
+      {
+       "sat": "21.04",
+       "tekst": "РИК: на 570 од 8.307 бирачких места Саичић има 77,11 одсто гласова, Дачић 12,95, а Карић 6,1. Подаци су непотпуни.",
+       "izvor": [["„Аваз“", "https://avaz.ba/vijesti/region/1098555/objavljeni-prvi-nepotpuni-rezultati-izbora-u-srbiji-saicic-na-77-11-posto-glasova-dacic-ima-12-95"], ["021", "https://www.021.rs/info/srbija/466030/uzivo-blog-radomir-saicic-je-novi-predsednik-srbije"]]
+      },
+      {
+       "sat": "21.10",
+       "tekst": "Саичић у првом обраћању: „Желимо да Србија буде земља на коју ће се други угледати.“",
+       "izvor": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6116047/predsednicki-izbori---crta-u-prvom-krugu-pobedio-saicic-sa-837-odsto-glasova.html"], ["„Курир“", "https://www.kurir.rs/vesti/politika/10204448/prvi-rezultati-predsednickih-izbora-obracanje-saicica"], ["Пинк", "https://pink.rs/politika/838707/prvo-obracanje-radomira-saicica-kao-predsednika-srbije-zelimo-da-srbija-bude-zemlja-na-koju-ce-se-drugi-ugledati"]]
       }
      ]
     }
    ],
-   "izvor": "РТС, Недељник, Танјуг, „Политика“, Инсајдер, „Курир“, „Данас“, „Дневник“, Српскаинфо, Н1, Б92, Мој Нови Сад, „Глас Српске“, РТВ, Жиг инфо, КоССев, Ал Џазира, Председник Републике, „Време“, Пинк",
-   "adrese": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-14-casova-glasalo-1925-odsto-biraca-crta-do-16-casova-glasalo-249-odsto-biraca-.html"], ["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["Танјуг", "https://www.tanjug.rs/srbija/politika/309801/josipovic-do-18-sati-na-izbore-izaslo-3017-odsto-upisanih-biraca/vest"], ["„Политика“", "https://www.politika.rs/scc/clanak/814889/do-16-00-sati-na-izbore-izaslo-24-98-odsto-upisanih-biraca"], ["Инсајдер", "https://insajder.net/prenosimo/crta-do-19-casova-na-predsednicke-izbore-izaslo-318-odsto-biraca"], ["„Курир“", "https://www.kurir.rs/vesti/politika/10204278/rik-saopstio-izlaznost-na-predsednickim-izborima-do-16-casova"], ["„Данас“", "https://www.danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic/"], ["„Дневник“", "https://www.dnevnik.rs/vesti/politika/uzivo-zatvorena-biralista-srbiji-do-19-casova-glasalo-vise-od-dva-miliona-gradjana-izlaznost-znatno-manja-nego-na-prethodnim-izborima-2026-12-27"], ["Српскаинфо", "https://srpskainfo.com/politika/zatvorena-biralista-u-srbiji-moze-li-slaba-izlaznost-dovesti-do-ponavljanja-predsjednickih-izbora/"], ["Н1", "https://n1info.rs/vesti/crta-radomir-saicic-pobednik-na-predsednickim-izborima-osvojio-837-odsto-glasova"], ["Б92", "https://www.b92.net/info/politika/297218/crta-objavila-prve-preliminarne-rezultate-saicic-osvojio-837-odsto-glasova/vest"], ["Мој Нови Сад", "https://www.mojnovisad.com/crta-radomir-saicic-pobedio-u-prvom-krugu-predsednickih-izbora-sa-837-odsto-glasova/"], ["„Глас Српске“", "https://www.glassrpske.com/lat/novosti/srbija/sajcic-pobijedio-u-prvom-krugu-sa-837-odsto-glasova/668741"], ["РТВ", "https://www.rtv.rs/sr_ci/izbori-2026/predsednicki-izbori/radomir-saicic-kandidat-studentskog-pokreta-za-predsednika-republike_1761818.html"], ["Жиг инфо", "https://ziginfo.rs/politika/radomir-saicic-je-kandidat-studentske-liste-za-predsednika-srbije-ovo-je-njegova-politicka-biografija/"], ["КоССев", "https://kossev.info/saicic-razgovori-sa-srbima-sa-kosova-medju-prvim-susretima-ukoliko-budem-izabran-za-predsednika/"], ["Ал Џазира", "https://balkans.aljazeera.net/news/2026/12/23/od-300-fabrika-do-povratka-institucija-sta-obecavaju-kandidati-za-predsjednika-srbije"], ["Председник Републике", "https://www.predsednik.rs/dokumenta/zakon-o-predsedniku"], ["„Време“", "https://vreme.com/vesti/dejan-soskic-mandatar-premijer-nova-vlada/"], ["Пинк", "https://pink.rs/politika/837355/odluceno-ko-ce-vristi-funkciju-predsednika-srbije-posle-27-decembra-doneta-vazna-odluka-u-skupstini"]],
+   "izvor": "РТС, Недељник, Танјуг, „Политика“, Инсајдер, „Курир“, „Данас“, „Дневник“, Српскаинфо, Н1, Б92, Мој Нови Сад, „Глас Српске“, РТВ, Жиг инфо, КоССев, Ал Џазира, Председник Републике, „Време“, Пинк, „Аваз“, 021",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-14-casova-glasalo-1925-odsto-biraca-crta-do-16-casova-glasalo-249-odsto-biraca-.html"], ["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["Танјуг", "https://www.tanjug.rs/srbija/politika/309801/josipovic-do-18-sati-na-izbore-izaslo-3017-odsto-upisanih-biraca/vest"], ["„Политика“", "https://www.politika.rs/scc/clanak/814889/do-16-00-sati-na-izbore-izaslo-24-98-odsto-upisanih-biraca"], ["Инсајдер", "https://insajder.net/prenosimo/crta-do-19-casova-na-predsednicke-izbore-izaslo-318-odsto-biraca"], ["„Курир“", "https://www.kurir.rs/vesti/politika/10204278/rik-saopstio-izlaznost-na-predsednickim-izborima-do-16-casova"], ["„Данас“", "https://www.danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic/"], ["„Дневник“", "https://www.dnevnik.rs/vesti/politika/uzivo-zatvorena-biralista-srbiji-do-19-casova-glasalo-vise-od-dva-miliona-gradjana-izlaznost-znatno-manja-nego-na-prethodnim-izborima-2026-12-27"], ["Српскаинфо", "https://srpskainfo.com/politika/zatvorena-biralista-u-srbiji-moze-li-slaba-izlaznost-dovesti-do-ponavljanja-predsjednickih-izbora/"], ["Н1", "https://n1info.rs/vesti/crta-radomir-saicic-pobednik-na-predsednickim-izborima-osvojio-837-odsto-glasova"], ["Б92", "https://www.b92.net/info/politika/297218/crta-objavila-prve-preliminarne-rezultate-saicic-osvojio-837-odsto-glasova/vest"], ["Мој Нови Сад", "https://www.mojnovisad.com/crta-radomir-saicic-pobedio-u-prvom-krugu-predsednickih-izbora-sa-837-odsto-glasova/"], ["„Глас Српске“", "https://www.glassrpske.com/lat/novosti/srbija/sajcic-pobijedio-u-prvom-krugu-sa-837-odsto-glasova/668741"], ["РТВ", "https://www.rtv.rs/sr_ci/izbori-2026/predsednicki-izbori/radomir-saicic-kandidat-studentskog-pokreta-za-predsednika-republike_1761818.html"], ["Жиг инфо", "https://ziginfo.rs/politika/radomir-saicic-je-kandidat-studentske-liste-za-predsednika-srbije-ovo-je-njegova-politicka-biografija/"], ["КоССев", "https://kossev.info/saicic-razgovori-sa-srbima-sa-kosova-medju-prvim-susretima-ukoliko-budem-izabran-za-predsednika/"], ["Ал Џазира", "https://balkans.aljazeera.net/news/2026/12/23/od-300-fabrika-do-povratka-institucija-sta-obecavaju-kandidati-za-predsjednika-srbije"], ["Председник Републике", "https://www.predsednik.rs/dokumenta/zakon-o-predsedniku"], ["„Време“", "https://vreme.com/vesti/dejan-soskic-mandatar-premijer-nova-vlada/"], ["Пинк", "https://pink.rs/politika/837355/odluceno-ko-ce-vristi-funkciju-predsednika-srbije-posle-27-decembra-doneta-vazna-odluka-u-skupstini"], ["„Аваз“", "https://avaz.ba/vijesti/region/1098555/objavljeni-prvi-nepotpuni-rezultati-izbora-u-srbiji-saicic-na-77-11-posto-glasova-dacic-ima-12-95"], ["021", "https://www.021.rs/info/srbija/466030/uzivo-blog-radomir-saicic-je-novi-predsednik-srbije"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg/960px-House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg",
     "opis": "Дом Народне скупштине у Београду",
@@ -538,7 +552,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "21.13"
+   "izmenjeno": "21.17"
   },
   {
    "id": "kandidati",
