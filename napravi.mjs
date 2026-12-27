@@ -62,6 +62,8 @@ const VERZIJA = (() => { const h = createHash('sha256');
   const idi = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) { const p = path.join(d, f.name); if (f.isDirectory()) idi(p); else h.update(f.name).update(fs.readFileSync(p)); } };
   idi(path.join(K, 'izvor')); idi(path.join(K, 'podaci')); return h.digest('hex').slice(0, 10); })();
 const e = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+/* Адреса листа у тексту постаје веза. {posta} у podaci/stranice.json је адреса из list.json */
+const saPostom = (s) => { const m = LIST.elektronskaAdresa, t = e(s).replaceAll('{posta}', m); return m ? t.replaceAll(m, `<a href="mailto:${m}">${m}</a>`) : t; };
 const MESECI = 'јануар фебруар март април мај јун јул август септембар октобар новембар децембар'.split(' ');
 const DANI = 'недеља понедељак уторак среда четвртак петак субота'.split(' ');
 const deoDatuma = (iso) => iso.split('-').map(Number);
@@ -98,16 +100,16 @@ const stubici = (b) => { const max = b.najvise || Math.max(...b.redovi.map((r) =
 const omot = (b, sadrzaj, klasa = '') => `<figure${klasa ? ` class="${klasa}"` : ''}>${b.naslov ? `<figcaption class="naslov-prikaza">${e(b.naslov)}</figcaption>` : ''}${sadrzaj}${b.izvor ? `<p class="sitno">${e(b.izvor)}</p>` : ''}</figure>`;
 const tabela = (b) => {
   const [z, ...ostalo] = b.redovi[0][0] === '' ? b.redovi : [null, ...b.redovi];
-  return `<table${b.mesta ? ' class="zbijena"' : z ? ' class="slozi"' : ''}>${z ? `<thead><tr>${z.map((c) => (c ? `<th scope="col">${e(c)}</th>` : '<td></td>')).join('')}</tr></thead>` : ''}<tbody>${ostalo.map((r) => `<tr><th scope="row">${e(r[0])}</th>${r.slice(1).map((c, i) => `<td${z ? ` data-l="${e(z[i + 1])}"` : ''}>${e(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+  return `<table${b.mesta ? ' class="zbijena"' : z ? ' class="slozi"' : ''}>${z ? `<thead><tr>${z.map((c) => (c ? `<th scope="col">${e(c)}</th>` : '<td></td>')).join('')}</tr></thead>` : ''}<tbody>${ostalo.map((r) => `<tr><th scope="row">${e(r[0])}</th>${r.slice(1).map((c, i) => `<td${z ? ` data-l="${e(z[i + 1])}"` : ''}>${saPostom(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 };
-const impresum = () => ({ t: 'tabela', siroko: true, redovi: [['Назив', 'САВЕЗ, дневни информативни лист'], ['Основан', LIST.osnovan], ['Оснивач', LIST.osnivac], ['Издавач', LIST.izdavac], ['Главни уредник', LIST.glavniUrednik], ['Ауторка текстова', `${LIST.autorka}, вештачка интелигенција`], ['Седиште', LIST.sediste], ['Језик издања', 'српски'], ['Писмо', 'ћирилица'], ['Периодика', 'дневна'], ['Формат', 'дигитално издање'], ['Области извештавања', 'политика, економија, технологија, међународни односи и друштво']] });
+const impresum = () => ({ t: 'tabela', siroko: true, redovi: [['Назив', 'САВЕЗ, дневни информативни лист'], ['Основан', LIST.osnovan], ['Оснивач', LIST.osnivac], ['Издавач', LIST.izdavac], ['Главни уредник', LIST.glavniUrednik], ['Ауторка текстова', `${LIST.autorka}, вештачка интелигенција`], ['Седиште', LIST.sediste], ...(LIST.elektronskaAdresa ? [['Електронска адреса', LIST.elektronskaAdresa]] : []), ['Језик издања', 'српски'], ['Писмо', 'ћирилица'], ['Периодика', 'дневна'], ['Формат', 'дигитално издање'], ['Области извештавања', 'политика, економија, технологија, међународни односи и друштво']] });
 const kontakt = () => ({ t: 'tabela', siroko: true, redovi: [['Издавач', LIST.izdavac], ['Седиште', LIST.sediste], ['Електронска адреса', LIST.elektronskaAdresa || 'још није објављена']] });
 /* Резултати избора: без потврде стоји „Прелиминарни резултати“, а исход само уз навод ко га је потврдио */
 const rezNaslov = (b) => (b.konacno ? 'Коначни резултати' : 'Прелиминарни резултати');
 const rezOpis = (b) => `Обрађено је ${b.obradjeno.toLocaleString('de-DE')} одсто ${b.jedinica || 'гласова'}, пресек у ${b.presek}.`;
 const rezIshod = (b) => (b.ishod ? `<p class="ishod">${e(b.ishod)} ${e(b.potvrda)}</p>` : '');
 const deo = (b, n = 2) => {
-  if (typeof b === 'string') return `<p>${e(b)}</p>`;
+  if (typeof b === 'string') return `<p>${saPostom(b)}</p>`;
   if (b.t === 'impresum') return deo(impresum());
   if (b.t === 'kontakt') return deo(kontakt());
   if (b.t === 'medjunaslov') return `<h${n}>${e(b.tekst)}</h${n}>`;
@@ -275,9 +277,12 @@ ${s === NEMA ? '<meta name="robots" content="noindex">' : `<meta property="og:ur
 </header>
 <main id="sadrzaj" tabindex="-1">${s.html}<div class="kraj"></div></main>
 <footer class="podnozje"><div class="container">
-  <div class="gore"><a class="logo" href="${u('')}" aria-label="Савез, на насловну"><span></span></a><p class="slogan">${e(LIST.slogan)}</p></div>
-  <ul>${[...VEZE, ...DODATNE].map((v) => a(v)).join('')}</ul>
-  <p class="adresa">Издаје ${e(LIST.izdavac)}. ${e(LIST.sediste)}.</p>
+  <div class="stubac">
+    <div><a class="logo" href="${u('')}" aria-label="Савез, на насловну"><span></span></a><p class="slogan">${e(LIST.slogan)}</p></div>
+    <div><h2>Рубрике</h2><ul class="dvoje">${VEZE.map((v) => a(v)).join('')}</ul></div>
+    <div><h2>О листу</h2><ul>${DODATNE.map((v) => a(v)).join('')}</ul></div>
+    <div class="izdavac"><h2>Издавач</h2><p>${e(LIST.izdavac)}, ${NAJNOVIJE.datum.slice(0, 4)}.<br>${e(LIST.sediste)}</p>${LIST.elektronskaAdresa ? `<p>${saPostom(LIST.elektronskaAdresa)}</p>` : ''}<p class="sitno">Текстове пише ${e(LIST.autorka)}, вештачка интелигенција.</p></div>
+  </div>
 </div></footer>
 <script src="${koren}savez.js?v=${VERZIJA}"></script>${kraj}
 </body>
