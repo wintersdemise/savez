@@ -316,8 +316,10 @@ const tekstVesti = (v) => v.telo.flatMap((d) => { if (typeof d === 'string') ret
 const PRETRAGA = {};
 for (const b of IZDANJA) (PRETRAGA[b.datum.slice(0, 7)] ??= []).push(...b.vesti.map((v) => ({ p: vestPut(b, v), n: v.naslov, j: najava(v), t: [v.podnaslov !== najava(v) && v.podnaslov, tekstVesti(v)].filter(Boolean).join(' '), o: [R[v.rubrika], odeljak(v), ...(v.kraj || []).map((id) => SVE_STRANE_ODELJAKA[id])].filter(Boolean).map((x) => x.ime), d: b.datum, s: v.objavljeno })));
 const MESECI_PRETRAGE = Object.keys(PRETRAGA).sort().reverse();
-const LUPA = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>';
-const trazi = (jos = '') => `<form class="trazi" role="search" action="${u('pretraga')}"${jos}><label for="upit">Реч, име или место</label><div><input id="upit" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button class="dugme puno" type="submit">Тражи</button></div></form>`;
+const ikona = (crtez, klasa = '') => `<svg${klasa ? ` class="${klasa}"` : ''} viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${crtez}</svg>`;
+const LUPA = ikona('<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>');
+const MESEC = ikona('<path d="M20 14.2A8.3 8.3 0 0 1 9.8 4 8.3 8.3 0 1 0 20 14.2Z"/>', 'mesec-ik'), SUNCE = ikona('<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>', 'sunce-ik');
+const trazi = (jos = '') => `<form class="trazi" role="search" action="${u('pretraga')}"${jos}><label for="upit">Реч, име или место</label><div><input id="upit" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button class="dugme puno" type="submit" aria-label="Тражи" title="Тражи">${LUPA}</button></div></form>`;
 dodaj('pretraga', 'Претрага', 'Претрага вести у свим издањима листа Савез, ћирилицом или латиницом.', `
 <section class="container vrh-strane"><h1>Претрага</h1>${trazi(` data-meseci="${MESECI_PRETRAGE.join(',')}"`)}<p class="nadjeno" id="nadjeno" role="status">Тражи по свим издањима, ћирилицом или латиницом.</p><noscript><p>Претрага ради само са укљученим Јаваскриптом. Сва издања су у <a href="${u('arhiva')}">Архиви</a>.</p></noscript></section>
 <section class="container nalazi"><ul class="redovi" id="rezultati-pretrage"></ul><p class="jos-nadjenog"><button class="dugme" type="button" id="jos-pretrage" hidden>Прикажи још</button></p></section>`);
@@ -407,8 +409,7 @@ ${s === NEMA ? '<meta name="robots" content="noindex">' : `<meta property="og:ur
       ${dnevno}
       <a href="${u('arhiva')}"${s.tek === 'arhiva' ? ' aria-current="page"' : ''}>Архива</a>
       <a href="${u('o-nama')}"${s.tek === 'o-nama' ? ' aria-current="page"' : ''}>О нама</a>
-      <a class="lupa" href="${u('pretraga')}"${s.tek === 'pretraga' ? ' aria-current="page"' : ''}>${LUPA}<span>Претрага</span></a>
-      <button class="tema" type="button">Тамна<span> тема</span></button>
+      <span class="ikonice"><a class="lupa" href="${u('pretraga')}" aria-label="Претрага" title="Претрага"${s.tek === 'pretraga' ? ' aria-current="page"' : ''}>${LUPA}</a><button class="tema" type="button" aria-label="Тамна тема" title="Тамна тема">${MESEC}${SUNCE}</button></span>
       <button class="meni" type="button" aria-expanded="false" aria-controls="navigacija" aria-label="Мени"><span class="crtice" aria-hidden="true"><i></i><i></i><i></i></span></button>
     </div>
     <div class="izdanje"><p class="slogan">${e(LIST.slogan)}</p>${ulaz(NAJNOVIJE)}</div>
