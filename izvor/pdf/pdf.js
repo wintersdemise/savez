@@ -93,7 +93,7 @@
 
     if (b.misao) {
       const m = b.misao; pasus('Мисао дана', { f: 'srednje', v: 8.6, boja: BORDO, posle: 1 });
-      pasus(`„${m.citat}“`, { f: 'obicno', v: 15, k: 1.18, posle: 3 }); pasus(m.autor, { v: 8.6, posle: 0 }); pasus(m.delo + (m.prevod ? `, превод: ${m.prevod}` : ''), { f: 'kurziv', v: 8.6, posle: 0 }); pasus(m.mesto, { v: 8.6, boja: SIVO, posle: 12 });
+      pasus(`„${m.citat}“`, { f: 'obicno', v: 15, k: 1.18, posle: 3 }); pasus(m.autor, { v: 8.6, posle: 0 }); pasus(m.delo + (m.prevod ? `, превод: ${m.prevod}` : ''), { f: 'kurziv', v: 8.6, posle: 12 });
     }
     const rubrika = (ime, rezerva) => { if (!naVrhu()) y += 8; treba(34 + rezerva); dupla(X(), y, SIR); y += 9; pasus(ime, { f: 'naslov', v: 17, k: 1.12, posle: 7 }); };
     for (const [id, ime] of Object.entries(RUBRIKE)) {

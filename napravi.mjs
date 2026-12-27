@@ -71,7 +71,7 @@ const ulaz = (b) => `<a class="dugme puno" href="${u('depesa/' + br(b))}"><b>О�
 const veza = (b, v, n) => `<h${n}><a href="${u(vestPut(b, v))}">${e(v.naslov)}</a></h${n}>`;
 const linija = '<hr class="dupla">';
 const misao = (b) => { const m = b.misao; if (!m) return ''; const [, mes, d] = deoDatuma(b.datum);
-  return `<figure class="misao"><figcaption><span class="tema-dana">Мисао дана</span><time datetime="${b.datum}">${d}. ${MESECI[mes - 1]}</time></figcaption><blockquote>„${e(m.citat)}“</blockquote><p>${e(m.autor)}<br><cite>${e(m.delo)}</cite>, ${e(m.mesto)}${m.prevod ? `, превод: ${e(m.prevod)}` : ''}</p></figure>`; };
+  return `<figure class="misao"><figcaption><span class="tema-dana">Мисао дана</span><time datetime="${b.datum}">${d}. ${MESECI[mes - 1]}</time></figcaption><blockquote>„${e(m.citat)}“</blockquote><p>${e(m.autor)}<br><cite>${e(m.delo)}</cite>${m.prevod ? `, превод: ${e(m.prevod)}` : ''}</p></figure>`; };
 const pdf = (b) => `<button class="dugme" type="button" data-pdf="${br(b)}">Преузми PDF</button>`;
 
 /* Странице: svaka враћа { put, naslov, opis, tek, html } */
@@ -88,7 +88,7 @@ const dodaj = (put, naslov, opis, html, tek = put) => strane.push({ put, naslov,
   ${p ? `<div class="prikaz"><p class="velika">${e(p.brojka)}</p><p>${e(p.opis)}</p>${p.redovi ? stubici(p) : ''}<p class="sitno">${e(p.izvor)}</p></div>` : ''}
 </section>
 <section class="container uz-liniju">${linija}<div class="tri">${tri.map((v) => `<article>${veza(b, v, 2)}<p>${e(najava(v))}</p><p class="sitno"><a class="tiha" href="${u(R[v.rubrika].put)}">${R[v.rubrika].ime}</a></p></article>`).join('')}</div></section>
-<section class="container depesa-najava">${linija}<div><div><h2><a href="${u('depesa')}">Дневна депеша</a></h2><p class="podnaslov">Преглед најважнијих вести дана, са списком коришћених извора. Пише ${e(LIST.autorka)}.</p><p class="ulaz">${ulaz(b)}</p></div>${misao(b)}</div></section>
+<section class="container depesa-najava">${linija}<div><div><h2><a href="${u('depesa')}">Дневна депеша</a></h2><p class="podnaslov">Преглед најважнијих вести дана.</p><p class="ulaz">${ulaz(b)}</p></div>${misao(b)}</div></section>
 <section class="container" aria-label="Преглед по рубрикама">${MENI.map((r) => { const v = b.vesti.filter((x) => x.rubrika === r.id && !gore.has(x)); return v.length ? `<div class="rub"><h2><a href="${u(r.put)}">${r.ime}</a></h2><div><ul>${v.slice(0, 3).map((x) => `<li>${veza(b, x, 3)}</li>`).join('')}</ul></div></div>` : ''; }).join('')}</section>
 ${dani ? `<section class="traka-vreme"><div class="container"><h2><a href="${u(vestPut(b, vreme))}">${e(vreme.naslov)}</a></h2><ul class="dani">${dani.redovi.slice(1, 5).map((d) => `<li><p>${e(d[0])}</p><b>${e(d[2])} °C</b><p class="sitno">Јутро ${e(d[1])} °C. ${e(veliko(d[3]))}.</p></li>`).join('')}</ul></div></section>` : ''}`);
 }
@@ -99,7 +99,7 @@ IZDANJA.forEach((b, i) => { // Дневна депеша: цело издање 
   const susedi = nov || star ? `<p class="brojevi-veze">${star ? `<a class="veza" href="${u('depesa/' + br(star))}">Претходно издање</a>` : ''}${nov ? `<a class="veza" href="${u(i === 1 ? 'depesa' : 'depesa/' + br(nov))}">Следеће издање</a>` : ''}</p>` : '';
   const html = `
 <section class="container vrh-strane"><h1>Дневна депеша</h1><p class="podnaslov">${opis}</p>
-  <p class="sitno">Пише ${e(LIST.autorka)}, вештачка интелигенција. ${e(b.napomena)}</p><p class="brojevi-veze">${pdf(b)}<span class="sitno" role="status" data-pdf-poruka></span></p>${susedi}${misao(b)}</section>
+  <p class="sitno">${e(b.napomena)}</p><p class="brojevi-veze">${pdf(b)}<span class="sitno" role="status" data-pdf-poruka></span></p>${susedi}${misao(b)}</section>
 <div class="container"><div class="depesa">
 <nav class="sadrzaj" aria-label="Садржај издања"><button type="button" class="sadrzaj-dugme" aria-expanded="false" aria-controls="sadrzaj-spisak"><span>Садржај</span><span class="gde">${rub[0].r.ime}</span></button>
   <ol id="sadrzaj-spisak">${rub.map(({ r, v }) => `<li data-r="r-${r.id}"><a href="#r-${r.id}">${r.ime}</a><ol>${v.map((x) => `<li><a href="#v-${x.id}">${e(x.naslov)}</a></li>`).join('')}</ol></li>`).join('')}<li data-r="r-izvori"><a href="#r-izvori">Коришћени извори</a></li></ol></nav>
