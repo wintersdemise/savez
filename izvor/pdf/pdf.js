@@ -5,7 +5,6 @@
   const MASTILO = '#1b1713', SIVO = '#6b6257', LINIJA = '#c9c0ae', TAMNA = '#5a5248', BORDO = '#6b1021', PAPIR = '#fbf6e8', STUB = '#b8ad97';
   const MESECI = 'јануар фебруар март април мај јун јул август септембар октобар новембар децембар'.split(' ');
   const DANI = 'недеља понедељак уторак среда четвртак петак субота'.split(' ');
-  const RUBRIKE = { srbija: 'Србија', kim: 'Косово и Метохија', region: 'Регион', svet: 'Свет', ekonomija: 'Економија', bezbednost: 'Безбедност', tehnologija: 'Технологија', sport: 'Спорт', igrice: 'Игрице', animanga: 'Аниманга', analize: 'Анализе', vreme: 'Време' };
   const viseIzvora = (s) => { const d = s.split(/, (?=\D)/).filter((x) => !/^(преко|прогноза|од) /.test(x)); return d.length > 1 || / и /.test(d[0].split(' преко')[0]); };
   const uzmi = async (p) => { const o = await fetch(p); if (!o.ok) throw new Error(p + ' ' + o.status); return o; };
   const bajtovi = async (p) => (await uzmi(p)).arrayBuffer();
@@ -112,12 +111,14 @@
       for (const [ime, k] of [['Последње', l.poslednje], ['Наредно', l.naredno]]) if (k) { treba(40); pasus(`${ime}, ${k.kolo}. коло, ${k.kada}`.replace(/\.$/, ''), { f: 'srednje', v: 8.6, posle: 1 }); pasus(k.redovi.map(([a, c, r]) => `${a} - ${c}${r ? ' ' + r : ''}`).join(', ') + '.', { v: 8.6, posle: 4 }); }
       pasus(`Стање: ${l.presek} ${viseIzvora(l.izvor) ? 'Извори' : 'Извор'}: ${l.izvor}`, { v: 7.6, boja: SIVO, posle: 6 });
     };
-    for (const [id, ime] of Object.entries(RUBRIKE)) {
+    for (const [id, ime, odeljci] of b.rubrike) {
       const vesti = b.vesti.filter((v) => v.rubrika === id), lige = (id === 'sport' && b.prvenstva) || [];
       if (lige.length) { rubrika(ime, 130); lige.forEach(liga); y += 4; }
       vesti.forEach((v, i) => {
-        const glavna = v.id === b.naslovna.glavna, f = glavna ? 17 : 12.6, h = visina(v.naslov, 'naslov', f, 1.12) + (v.podnaslov ? visina(v.podnaslov, 'srednje', 9.4, 1.32) + 6 : 0) + 34;
+        const odeljak = v.odeljak && v.odeljak !== vesti[i - 1]?.odeljak && odeljci.find(([o]) => o === v.odeljak);
+        const glavna = v.id === b.naslovna.glavna, f = glavna ? 17 : 12.6, h = visina(v.naslov, 'naslov', f, 1.12) + (v.podnaslov ? visina(v.podnaslov, 'srednje', 9.4, 1.32) + 6 : 0) + (odeljak ? 20 : 0) + 34;
         if (!i && !lige.length) rubrika(ime, h); else { if (!naVrhu()) y += 3; treba(h + 8); if (!naVrhu()) { crta(X(), y, SIR); y += 8; } }
+        if (odeljak) pasus(odeljak[1], { f: 'srednje', v: 11, boja: BORDO, posle: 5 });
         pasus(v.naslov, { f: 'naslov', v: f, k: 1.12, posle: 4 });
         if (v.podnaslov) pasus(v.podnaslov, { f: 'srednje', v: 9.4, k: 1.32, posle: 5 });
         v.telo.forEach(deo);

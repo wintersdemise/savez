@@ -60,7 +60,14 @@ node napravi.mjs
 
 - `prvenstva`: стални одељак у Спорту (на врху рубрике, у депеши и у PDF-у). За сваку лигу: `id`, `naziv`, `kratko` (за скок на телефону), `stanje` (траје ли пауза и кад се наставља), `tabela` са редовима `[клуб, одиграно, бодови]` по редоследу, `poslednje` и `naredno` (`kolo`, `kada`, `redovi` са `[домаћин, гост, резултат]`), `izvor` и `presek`. У новом издању мењају се само ови подаци. Ако издање нема `prvenstva`, рубрика приказује последње познато стање.
 
-Рубрике: `srbija`, `kim`, `region`, `svet`, `ekonomija`, `bezbednost`, `tehnologija`, `sport`, `igrice`, `animanga`, `analize` и `vreme` (прогноза, ван менија).
+Рубрике са одељцима (поље `odeljak` уз `rubrika`):
+
+- `srbija`: `kim` (Косово и Метохија), `beograd` (и измене у градском превозу, ГСП), `vojvodina`, `centralna-srbija`. Вест која није везана за крај (избори, влада, Скупштина) нема `odeljak` и стоји на врху рубрике.
+- `srpske-zemlje`: `republika-srpska`, `crna-gora`, `srbi-u-susedstvu` (вести о Србима у Хрватској, Федерацији БиХ, Северној Македонији, Албанији, Мађарској, Румунији и Словенији). Овде је `odeljak` обавезан.
+- Обичне вести из тих држава, без везе са Србима, иду у `region`, као и заједничке институције БиХ. Вести из Републике Српске и Црне Горе иду у `srpske-zemlje`.
+- Одељак без вести се не приказује. Косово и Метохија има и своју страну, `/kosovo-i-metohija/`. Рубрике су у `RUBRIKE`, а одељци у `ODELJCI`, на врху `napravi.mjs`; PDF их узима одатле.
+
+Рубрике: `srbija`, `srpske-zemlje`, `region`, `svet`, `ekonomija`, `bezbednost`, `tehnologija`, `sport`, `igrice`, `animanga`, `analize` и `vreme` (прогноза, ван менија).
 
 У `telo` иде обичан пасус као текст, или:
 

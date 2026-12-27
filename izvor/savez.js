@@ -76,6 +76,17 @@
     if (x.classList.contains('sadrzaj-dugme')) spisak(x.parentElement, x.getAttribute('aria-expanded') !== 'true');
     if (x.matches('a')) { otvori(false); const s = x.closest('.sadrzaj'); if (s) spisak(s, false); }
   });
+  /* Стрелица за повратак на врх: види се тек кад се одмакне од врха */
+  const strelica = () => document.querySelectorAll('.na-vrh').forEach((x) => x.classList.toggle('vidi', scrollY > innerHeight * 0.75));
+  addEventListener('scroll', strelica, { passive: true });
+  document.addEventListener('click', (d) => {
+    if (!d.target.closest?.('.na-vrh')) return;
+    d.preventDefault();
+    document.querySelector('.glava .logo')?.focus({ preventScroll: true });
+    scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+  strelica();
+
   window.savezStrana = gdeSam;
   gdeSam();
 }
