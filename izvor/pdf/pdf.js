@@ -11,9 +11,9 @@
   const bajtovi = async (p) => (await uzmi(p)).arrayBuffer();
   const datum = (iso) => { const [g, m, d] = iso.split('-').map(Number); return `${DANI[new Date(Date.UTC(g, m - 1, d)).getUTCDay()]}, ${d}. ${MESECI[m - 1]} ${g}.`; };
 
-  window.savezPdf = async (put, n) => {
+  window.savezPdf = async (put, n, verzija = '') => {
     const slova = { obicno: 'spectral-400.ttf', srednje: 'spectral-500.ttf', kurziv: 'spectral-400i.ttf', naslov: 'source-serif-900.ttf', ro: 'noto-ro.ttf' };
-    const [b, L, logo, ...fontovi] = await Promise.all([uzmi(`${put}izdanja/${n}.json`).then((o) => o.json()), uzmi(`${put}izdanja/list.json`).then((o) => o.json()), bajtovi(put + 'pdf/logo.png'), ...Object.values(slova).map((f) => bajtovi(put + 'pdf/' + f))]);
+    const [b, L, logo, ...fontovi] = await Promise.all([uzmi(`${put}izdanja/${n}.json${verzija}`).then((o) => o.json()), uzmi(`${put}izdanja/list.json${verzija}`).then((o) => o.json()), bajtovi(put + 'pdf/logo.png'), ...Object.values(slova).map((f) => bajtovi(put + 'pdf/' + f))]);
     const doc = new window.PDFDocument({ size: 'A4', margin: 0, bufferPages: true, autoFirstPage: false, lang: 'sr-Cyrl', info: { Title: `Савез, издање бр. ${n}`, Author: L.autorka.replace(/^ろ \((.*)\)$/, '$1'), Subject: L.slogan } });
     const komadi = [];
     const kraj = new Promise((da, ne) => { doc.on('data', (d) => komadi.push(d)); doc.on('end', () => da(new Blob(komadi, { type: 'application/pdf' }))); doc.on('error', ne); });

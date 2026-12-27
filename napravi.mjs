@@ -3,6 +3,7 @@
 //   pregled/  исти сајт у једној страници, за приватан преглед (node napravi.mjs --pregled)
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const K = path.dirname(fileURLToPath(import.meta.url));
@@ -37,6 +38,10 @@ for (const b of IZDANJA) {
   for (const id of [b.naslovna.glavna, ...b.naslovna.istaknute]) if (!ids.includes(id)) throw new Error(gde + 'насловна тражи вест које нема: ' + id);
 }
 
+/* Ознака верзије уз CSS и скрипте, да прегледач после сваке објаве не споји нову страну са старим изгледом */
+const VERZIJA = (() => { const h = createHash('sha256');
+  const idi = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) { const p = path.join(d, f.name); if (f.isDirectory()) idi(p); else h.update(f.name).update(fs.readFileSync(p)); } };
+  idi(path.join(K, 'izvor')); idi(path.join(K, 'podaci')); return h.digest('hex').slice(0, 10); })();
 const e = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const MESECI = 'јануар фебруар март април мај јун јул август септембар октобар новембар децембар'.split(' ');
 const DANI = 'недеља понедељак уторак среда четвртак петак субота'.split(' ');
@@ -169,9 +174,9 @@ const omotStrane = (s, koren, { glava = '', kraj = '' } = {}) => {
 <meta property="og:locale" content="sr_RS">
 <link rel="icon" href="${koren}slike/ikona.png">
 <script>document.documentElement.classList.add('js'); try { const m = localStorage.getItem('savez-tema'); if (m === 'light' || m === 'dark') document.documentElement.dataset.mode = m; } catch {}</script>
-<link rel="stylesheet" href="${koren}savez.css">
+<link rel="stylesheet" href="${koren}savez.css?v=${VERZIJA}">
 </head>
-<body data-strana="${s.put ? 'unutra' : 'naslovna'}" data-koren="${koren}">
+<body data-strana="${s.put ? 'unutra' : 'naslovna'}" data-koren="${koren}" data-verzija="${VERZIJA}">
 <a class="preskoci" href="#sadrzaj">На садржај стране</a>
 <header>
   <div class="container glava">
@@ -193,7 +198,7 @@ const omotStrane = (s, koren, { glava = '', kraj = '' } = {}) => {
   <ul>${[...VEZE, ...DODATNE].map((v) => a(v)).join('')}</ul>
   <p class="adresa">Издаје ${e(LIST.izdavac)}. ${e(LIST.sediste)}.</p>
 </div></footer>
-<script src="${koren}savez.js"></script>${kraj}
+<script src="${koren}savez.js?v=${VERZIJA}"></script>${kraj}
 </body>
 </html>
 `;
@@ -204,6 +209,8 @@ const upisi = (p, s) => { fs.mkdirSync(path.dirname(p), { recursive: true }); fs
 const zajednicko = (kuda) => {
   fs.rmSync(kuda, { recursive: true, force: true });
   fs.cpSync(path.join(K, 'izvor'), kuda, { recursive: true });
+  const css = path.join(kuda, 'savez.css');
+  upisi(css, fs.readFileSync(css, 'utf8').replace(/(@import url\("[^"]+\.css)/g, `$1?v=${VERZIJA}`));
   for (const b of IZDANJA) upisi(path.join(kuda, 'izdanja', br(b) + '.json'), JSON.stringify(b));
   upisi(path.join(kuda, 'izdanja/list.json'), JSON.stringify(LIST));
 };
@@ -215,7 +222,7 @@ if (process.argv.includes('--pregled')) {
   upisi(path.join(kuda, 'strane.json'), '{\n' + [...strane, NEMA].map((s) => JSON.stringify(k(s.put)) + ':' + JSON.stringify({ naslov: s.naslov, tek: k(s.tek), html: h(s.html) })).join(',\n') + '\n}\n');
   const opis = '<meta name="claude:search" content="Сајт дневног листа Савез на српском, ћирилицом. Насловна са темом дана, рубрике, Дневна депеша са целим издањем, садржајем и изворима, архива, уређивачка политика и импресум. Новински изглед на белој подлози са великим логом, серифним насловима и бордо акцентом, у светлој и тамној теми. News site, daily newspaper.">';
   fs.copyFileSync(path.join(K, 'izvor/pregled.js'), path.join(kuda, 'pregled.js'));
-  upisi(path.join(kuda, 'index.html'), h(omotStrane({ ...strane[0], naslov: '' }, './', { glava: '\n' + opis, kraj: '\n<script src="./pregled.js"></script>' })));
+  upisi(path.join(kuda, 'index.html'), h(omotStrane({ ...strane[0], naslov: '' }, './', { glava: '\n' + opis, kraj: `\n<script src="./pregled.js?v=${VERZIJA}"></script>` })));
   console.log('pregled:', strane.length, 'страна');
 } else {
   const kuda = path.join(K, 'gotovo');

@@ -17,7 +17,7 @@
     if (h === 'sadrzaj') return main.focus();
     if (/^[rv]-/.test(h)) { mesto = h; h = /^depesa/.test(sada) ? sada : 'depesa'; }
     if (h !== sada) {
-      try { strane ??= await (await fetch('./strane.json')).json(); } catch { return; }
+      try { strane ??= await (await fetch('./strane.json?v=' + document.body.dataset.verzija)).json(); } catch { return; }
       if (!prvi) mesta.set(sada, visina);
       const s = strane[h] || strane['404'];
       sada = h;

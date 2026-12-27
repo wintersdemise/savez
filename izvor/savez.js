@@ -2,7 +2,7 @@
 // Савез: тема, мени, садржај депеше и PDF. Све странице се читају и без ове датотеке.
 {
   const koren = document.documentElement, tamni = matchMedia('(prefers-color-scheme: dark)');
-  const put = document.body.dataset.koren;
+  const put = document.body.dataset.koren, verzija = '?v=' + document.body.dataset.verzija;
 
   /* Тема */
   const tamna = () => (koren.dataset.mode || koren.dataset.theme || (tamni.matches ? 'dark' : 'light')) === 'dark';
@@ -58,9 +58,9 @@
     const poruka = document.querySelector('[data-pdf-poruka]'), n = dugme.dataset.pdf;
     dugme.disabled = true; dugme.setAttribute('aria-busy', 'true'); poruka.textContent = 'Правим PDF…';
     try {
-      lib ??= ucitaj(put + 'pdf/pdfkit.standalone.js').then(() => ucitaj(put + 'pdf/pdf.js'));
+      lib ??= ucitaj(put + 'pdf/pdfkit.standalone.js').then(() => ucitaj(put + 'pdf/pdf.js' + verzija));
       await lib;
-      const blob = await window.savezPdf(put, n), ime = `Савез-${n}.pdf`;
+      const blob = await window.savezPdf(put, n, verzija), ime = `Савез-${n}.pdf`;
       const d = await domacin;
       if (d) await d.save({ filename: ime, data: blob });
       else { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = ime; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
