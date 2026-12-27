@@ -314,7 +314,7 @@ const LUPA = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke
 const trazi = (jos = '') => `<form class="trazi" role="search" action="${u('pretraga')}"${jos}><label for="upit">Реч, име или место</label><div><input id="upit" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button class="dugme puno" type="submit">Тражи</button></div></form>`;
 dodaj('pretraga', 'Претрага', 'Претрага вести у свим издањима листа Савез, ћирилицом или латиницом.', `
 <section class="container vrh-strane"><h1>Претрага</h1>${trazi(` data-meseci="${MESECI_PRETRAGE.join(',')}"`)}<p class="nadjeno" id="nadjeno" role="status">Тражи по свим издањима, ћирилицом или латиницом.</p><noscript><p>Претрага ради само са укљученим Јаваскриптом. Сва издања су у <a href="${u('arhiva')}">Архиви</a>.</p></noscript></section>
-<section class="container"><ul class="redovi" id="rezultati-pretrage"></ul><p class="jos-nadjenog"><button class="dugme" type="button" id="jos-pretrage" hidden>Прикажи још</button></p></section>`);
+<section class="container nalazi"><ul class="redovi" id="rezultati-pretrage"></ul><p class="jos-nadjenog"><button class="dugme" type="button" id="jos-pretrage" hidden>Прикажи још</button></p></section>`);
 
 dodaj('arhiva', 'Архива издања', 'Сва издања Дневне депеше.', `
 <section class="container vrh-strane"><h1>Архива издања</h1>${trazi()}</section>

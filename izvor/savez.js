@@ -135,8 +135,8 @@
     el.append(t.slice(p, kraj));
     return el;
   };
-  const isecak = (v, upit) => { // део текста око прве нађене речи, ако је нема у најави
-    const uNajavi = v.w.j.some((w) => upit.some((x) => slaze(w.r, x))), prva = !uNajavi && v.w.t.find((w) => upit.some((x) => slaze(w.r, x)));
+  const isecak = (v, upit) => { // део текста око прве нађене речи, ако све речи већ нису у наслову или најави
+    const ima = (l) => upit.every((x) => l.some((w) => slaze(w.r, x))), uNajavi = ima(v.w.n) || ima(v.w.j), prva = !uNajavi && v.w.t.find((w) => upit.some((x) => slaze(w.r, x)));
     if (!prva) return oznaci(document.createElement('p'), v.j, upit);
     let od = Math.max(0, prva.od - 70), kraj = Math.min(v.t.length, prva.do + 110);
     if (od) od = v.t.indexOf(' ', od) + 1;

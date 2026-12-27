@@ -49,7 +49,7 @@ a:active, button:active { color: var(--color-accent); } .slika a:active img { op
 .trazi > div { display: flex; }
 .trazi input { flex: 1; min-width: 0; height: 52px; padding: 0 var(--space-md); font: inherit; font-size: var(--text-lead); color: var(--color-ink); background: var(--color-paper); border: var(--rule-hair) solid var(--color-rule-2); border-right: 0; border-radius: 0; -webkit-appearance: none; appearance: none; }
 .trazi .dugme { min-height: 52px; }
-.nadjeno { color: var(--color-muted); }
+.nadjeno { color: var(--color-muted); } main > section.nalazi { padding-top: 0; }
 .redovi h2 { font-size: clamp(1.375rem, 1vw + 1rem, 1.875rem); line-height: 1.12; }
 mark { color: inherit; background: none; text-decoration: underline 2px var(--color-mark); text-underline-offset: 0.2em; }
 .jos-nadjenog { margin-top: var(--space-lg); }
