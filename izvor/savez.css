@@ -385,6 +385,8 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
 
 @media (min-width: 60.01rem) and (max-width: 75rem) { .prvenstva { column-gap: var(--space-xl); } .liga + .liga::before { left: calc(var(--space-xl) / -2); } }
 @media (min-width: 72.01rem) and (max-width: 84rem) { .traka nav a { font-size: var(--text-sm); } .traka nav ul { column-gap: var(--space-sm); } .pomocni { gap: clamp(12px, 3.3vw - 26px, 24px); } }
+@media (max-width: 90rem) { [data-strana="naslovna"] .lupa { justify-content: center; } [data-strana="naslovna"] .lupa span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } } /* уз велики лого остаје само лупа */
+@media (min-width: 72.01rem) and (max-width: 84rem) { [data-strana="naslovna"] .glava .logo { width: 37vw; } }
 @media (max-width: 72rem) { /* Дванаест рубрика стаје у један ред тек изнад ове ширине, дотле је мени */
   .pomocni a:not(.lupa) { display: none; } .lupa { justify-content: center; width: 44px; } .lupa span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .pomocni { gap: var(--space-md); }
