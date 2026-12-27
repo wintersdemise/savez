@@ -2,7 +2,7 @@
  "broj": 1,
  "datum": "2026-12-27",
  "mesto": "Београд и Косовска Митровица",
- "napomena": "Издање је закључено у 14.40.",
+ "napomena": "Издање је закључено у 14.45.",
  "naslovna": {
   "glavna": "izbori",
   "istaknute": [
@@ -840,7 +840,7 @@
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Presentation_of_the_Mother_of_God_in_the_Temple%2C_Church_of_St._Joachim_and_Anne%2C_King%27s_Church_in_Studenica%2C_1313-14.jpg/960px-The_Presentation_of_the_Mother_of_God_in_the_Temple%2C_Church_of_St._Joachim_and_Anne%2C_King%27s_Church_in_Studenica%2C_1313-14.jpg",
     "opis": "Ваведење Пресвете Богородице, фреска у Краљевој цркви у Студеници",
-    "snimljeno": "2014",
+    "snimljeno": "16. фебруара 2014",
     "autor": "Gmihail",
     "licenca": "јавно власништво",
     "licencaVeza": "https://commons.wikimedia.org/wiki/File:The_Presentation_of_the_Mother_of_God_in_the_Temple,_Church_of_St._Joachim_and_Anne,_King%27s_Church_in_Studenica,_1313-14.jpg",
@@ -1378,13 +1378,13 @@
    ],
    "izvor": "„Новаја газета Европа“",
    "slika": {
-    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/View_over_the_Old_Wooden_Town_of_Porvoo%2C_Finland_and_the_Porvoonjoki_river_%2835028132535%29.jpg/960px-View_over_the_Old_Wooden_Town_of_Porvoo%2C_Finland_and_the_Porvoonjoki_river_%2835028132535%29.jpg",
-    "opis": "Порво, стари град",
-    "snimljeno": "2017, из збирке музеја",
-    "autor": "The Gallen-Kallela Museum",
-    "licenca": "без познатих ограничења",
-    "licencaVeza": "https://commons.wikimedia.org/wiki/File:View_over_the_Old_Wooden_Town_of_Porvoo,_Finland_and_the_Porvoonjoki_river_(35028132535).jpg",
-    "izvorVeza": "https://commons.wikimedia.org/wiki/File:View_over_the_Old_Wooden_Town_of_Porvoo,_Finland_and_the_Porvoonjoki_river_(35028132535).jpg",
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Porvoo_Old_Town_Hall_in_September_2024.jpg/960px-Porvoo_Old_Town_Hall_in_September_2024.jpg",
+    "opis": "Стара градска већница у Порвоу",
+    "snimljeno": "13. септембра 2024",
+    "autor": "Christian David",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Porvoo_Old_Town_Hall_in_September_2024.jpg",
     "arhivska": true
    }
   },
