@@ -6,7 +6,7 @@
 
   /* Тема */
   const tamna = () => (koren.dataset.mode || koren.dataset.theme || (tamni.matches ? 'dark' : 'light')) === 'dark';
-  const natpis = () => document.querySelectorAll('.tema').forEach((b) => { b.textContent = tamna() ? 'Светла тема' : 'Тамна тема'; });
+  const natpis = () => document.querySelectorAll('.tema').forEach((b) => { b.innerHTML = (tamna() ? 'Светла' : 'Тамна') + '<span>&nbsp;тема</span>'; });
   document.querySelectorAll('.tema').forEach((b) => b.addEventListener('click', () => {
     koren.dataset.mode = tamna() ? 'light' : 'dark';
     try { localStorage.setItem('savez-tema', koren.dataset.mode); } catch {}

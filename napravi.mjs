@@ -67,6 +67,7 @@ const deo = (b, n = 2) => {
 };
 const viseIzvora = (s) => { const d = s.split(/, (?=\D)/).filter((x) => !/^(преко|прогноза|од) /.test(x)); return d.length > 1 || / и /.test(d[0].split(' преко')[0]); };
 const izvor = (v) => `<p class="izvor sitno">${viseIzvora(v.izvor) ? 'Извори' : 'Извор'}: ${e(v.izvor)}</p>`;
+const ulaz = (b) => `<a class="dugme puno" href="${u('depesa/' + br(b))}"><b>Отвори дневни лист</b><span>${veliko(datum(b.datum, true).replace(/ \d{4}\.$/, ''))}</span></a>`;
 const veza = (b, v, n) => `<h${n}><a href="${u(vestPut(b, v))}">${e(v.naslov)}</a></h${n}>`;
 const linija = '<hr class="dupla">';
 const misao = (b) => { const m = b.misao; if (!m) return ''; const [, mes, d] = deoDatuma(b.datum);
@@ -81,13 +82,13 @@ const dodaj = (put, naslov, opis, html, tek = put) => strane.push({ put, naslov,
   const b = NAJNOVIJE, po = (id) => b.vesti.find((v) => v.id === id), g = po(b.naslovna.glavna), p = b.naslovna.prikaz;
   const tri = b.naslovna.istaknute.map(po), gore = new Set([g, ...tri]);
   const vreme = b.vesti.find((v) => v.rubrika === 'vreme'), dani = vreme?.telo.find((x) => x.t === 'tabela');
-  dodaj('', '', `${LIST.slogan} ${LIST.geslo} ${g.naslov}.`, `
+  dodaj('', '', `${LIST.slogan} ${g.naslov}.`, `
 <section class="container glavna${p ? '' : ' sama'}">
   <div><p class="tema-dana">Тема дана</p><h1><a href="${u(vestPut(b, g))}">${e(g.naslov)}</a></h1><p class="podnaslov">${e(najava(g))}</p><a class="veza" href="${u(vestPut(b, g))}">Прочитај вест</a></div>
   ${p ? `<div class="prikaz"><p class="velika">${e(p.brojka)}</p><p>${e(p.opis)}</p>${p.redovi ? stubici(p) : ''}<p class="sitno">${e(p.izvor)}</p></div>` : ''}
 </section>
 <section class="container uz-liniju">${linija}<div class="tri">${tri.map((v) => `<article>${veza(b, v, 2)}<p>${e(najava(v))}</p><p class="sitno"><a class="tiha" href="${u(R[v.rubrika].put)}">${R[v.rubrika].ime}</a></p></article>`).join('')}</div></section>
-<section class="container depesa-najava">${linija}<div><div><h2><a href="${u('depesa')}">Дневна депеша</a></h2><p class="podnaslov">Преглед најважнијих вести дана, са списком коришћених извора. Пише ${e(LIST.autorka)}.</p><a class="veza" href="${u('depesa')}">Отвори издање бр. ${br(b)}</a></div>${misao(b)}</div></section>
+<section class="container depesa-najava">${linija}<div><div><h2><a href="${u('depesa')}">Дневна депеша</a></h2><p class="podnaslov">Преглед најважнијих вести дана, са списком коришћених извора. Пише ${e(LIST.autorka)}.</p><p class="ulaz">${ulaz(b)}</p></div>${misao(b)}</div></section>
 <section class="container" aria-label="Преглед по рубрикама">${MENI.map((r) => { const v = b.vesti.filter((x) => x.rubrika === r.id && !gore.has(x)); return v.length ? `<div class="rub"><h2><a href="${u(r.put)}">${r.ime}</a></h2><div><ul>${v.slice(0, 3).map((x) => `<li>${veza(b, x, 3)}</li>`).join('')}</ul></div></div>` : ''; }).join('')}</section>
 ${dani ? `<section class="traka-vreme"><div class="container"><h2><a href="${u(vestPut(b, vreme))}">${e(vreme.naslov)}</a></h2><ul class="dani">${dani.redovi.slice(1, 5).map((d) => `<li><p>${e(d[0])}</p><b>${e(d[2])} °C</b><p class="sitno">Јутро ${e(d[1])} °C. ${e(veliko(d[3]))}.</p></li>`).join('')}</ul></div></section>` : ''}`);
 }
@@ -125,13 +126,13 @@ for (const r of MENI) { // Рубрике, последњих седам изд�
   const dani = IZDANJA.slice(0, IZDANJA_U_RUBRICI).map((b) => ({ b, v: b.vesti.filter((x) => x.rubrika === r.id) })).filter((x) => x.v.length);
   dodaj(r.put, r.ime, r.opis || `Вести из рубрике ${r.ime}.`, `
 <section class="container vrh-strane"><h1>${r.ime}</h1>${r.opis ? `<p class="podnaslov">${r.opis}</p>` : ''}</section>
-${dani.length ? dani.map(({ b, v }) => `<section class="container dan">${linija}<h2><a href="${u('depesa/' + br(b))}">${veliko(datum(b.datum))}</a></h2><ul class="redovi">${v.map((x) => `<li>${veza(b, x, 3)}<p>${e(najava(x))}</p></li>`).join('')}</ul></section>`).join('') : `<section class="container">${linija}<div class="prazno"><p class="podnaslov">${r.id === 'analize' ? `У издању бр. ${br(NAJNOVIJE)} нема анализа. Тумачења ће стајати овде, јасно означена и одвојена од вести.` : 'У последњим издањима нема вести из ове рубрике.'}</p><a class="veza" href="${u('depesa')}">Отвори Дневну депешу</a></div></section>`}
+${dani.length ? dani.map(({ b, v }) => `<section class="container dan">${linija}<div class="dan-vrh"><h2><a href="${u('depesa/' + br(b))}">${veliko(datum(b.datum))}</a></h2><a class="veza" href="${u('depesa/' + br(b))}">Отвори цео дневни лист</a></div><ul class="redovi">${v.map((x) => `<li>${veza(b, x, 3)}<p>${e(najava(x))}</p></li>`).join('')}</ul></section>`).join('') : `<section class="container">${linija}<div class="prazno"><p class="podnaslov">${r.id === 'analize' ? `У издању бр. ${br(NAJNOVIJE)} нема анализа. Тумачења ће стајати овде, јасно означена и одвојена од вести.` : 'У последњим издањима нема вести из ове рубрике.'}</p><a class="veza" href="${u('depesa')}">Отвори Дневну депешу</a></div></section>`}
 ${IZDANJA.length > IZDANJA_U_RUBRICI ? `<section class="container"><a class="veza" href="${u('arhiva')}">Старија издања су у Архиви</a></section>` : ''}`);
 }
 
 dodaj('arhiva', 'Архива издања', 'Сва издања Дневне депеше.', `
 <section class="container vrh-strane"><h1>Архива издања</h1></section>
-<section class="container">${linija}<ul class="redovi">${IZDANJA.map((b) => `<li><h2><a href="${u('depesa/' + br(b))}">Издање бр. ${br(b)}</a></h2><p>${veliko(datum(b.datum))}<br>${e(b.vesti.find((v) => v.id === b.naslovna.glavna).naslov)}</p></li>`).join('')}</ul></section>`);
+<section class="container">${linija}<ul class="redovi">${IZDANJA.map((b) => `<li><h2><a href="${u('depesa/' + br(b))}">Издање бр. ${br(b)}</a></h2><p>${veliko(datum(b.datum))}<br>${e(b.vesti.find((v) => v.id === b.naslovna.glavna).naslov)}<br><a class="veza" href="${u('depesa/' + br(b))}">Отвори дневни лист</a></p></li>`).join('')}</ul></section>`);
 
 for (const [put, s] of Object.entries(STRANICE)) dodaj(put, s.naslov, s.opis || `${s.naslov}. ${LIST.slogan}`, `
 <section class="container vrh-strane"><h1>${e(s.naslov)}</h1></section>
@@ -167,13 +168,13 @@ const omotStrane = (s, koren, { glava = '', kraj = '' } = {}) => {
     <div class="pomocni">
       <a href="${u('arhiva')}"${s.tek === 'arhiva' ? ' aria-current="page"' : ''}>Архива</a>
       <a href="${u('o-nama')}"${s.tek === 'o-nama' ? ' aria-current="page"' : ''}>О нама</a>
-      <button class="tema" type="button">Тамна тема</button>
+      <button class="tema" type="button">Тамна<span> тема</span></button>
       <button class="meni" type="button" aria-expanded="false" aria-controls="navigacija">Мени</button>
     </div>
-    <div class="izdanje"><div class="slogan"><p>${e(LIST.slogan)}</p><p>${e(LIST.geslo)}</p></div><p id="izdanje">${e(LIST.mesto)}, ${datum(NAJNOVIJE.datum)}</p></div>
+    <div class="izdanje"><p class="slogan">${e(LIST.slogan)}</p>${ulaz(NAJNOVIJE)}</div>
   </div>
   <div class="container"><hr class="dupla"></div>
-  <div class="container"><div class="traka"><nav id="navigacija" aria-label="Рубрике"><ul>${VEZE.map((v) => a(v, v[0] === 'depesa' ? ' class="depesa-veza"' : '')).join('')}${DODATNE.map((v) => a(v, ' class="samo-meni"')).join('')}<li class="samo-meni"><button class="tema" type="button">Тамна тема</button></li></ul></nav></div></div>
+  <div class="container"><div class="traka"><nav id="navigacija" aria-label="Рубрике"><ul>${VEZE.map((v) => a(v, v[0] === 'depesa' ? ' class="depesa-veza"' : '')).join('')}${DODATNE.map((v) => a(v, ' class="samo-meni"')).join('')}</ul></nav></div></div>
 </header>
 <main id="sadrzaj" tabindex="-1">${s.html}<div class="kraj"></div></main>
 <footer class="podnozje"><div class="container">
@@ -201,7 +202,7 @@ if (process.argv.includes('--pregled')) {
   zajednicko(kuda);
   const h = (s) => s.replace(/@@([^@]*)@@/g, (_, p) => '#' + k(p));
   upisi(path.join(kuda, 'strane.json'), '{\n' + [...strane, NEMA].map((s) => JSON.stringify(k(s.put)) + ':' + JSON.stringify({ naslov: s.naslov, tek: k(s.tek), html: h(s.html) })).join(',\n') + '\n}\n');
-  const opis = '<meta name="claude:search" content="Сајт дневног листа Савез на српском, ћирилицом. Насловна са темом дана, рубрике, Дневна депеша са целим издањем, садржајем и изворима, архива, уређивачка политика и импресум. Новински изглед у боји слоноваче са великим логом, серифним насловима и бордо акцентом, у светлој и тамној теми. News site, daily newspaper.">';
+  const opis = '<meta name="claude:search" content="Сајт дневног листа Савез на српском, ћирилицом. Насловна са темом дана, рубрике, Дневна депеша са целим издањем, садржајем и изворима, архива, уређивачка политика и импресум. Новински изглед на белој подлози са великим логом, серифним насловима и бордо акцентом, у светлој и тамној теми. News site, daily newspaper.">';
   fs.copyFileSync(path.join(K, 'izvor/pregled.js'), path.join(kuda, 'pregled.js'));
   upisi(path.join(kuda, 'index.html'), h(omotStrane({ ...strane[0], naslov: '' }, './', { glava: '\n' + opis, kraj: '\n<script src="./pregled.js"></script>' })));
   console.log('pregled:', strane.length, 'страна');
