@@ -43,6 +43,16 @@ a:active, button:active { color: var(--color-accent); } .slika a:active img { op
 [aria-current="page"] { color: var(--color-accent); }
 .traka nav [aria-current="page"] { border-bottom-color: var(--color-mark); }
 .samo-meni { display: none; }
+/* Претрага */
+.lupa { gap: var(--space-xs); }
+.trazi { max-width: 44rem; } .trazi label { display: block; margin-bottom: var(--space-2xs); font-size: var(--text-sm); color: var(--color-muted); }
+.trazi > div { display: flex; }
+.trazi input { flex: 1; min-width: 0; height: 52px; padding: 0 var(--space-md); font: inherit; font-size: var(--text-lead); color: var(--color-ink); background: var(--color-paper); border: var(--rule-hair) solid var(--color-rule-2); border-right: 0; border-radius: 0; -webkit-appearance: none; appearance: none; }
+.trazi .dugme { min-height: 52px; }
+.nadjeno { color: var(--color-muted); }
+.redovi h2 { font-size: clamp(1.375rem, 1vw + 1rem, 1.875rem); line-height: 1.12; }
+mark { color: inherit; background: none; text-decoration: underline 2px var(--color-mark); text-underline-offset: 0.2em; }
+.jos-nadjenog { margin-top: var(--space-lg); }
 /* Календар и курс: на рачунару горе уз Архиву, а испод 1152 px у свом реду испод двоструке линије */
 .dnevno { display: none; gap: 0 var(--space-lg); }
 .dnevno a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; font-size: var(--text-sm); text-decoration: none; }
@@ -153,7 +163,7 @@ main > section.depesa-najava { padding-top: var(--space-2xl); }
 .tok time { font-weight: 500; color: var(--color-label); font-variant-numeric: tabular-nums; } .tok p + p { margin-top: var(--space-2xs); } .tok .ispravka { font-weight: 500; } .tok .sitno a { display: inline-block; padding-block: 4px; }
 .tok li:last-child { padding-bottom: 0; }
 .tok.kratak { margin-top: var(--space-lg); font-size: var(--text-md); line-height: 1.4; } .tok.kratak li { padding-bottom: var(--space-sm); } .tok.kratak li:last-child { padding-bottom: 0; }
-.tok-dana { scroll-margin-top: var(--space-lg); } .tok-dana .tok { margin-top: var(--space-md); }
+.tok-dana { scroll-margin-top: var(--space-lg); margin-top: var(--space-xl); } .tok-dana .tok { margin-top: var(--space-md); }
 
 /* Православни календар */
 .kal { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
@@ -376,7 +386,7 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
 @media (min-width: 60.01rem) and (max-width: 75rem) { .prvenstva { column-gap: var(--space-xl); } .liga + .liga::before { left: calc(var(--space-xl) / -2); } }
 @media (min-width: 72.01rem) and (max-width: 84rem) { .traka nav a { font-size: var(--text-sm); } .traka nav ul { column-gap: var(--space-sm); } .pomocni { gap: clamp(12px, 3.3vw - 26px, 24px); } }
 @media (max-width: 72rem) { /* Дванаест рубрика стаје у један ред тек изнад ове ширине, дотле је мени */
-  .pomocni a { display: none; }
+  .pomocni a:not(.lupa) { display: none; } .lupa { justify-content: center; width: 44px; } .lupa span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .pomocni { gap: var(--space-md); }
   .meni { display: inline-flex; }
   .traka nav { display: none; }

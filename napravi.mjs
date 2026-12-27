@@ -305,8 +305,19 @@ ${dani.length ? dani.map(({ b, v }, i) => `<section class="container dan"${r.id 
 ${IZDANJA.length > IZDANJA_U_RUBRICI ? `<section class="container"><a class="veza" href="${u('arhiva')}">Старија издања су у Архиви</a></section>` : ''}`, matica.put);
 }
 
+/* Претрага: подаци су по месецима, да се у прегледач не вуче цела архива. Тражи savez.js, у самом прегледачу читаоца */
+const tekstVesti = (v) => v.telo.flatMap((d) => { if (typeof d === 'string') return [d]; if (d.t === 'tok') return (d.uneseno || d.redovi).map((x) => x.tekst); return [d.naslov, ...[d.redovi || []].flat(3).filter((x) => typeof x === 'string'), d.ishod]; }).filter(Boolean).join(' ');
+const PRETRAGA = {};
+for (const b of IZDANJA) (PRETRAGA[b.datum.slice(0, 7)] ??= []).push(...b.vesti.map((v) => ({ p: vestPut(b, v), n: v.naslov, j: najava(v), t: [v.podnaslov !== najava(v) && v.podnaslov, tekstVesti(v)].filter(Boolean).join(' '), o: [R[v.rubrika], odeljak(v), ...(v.kraj || []).map((id) => SVE_STRANE_ODELJAKA[id])].filter(Boolean).map((x) => x.ime), d: b.datum, s: v.objavljeno })));
+const MESECI_PRETRAGE = Object.keys(PRETRAGA).sort().reverse();
+const LUPA = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>';
+const trazi = (jos = '') => `<form class="trazi" role="search" action="${u('pretraga')}"${jos}><label for="upit">Реч, име или место</label><div><input id="upit" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button class="dugme puno" type="submit">Тражи</button></div></form>`;
+dodaj('pretraga', 'Претрага', 'Претрага вести у свим издањима листа Савез, ћирилицом или латиницом.', `
+<section class="container vrh-strane"><h1>Претрага</h1>${trazi(` data-meseci="${MESECI_PRETRAGE.join(',')}"`)}<p class="nadjeno" id="nadjeno" role="status">Тражи по свим издањима, ћирилицом или латиницом.</p><noscript><p>Претрага ради само са укљученим Јаваскриптом. Сва издања су у <a href="${u('arhiva')}">Архиви</a>.</p></noscript></section>
+<section class="container"><ul class="redovi" id="rezultati-pretrage"></ul><p class="jos-nadjenog"><button class="dugme" type="button" id="jos-pretrage" hidden>Прикажи још</button></p></section>`);
+
 dodaj('arhiva', 'Архива издања', 'Сва издања Дневне депеше.', `
-<section class="container vrh-strane"><h1>Архива издања</h1></section>
+<section class="container vrh-strane"><h1>Архива издања</h1>${trazi()}</section>
 <section class="container">${linija}<ul class="redovi">${IZDANJA.map((b) => `<li><h2><a href="${u('depesa/' + br(b))}">Издање бр. ${br(b)}</a></h2><p>${veliko(datum(b.datum))}<br>${e(b.vesti.find((v) => v.id === b.naslovna.glavna).naslov)}<br><a class="veza" href="${u('depesa/' + br(b))}">Отвори дневни лист</a></p></li>`).join('')}</ul></section>`);
 
 for (const [put, s] of Object.entries(STRANICE)) dodaj(put, s.naslov, s.opis || `${s.naslov}. ${LIST.slogan}`, `
@@ -352,7 +363,7 @@ const NEMA = { put: '404', naslov: 'Нема те стране', opis: 'Нема
 
 /* Омот стране */
 const VEZE = [...MENI.map((r) => [r.put, r.ime]), ['depesa', 'Дневна депеша']];
-const DODATNE = [['arhiva', 'Архива'], ['o-nama', 'О нама'], ['uredjivacka-politika', 'Уређивачка политика'], ['impresum', 'Импресум'], ['ispravke', 'Исправке'], ['kontakt', 'Контакт']];
+const DODATNE = [['pretraga', 'Претрага'], ['arhiva', 'Архива'], ['o-nama', 'О нама'], ['uredjivacka-politika', 'Уређивачка политика'], ['impresum', 'Импресум'], ['ispravke', 'Исправке'], ['kontakt', 'Контакт']];
 const omotStrane = (s, koren, { glava = '', kraj = '' } = {}) => {
   const a = ([h, t], k = '') => `<li${k}><a href="${u(h)}"${h === s.tek ? ' aria-current="page"' : ''}>${t}</a></li>`;
   const dnevno = DNEVNO.map(([h, t]) => `<a href="${u(h)}"${h === s.tek ? ' aria-current="page"' : ''}>${t}</a>`).join('');
@@ -390,6 +401,7 @@ ${s === NEMA ? '<meta name="robots" content="noindex">' : `<meta property="og:ur
       ${dnevno}
       <a href="${u('arhiva')}"${s.tek === 'arhiva' ? ' aria-current="page"' : ''}>Архива</a>
       <a href="${u('o-nama')}"${s.tek === 'o-nama' ? ' aria-current="page"' : ''}>О нама</a>
+      <a class="lupa" href="${u('pretraga')}"${s.tek === 'pretraga' ? ' aria-current="page"' : ''}>${LUPA}<span>Претрага</span></a>
       <button class="tema" type="button">Тамна<span> тема</span></button>
       <button class="meni" type="button" aria-expanded="false" aria-controls="navigacija" aria-label="Мени"><span class="crtice" aria-hidden="true"><i></i><i></i><i></i></span></button>
     </div>
@@ -421,6 +433,7 @@ const zajednicko = (kuda) => {
   const css = path.join(kuda, 'savez.css');
   upisi(css, fs.readFileSync(css, 'utf8').replace(/(@import url\("[^"]+\.css)/g, `$1?v=${VERZIJA}`));
   for (const b of IZDANJA) upisi(path.join(kuda, 'izdanja', br(b) + '.json'), JSON.stringify({ ...b, uzDan: uzDan(b), rubrike: RUBRIKE.map((r) => [r.id, r.ime, r.odeljci.map((o) => [o.id, o.ime])]) }));
+  for (const [m, v] of Object.entries(PRETRAGA)) upisi(path.join(kuda, 'pretraga', m + '.json'), JSON.stringify(v));
   upisi(path.join(kuda, 'izdanja/list.json'), JSON.stringify(LIST));
 };
 

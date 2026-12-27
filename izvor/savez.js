@@ -120,6 +120,73 @@
     else { mesec('mesec-' + danas.slice(0, 7)); izaberi(danas); document.querySelector('.mreza .danas')?.focus({ preventScroll: true }); }
   });
 
-  window.savezStrana = () => { gdeSam(); kalendar(); strelica(); };
+  /* Претрага: ћирилица и латиница, са квачицама и без њих, своде се на исти облик („Дачић“, „Dačić“ и „dacic“ су исто) */
+  const SLOVA = Object.fromEntries('а a б b в v г g д d ђ dj е e ж z з z и i ј j к k л l љ lj м m н n њ nj о o п p р r с s т t ћ c у u ф f х h ц c ч c џ dz ш s đ dj'.split(' ').reduce((n, x, i, a) => (i % 2 ? n : [...n, [x, a[i + 1]]]), []));
+  const svedi = (t) => t.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[а-џđ]/g, (c) => SLOVA[c] ?? c);
+  const RECI = /[\p{L}\p{N}]+/gu;
+  const reci = (t) => [...t.matchAll(RECI)].map((m) => ({ r: svedi(m[0]), od: m.index, do: m.index + m[0].length }));
+  // 3 иста реч, 2 почиње тако, 1 други падеж исте речи (Србија, Србије, Србијом)
+  const slaze = (r, x) => (r === x.t ? 3 : r.startsWith(x.t) ? 2 : x.osnova && r.startsWith(x.osnova) && r.length - x.osnova.length <= 3 ? 1 : 0);
+  const osnova = (t) => (t.match(/^(.{4,})(?:ima|ama|om|em|og|eg|oj|ih|im)$/) || t.match(/^(.{3,})[aeiou]$/) || t.match(/^(.{5,})[kgh]$/) || [])[1] || ''; // без наставка: „председник“ нађе и „председничке“
+  const upitReci = (q) => [...new Set((q.match(RECI) || []).map(svedi))].map((t) => ({ t, osnova: osnova(t) }));
+  const oznaci = (el, t, upit, od = 0, kraj = t.length) => {
+    let p = od;
+    for (const w of reci(t)) if (w.od >= od && w.do <= kraj && upit.some((x) => slaze(w.r, x))) { const m = document.createElement('mark'); m.textContent = t.slice(w.od, w.do); el.append(t.slice(p, w.od), m); p = w.do; }
+    el.append(t.slice(p, kraj));
+    return el;
+  };
+  const isecak = (v, upit) => { // део текста око прве нађене речи, ако је нема у најави
+    const uNajavi = v.w.j.some((w) => upit.some((x) => slaze(w.r, x))), prva = !uNajavi && v.w.t.find((w) => upit.some((x) => slaze(w.r, x)));
+    if (!prva) return oznaci(document.createElement('p'), v.j, upit);
+    let od = Math.max(0, prva.od - 70), kraj = Math.min(v.t.length, prva.do + 110);
+    if (od) od = v.t.indexOf(' ', od) + 1;
+    if (kraj < v.t.length) kraj = v.t.lastIndexOf(' ', kraj);
+    const p = document.createElement('p');
+    if (od) p.append('… ');
+    oznaci(p, v.t, upit, od, Math.max(kraj, prva.do));
+    if (kraj < v.t.length) p.append(' …');
+    return p;
+  };
+  const uVestima = {}, NA_STRANI = 20;
+  const ucitajMesec = (m) => (uVestima[m] ??= fetch(`${put}pretraga/${m}.json${verzija}`).then((o) => { if (!o.ok) throw new Error(m); return o.json(); }).then((l) => l.map((v) => ({ ...v, w: { n: reci(v.n), j: reci(v.j), t: reci(v.t), o: reci(v.o.join(' ')) } }))).catch((x) => { delete uVestima[m]; throw x; }));
+  const TEZINA = { n: 10, j: 4, o: 3, t: 1 };
+  const ocena = (v, upit) => { let zbir = 0; for (const x of upit) { let naj = 0; for (const polje in TEZINA) for (const w of v.w[polje]) { const s = slaze(w.r, x) * TEZINA[polje]; if (s > naj) naj = s; } if (!naj) return 0; zbir += naj; } return zbir; };
+  const red = (v, upit) => {
+    const li = document.createElement('li'), h = document.createElement('h2'), a = document.createElement('a'), d = document.createElement('div'), k = document.createElement('p');
+    a.href = `${put}${v.p}/`; h.append(oznaci(a, v.n, upit));
+    const [g, m, dan] = v.d.split('-').map(Number);
+    k.className = 'sitno kad'; k.textContent = `${v.o.join(', ')} · ${dan}. ${m}. ${g}. у ${v.s}`;
+    d.append(isecak(v, upit), k); li.append(h, d);
+    return li;
+  };
+  let trazenje = 0;
+  const trazi = async (q, koliko = NA_STRANI, mesecaZa = 3) => {
+    const f = document.querySelector('.trazi[data-meseci]'), ul = document.getElementById('rezultati-pretrage'), poruka = document.getElementById('nadjeno'), jos = document.getElementById('jos-pretrage');
+    const broj = ++trazenje, upit = upitReci(q), svi = f.dataset.meseci.split(','), sad = svi.slice(0, mesecaZa);
+    if (!upit.length || q.trim().length < 2) { ul.replaceChildren(); jos.hidden = true; poruka.textContent = 'Тражи по свим издањима, ћирилицом или латиницом.'; return; }
+    try {
+      const vesti = (await Promise.all(sad.map(ucitajMesec))).flat();
+      if (broj !== trazenje) return;
+      const nadjene = vesti.map((v) => [ocena(v, upit), v]).filter(([o]) => o).sort((x, y) => y[0] - x[0] || y[1].d.localeCompare(x[1].d));
+      ul.replaceChildren(...nadjene.slice(0, koliko).map(([, v]) => red(v, upit)));
+      const n = nadjene.length, starije = svi.length > sad.length;
+      poruka.textContent = (n ? `Нађено: ${n} ${n % 10 === 1 && n % 100 !== 11 ? 'вест' : 'вести'}` : `Нема вести за „${q.trim()}“`) + (starije ? ' у новијим издањима.' : '.') + (n || starije ? '' : ' Пробај краћу реч или само име.');
+      jos.hidden = !(n > koliko || starije);
+      jos.textContent = n > koliko ? 'Прикажи још' : 'Тражи и у старијим издањима';
+      jos.onclick = () => (n > koliko ? trazi(q, koliko + NA_STRANI, mesecaZa) : trazi(q, koliko, mesecaZa + 6));
+    } catch (x) { if (broj === trazenje) { console.error(x); ul.replaceChildren(); jos.hidden = false; jos.textContent = 'Покушај поново'; jos.onclick = () => trazi(q, koliko, mesecaZa); poruka.textContent = 'Претрага се није учитала.'; } }
+  };
+  const pretraga = () => {
+    const f = document.querySelector('.trazi[data-meseci]');
+    if (!f) return;
+    const polje = f.elements.q, q = new URLSearchParams(location.search).get('q') || '';
+    let sat;
+    const pamti = () => { try { history.replaceState(null, '', polje.value.trim() ? '?q=' + encodeURIComponent(polje.value.trim()) : location.pathname); } catch {} };
+    polje.addEventListener('input', () => { clearTimeout(sat); sat = setTimeout(() => { trazi(polje.value); pamti(); }, 160); });
+    f.addEventListener('submit', (d) => { d.preventDefault(); clearTimeout(sat); trazi(polje.value); pamti(); });
+    if (q) { polje.value = q; trazi(q); } else if (matchMedia('(hover: hover)').matches) polje.focus({ preventScroll: true });
+  };
+
+  window.savezStrana = () => { gdeSam(); kalendar(); strelica(); pretraga(); };
   window.savezStrana();
 }
