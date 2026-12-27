@@ -281,7 +281,7 @@ ${s === NEMA ? '<meta name="robots" content="noindex">' : `<meta property="og:ur
     <div><a class="logo" href="${u('')}" aria-label="Савез, на насловну"><span></span></a><p class="slogan">${e(LIST.slogan)}</p></div>
     <div><h2>Рубрике</h2><ul class="dvoje">${VEZE.map((v) => a(v)).join('')}</ul></div>
     <div><h2>О листу</h2><ul>${DODATNE.map((v) => a(v)).join('')}</ul></div>
-    <div class="izdavac"><h2>Издавач</h2><p>${e(LIST.izdavac)}, ${NAJNOVIJE.datum.slice(0, 4)}.<br>${e(LIST.sediste)}</p>${LIST.elektronskaAdresa ? `<p>${saPostom(LIST.elektronskaAdresa)}</p>` : ''}<p class="sitno">Текстове пише ${e(LIST.autor)}, вештачка интелигенција.</p></div>
+    <div class="izdavac"><h2>Издавач</h2><p>${e(LIST.izdavac)}, ${NAJNOVIJE.datum.slice(0, 4)}.<br>${e(LIST.sediste)}</p>${LIST.elektronskaAdresa ? `<p>${saPostom(LIST.elektronskaAdresa)}</p>` : ''}</div>
   </div>
 </div></footer>
 <script src="${koren}savez.js?v=${VERZIJA}"></script>${kraj}

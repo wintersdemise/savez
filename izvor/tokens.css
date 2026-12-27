@@ -22,6 +22,7 @@
   --color-label: light-dark(oklch(38% 0.137 18), oklch(70% 0.003 60));
   --color-focus: light-dark(oklch(42% 0.18 18), oklch(94% 0.003 60));
   --color-field: light-dark(oklch(34.5% 0.122 18), oklch(39% 0.13 18));
+  --color-footer: light-dark(oklch(34.5% 0.122 18), oklch(28% 0.098 18));
   --color-field-ink: oklch(96% 0.012 75);
   --font-display: "Source Serif 4", Georgia, serif;
   --font-body: "Spectral", "Noto Serif JP", Georgia, serif;
