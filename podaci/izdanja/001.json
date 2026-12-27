@@ -131,7 +131,8 @@
   "„Тек хакер“",
   "„Неовин“",
   "„Тексас скоркард“",
-  "Српскаинфо"
+  "Српскаинфо",
+  "Баскетњуз"
  ],
  "prvenstva": [
   {
@@ -588,6 +589,22 @@
    "grafika": "11",
    "objavljeno": "13.20",
    "izmenjeno": "20.14"
+  },
+  {
+   "id": "milenijum-tim",
+   "rubrika": "srbija",
+   "odeljak": "beograd",
+   "naslov": "Власници „Миленијум тима“ бране се са слободе",
+   "najava": "Трећи основни суд у Београду одбио је да одреди притвор сувласницима „Миленијум тима“ Стојану Вујку и Ивану Бошњаку и одговорном лицу фирме „Денјуб риверсајд“.",
+   "telo": [
+    "Трећи основни суд у Београду одбио је да одреди притвор сувласницима „Миленијум тима“ Стојану Вујку и Ивану Бошњаку и одговорном лицу фирме „Денјуб риверсајд“. Забрањено им је да прилазе сведоцима, састају се и комуницирају са њима.",
+    "Сумњиче се за грађење без грађевинске дозволе на месту некадашњег хотела „Југославија“. На саслушању су то негирали, а кривица није доказана.",
+    "Тужилаштво је тражило притвор због опасности да униште доказе или понове дело."
+   ],
+   "izvor": "Н1, Телеграф, Б92",
+   "adrese": [["Н1", "https://n1info.rs/vesti/vlasnici-milenijum-tima-pusteni-da-se-brane-sa-slobode/"], ["Телеграф", "https://www.telegraf.rs/vesti/hronika/4458996-sud-odbio-da-odredi-pritvor-vlasnici-milenijum-tima-i-denjub-riversajda-pusteni-da-se-brane-sa-slobode"], ["Б92", "https://www.b92.net/info/hronika/296744/saslusani-vlasnici-milenijum-tima/vest"]],
+   "grafika": "„Југославија“",
+   "objavljeno": "20.18"
   },
   {
    "id": "ustavni-sud",
@@ -1412,14 +1429,15 @@
   {
    "id": "zvezda",
    "rubrika": "sport",
-   "naslov": "Звезда данас у Братислави",
-   "najava": "Кошаркаши Црвене звезде играју данас у 16 часова у Братислави против Слована, у 13. колу АБА лиге. Преноси Арена спорт.",
+   "naslov": "Звезда добила Слован у Братислави, 61:53",
+   "najava": "Кошаркаши Црвене звезде победили су Слован у Братислави 61:53, у 13. колу АБА лиге. Најефикаснији је био Тајсон Картер са 19 поена, а Огњен Добрић је дао 14.",
    "telo": [
-    "Кошаркаши Црвене звезде играју данас у 16 часова у Братислави против Слована, у 13. колу АБА лиге. Преноси Арена спорт.",
-    "Звезда је везала пет победа."
+    "Кошаркаши Црвене звезде победили су Слован у Братислави 61:53, у 13. колу АБА лиге. Најефикаснији је био Тајсон Картер са 19 поена, а Огњен Добрић је дао 14.",
+    "За Слован су Тревон Блујет и Треј Бјуканен постигли 16 и 15 поена. Утакмица је у последњој четвртини била прекинута због техничких проблема.",
+    "Звезда је, према Спортској централи, друга у групи А, са девет победа и два пораза."
    ],
-   "izvor": "„Новости“, „ХотСпорт“",
-   "adrese": [["„Новости“", "https://www.novosti.rs/sport/kosarka/1684590/evo-gde-mozete-gledate-prenos-meca-slovan-crvena-zvezda-aba-ligi"], ["„ХотСпорт“", "https://hotsport.rs/2026/12/27/slovan-crvena-zvezda-aba-liga-najava/"]],
+   "izvor": "Спортска централа, Баскетњуз",
+   "adrese": [["Спортска централа", "https://www.sportskacentrala.com/2026/12/27/slovan-bratislava-crvena-zvezda-aba-liga/"], ["Баскетњуз", "https://basketnews.com/games/view/128354-slovan-bratislava-crvena-zvezda-meridianbet.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bratislava_Danube_panorama_with_river_ships_and_Bratislava_Castle.jpg/960px-Bratislava_Danube_panorama_with_river_ships_and_Bratislava_Castle.jpg",
     "opis": "Братислава, замак и Дунав",
@@ -1431,7 +1449,7 @@
     "arhivska": true
    },
    "objavljeno": "13.45",
-   "izmenjeno": "16.05"
+   "izmenjeno": "20.18"
   },
   {
    "id": "djokovic",
