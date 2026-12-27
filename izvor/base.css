@@ -10,10 +10,12 @@
 @font-face { font-family: "Noto Serif JP"; font-weight: 400 500; font-display: swap; src: url("fontovi/noto-serif-jp-ro.woff2") format("woff2"); unicode-range: U+308D; }
 *, *::before, *::after { box-sizing: border-box; }
 html, body { overflow-x: clip; }
-html { scrollbar-color: var(--color-accent) var(--color-paper); scrollbar-width: thin; -webkit-text-size-adjust: 100%; }
+html { scrollbar-color: var(--color-accent) var(--color-paper); scrollbar-width: thin; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
 body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; caret-color: var(--color-accent); -webkit-font-smoothing: antialiased; }
 ::selection { background: var(--color-field); color: var(--color-field-ink); }
 :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+:focus:not(:focus-visible) { outline: none; }
+a, button { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
 h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); font-optical-sizing: auto; font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.05; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
 h1 { font-size: var(--text-display-s); max-width: 22ch; } h2 { font-size: var(--text-section); max-width: 26ch; } h3 { font-size: var(--text-title); line-height: 1.18; letter-spacing: -0.012em; max-width: 32ch; }

@@ -16,7 +16,7 @@ const NAJNOVIJE = IZDANJA[0], IZDANJA_U_RUBRICI = 7;
 const RUBRIKE = [
   ['srbija', 'Србија', 'Домаћа политика, институције и друштво.'], ['kim', 'Косово и Метохија', '', 'kosovo-i-metohija'], ['region', 'Регион', 'Земље у окружењу.'],
   ['svet', 'Свет', 'Међународни догађаји.'], ['ekonomija', 'Економија', 'Привреда, тржиште и финансије.'], ['bezbednost', 'Безбедност', 'Одбрана и геополитика.'],
-  ['tehnologija', 'Технологија', 'ИТ, наука и вештачка интелигенција.'], ['analize', 'Анализе', 'Детаљнији прегледи и политички коментари, одвојени од вести.'],
+  ['tehnologija', 'Технологија', 'ИТ, наука и вештачка интелигенција.'], ['sport', 'Спорт', 'Домаћи и светски спорт.'], ['analize', 'Анализе', 'Детаљнији прегледи и политички коментари, одвојени од вести.'],
   ['vreme', 'Време', '', '', true],
 ].map(([id, ime, opis, put, vanMenija]) => ({ id, ime, opis, put: put || id, vanMenija }));
 const R = Object.fromEntries(RUBRIKE.map((r) => [r.id, r]));
@@ -61,8 +61,8 @@ const tabela = (b) => {
   const [z, ...ostalo] = b.redovi[0][0] === '' ? b.redovi : [null, ...b.redovi];
   return `<table${z ? ' class="slozi"' : ''}>${z ? `<thead><tr>${z.map((c) => (c ? `<th scope="col">${e(c)}</th>` : '<td></td>')).join('')}</tr></thead>` : ''}<tbody>${ostalo.map((r) => `<tr><th scope="row">${e(r[0])}</th>${r.slice(1).map((c, i) => `<td${z ? ` data-l="${e(z[i + 1])}"` : ''}>${e(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 };
-const impresum = () => ({ t: 'tabela', siroko: true, redovi: [['Назив', 'САВЕЗ, дневни информативни лист'], ['Основан', LIST.osnovan], ['Оснивач', LIST.osnivac], ['Издавач', LIST.izdavac], ['Главни уредник', LIST.glavniUrednik], ['Ауторка текстова', `${LIST.autorka}, вештачка интелигенција`], ['Седиште редакције', LIST.sediste], ['Језик издања', 'српски'], ['Писмо', 'ћирилица'], ['Периодика', 'дневна'], ['Формат', 'дигитално издање'], ['Области извештавања', 'политика, економија, технологија, међународни односи и друштво']] });
-const kontakt = () => ({ t: 'tabela', siroko: true, redovi: [['Седиште редакције', LIST.sediste], ['Издавач', LIST.izdavac], ['Електронска адреса', LIST.elektronskaAdresa || 'још није објављена']] });
+const impresum = () => ({ t: 'tabela', siroko: true, redovi: [['Назив', 'САВЕЗ, дневни информативни лист'], ['Основан', LIST.osnovan], ['Оснивач', LIST.osnivac], ['Издавач', LIST.izdavac], ['Главни уредник', LIST.glavniUrednik], ['Ауторка текстова', `${LIST.autorka}, вештачка интелигенција`], ['Седиште', LIST.sediste], ['Језик издања', 'српски'], ['Писмо', 'ћирилица'], ['Периодика', 'дневна'], ['Формат', 'дигитално издање'], ['Области извештавања', 'политика, економија, технологија, међународни односи и друштво']] });
+const kontakt = () => ({ t: 'tabela', siroko: true, redovi: [['Издавач', LIST.izdavac], ['Седиште', LIST.sediste], ['Електронска адреса', LIST.elektronskaAdresa || 'још није објављена']] });
 const deo = (b, n = 2) => {
   if (typeof b === 'string') return `<p>${e(b)}</p>`;
   if (b.t === 'impresum') return deo(impresum());
@@ -108,7 +108,7 @@ ${dani ? `<section class="traka-vreme"><div class="container"><h2><a href="${u(v
 }
 
 IZDANJA.forEach((b, i) => { // Дневна депеша: цело издање на једној страни, са садржајем
-  const nov = IZDANJA[i - 1], star = IZDANJA[i + 1], opis = `Издање бр. ${br(b)}, ${datum(b.datum)}`;
+  const nov = IZDANJA[i - 1], star = IZDANJA[i + 1], opis = `Издање бр. ${br(b)}, ${b.mesto}, ${datum(b.datum)}`;
   const rub = RUBRIKE.map((r) => ({ r, v: b.vesti.filter((x) => x.rubrika === r.id) })).filter((x) => x.v.length);
   const susedi = nov || star ? `<p class="brojevi-veze">${star ? `<a class="veza" href="${u('depesa/' + br(star))}">Претходно издање</a>` : ''}${nov ? `<a class="veza" href="${u(i === 1 ? 'depesa' : 'depesa/' + br(nov))}">Следеће издање</a>` : ''}</p>` : '';
   const html = `
@@ -185,7 +185,7 @@ const omotStrane = (s, koren, { glava = '', kraj = '' } = {}) => {
       <a href="${u('arhiva')}"${s.tek === 'arhiva' ? ' aria-current="page"' : ''}>Архива</a>
       <a href="${u('o-nama')}"${s.tek === 'o-nama' ? ' aria-current="page"' : ''}>О нама</a>
       <button class="tema" type="button">Тамна<span> тема</span></button>
-      <button class="meni" type="button" aria-expanded="false" aria-controls="navigacija">Мени</button>
+      <button class="meni" type="button" aria-expanded="false" aria-controls="navigacija" aria-label="Мени"><span class="crtice" aria-hidden="true"><i></i><i></i><i></i></span></button>
     </div>
     <div class="izdanje"><p class="slogan">${e(LIST.slogan)}</p>${ulaz(NAJNOVIJE)}</div>
   </div>

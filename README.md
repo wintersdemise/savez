@@ -37,7 +37,7 @@ node napravi.mjs
 
 - `slika` уз вест: `datoteka` (без наставка, у `izvor/slike/`, уз њу и `-m` верзија од 640 px, обе 3:2), `sirina`, `opis`, `snimljeno`, `autor`, `licenca`, `licencaVeza`, `izvorVeza` и `arhivska` ако није са самог догађаја. Само слободне лиценце. Без добре слике вест остаје без ње.
 
-Рубрике: `srbija`, `kim`, `region`, `svet`, `ekonomija`, `bezbednost`, `tehnologija`, `analize` и `vreme` (прогноза, ван менија).
+Рубрике: `srbija`, `kim`, `region`, `svet`, `ekonomija`, `bezbednost`, `tehnologija`, `sport`, `analize` и `vreme` (прогноза, ван менија).
 
 У `telo` иде обичан пасус као текст, или:
 

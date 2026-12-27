@@ -19,7 +19,7 @@
 
   /* Мени на телефону */
   const traka = document.querySelector('.traka'), meni = document.querySelector('.meni');
-  const otvori = (da) => { traka.classList.toggle('otvoren', da); meni.setAttribute('aria-expanded', da); meni.textContent = da ? 'Затвори' : 'Мени'; };
+  const otvori = (da) => { traka.classList.toggle('otvoren', da); meni.setAttribute('aria-expanded', da); meni.setAttribute('aria-label', da ? 'Затвори мени' : 'Мени'); };
   meni.addEventListener('click', () => otvori(meni.getAttribute('aria-expanded') !== 'true'));
   document.addEventListener('keydown', (d) => {
     if (d.key !== 'Escape') return;

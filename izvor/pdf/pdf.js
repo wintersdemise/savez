@@ -5,7 +5,7 @@
   const MASTILO = '#1b1713', SIVO = '#6b6257', LINIJA = '#c9c0ae', TAMNA = '#5a5248', BORDO = '#6b1021', PAPIR = '#fbf6e8', STUB = '#b8ad97';
   const MESECI = 'јануар фебруар март април мај јун јул август септембар октобар новембар децембар'.split(' ');
   const DANI = 'недеља понедељак уторак среда четвртак петак субота'.split(' ');
-  const RUBRIKE = { srbija: 'Србија', kim: 'Косово и Метохија', region: 'Регион', svet: 'Свет', ekonomija: 'Економија', bezbednost: 'Безбедност', tehnologija: 'Технологија', analize: 'Анализе', vreme: 'Време' };
+  const RUBRIKE = { srbija: 'Србија', kim: 'Косово и Метохија', region: 'Регион', svet: 'Свет', ekonomija: 'Економија', bezbednost: 'Безбедност', tehnologija: 'Технологија', sport: 'Спорт', analize: 'Анализе', vreme: 'Време' };
   const viseIzvora = (s) => { const d = s.split(/, (?=\D)/).filter((x) => !/^(преко|прогноза|од) /.test(x)); return d.length > 1 || / и /.test(d[0].split(' преко')[0]); };
   const uzmi = async (p) => { const o = await fetch(p); if (!o.ok) throw new Error(p + ' ' + o.status); return o; };
   const bajtovi = async (p) => (await uzmi(p)).arrayBuffer();
@@ -88,7 +88,7 @@
     const lw = 92 * MM, lh = (lw * 188) / 700;
     doc.image(logo, IVICA, y, { width: lw });
     const desno = (t, yy, f, v, boja) => red(t, S - IVICA - sirina(t, f, v), yy, f, v, boja);
-    desno(L.slogan, y + lh - 25, 'srednje', 10, MASTILO); desno(`Издање бр. ${n}`, y + lh - 12, 'obicno', 9, SIVO); desno(datum(b.datum), y + lh, 'obicno', 9, SIVO);
+    desno(L.slogan, y + lh - 38, 'srednje', 10, MASTILO); desno(`Издање бр. ${n}`, y + lh - 25, 'obicno', 9, SIVO); desno(b.mesto, y + lh - 12, 'obicno', 9, SIVO); desno(datum(b.datum), y + lh, 'obicno', 9, SIVO);
     y += lh + 10; dupla(IVICA, y, S - 2 * IVICA); y += 14; vrh = y;
 
     if (b.misao) {
@@ -109,7 +109,7 @@
     }
     rubrika('Коришћени извори', 30); pasus(b.izvori.join(', ') + '.', { v: 8.6, posle: 8 });
     rubrika('Импресум', 110);
-    [['Основан', L.osnovan], ['Оснивач', L.osnivac], ['Издавач', L.izdavac], ['Главни уредник', L.glavniUrednik], ['Ауторка текстова', `${L.autorka}, вештачка интелигенција`], ['Седиште редакције', L.sediste]].forEach(([a, t]) => {
+    [['Основан', L.osnovan], ['Оснивач', L.osnivac], ['Издавач', L.izdavac], ['Главни уредник', L.glavniUrednik], ['Ауторка текстова', `${L.autorka}, вештачка интелигенција`], ['Седиште', L.sediste]].forEach(([a, t]) => {
       const r = prelomi(t, 'obicno', 8.6, SIR - 92), h = r.length * 11.6 + 2; treba(h); red(a, X(), y + 8.6, 'obicno', 8.6, SIVO); r.forEach((x, j) => red(x, X() + 92, y + 8.6 + j * 11.6, 'obicno', 8.6, MASTILO)); y += h;
     });
 

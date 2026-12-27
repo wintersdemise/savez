@@ -19,10 +19,17 @@
 .pomocni a, .tema, .meni { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; font-size: var(--text-sm); }
 .pomocni a, .traka nav a { text-decoration: none; }
 .tema, .meni { padding: 0; border: 0; background: none; cursor: pointer; }
-.pomocni a:hover, .tema:hover, .meni:hover, .traka nav a:hover { color: var(--color-accent); }
-.tema:active, .meni:active { transform: translateY(1px); }
+.pomocni a:hover, .tema:hover, .traka nav a:hover { color: var(--color-accent); }
+.tema:active { transform: translateY(1px); }
+a:active, button:active { color: var(--color-accent); } .slika a:active img { opacity: 0.88; }
+@media (hover: hover) { .meni:hover { color: var(--color-accent); } }
 .izdanje { display: none; }
-.meni { display: none; }
+.meni { display: none; justify-content: center; width: 44px; height: 44px; margin-right: -10px; }
+.crtice { display: grid; gap: 6px; width: 24px; }
+.crtice i { display: block; height: 2px; background: currentColor; transition: transform 160ms ease, opacity 120ms ease; }
+.meni[aria-expanded="true"] i:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.meni[aria-expanded="true"] i:nth-child(2) { opacity: 0; }
+.meni[aria-expanded="true"] i:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 [data-strana="naslovna"] .glava { align-items: stretch; grid-template-rows: auto 1fr; padding-block: var(--space-lg); }
 [data-strana="naslovna"] .glava .logo { width: clamp(20rem, 41vw, 36rem); grid-row: 1 / 3; }
 [data-strana="naslovna"] .izdanje { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-lg); align-self: end; align-items: flex-end; }
@@ -239,6 +246,9 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
 .podnozje [aria-current="page"] { color: inherit; text-decoration: underline; }
 .podnozje .adresa { margin-top: var(--space-md); }
 
+.podnozje a:active, .puno:active { color: var(--color-field-ink); opacity: 0.78; }
+
+@media (min-width: 60.01rem) and (max-width: 70rem) { .traka nav a { font-size: var(--text-sm); } .traka nav ul { column-gap: var(--space-sm); } }
 @media (min-width: 60.01rem) { .js .sadrzaj li:not(.sada) > ol { display: none; } }
 @media (max-width: 60rem) {
   .glava, [data-strana="naslovna"] .glava { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto; align-items: center; column-gap: var(--space-lg); padding-block: var(--space-md); }
@@ -246,7 +256,7 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
   [data-strana="naslovna"] .glava .logo { width: min(100%, 24rem); grid-row: auto; }
   .pomocni a { display: none; }
   .pomocni { gap: var(--space-md); }
-  .meni { display: inline-flex; font-size: var(--text-md); font-weight: 500; }
+  .meni { display: inline-flex; }
   [data-strana="naslovna"] .izdanje { grid-column: 1 / -1; margin-top: var(--space-sm); flex-wrap: wrap; gap: var(--space-2xs) var(--space-lg); }
   .slogan { font-size: var(--text-md); }
   .traka nav { display: none; }
@@ -288,4 +298,6 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
   .slozi thead { display: none; } .slozi tr { display: block; padding-block: var(--space-sm); border-top: var(--rule-hair) solid var(--color-rule); }
   .slozi th, .slozi td { display: block; border: 0; padding: var(--space-3xs) 0; } .slozi td::before { content: attr(data-l) ": "; color: var(--color-muted); }
 }
+@media (max-width: 24rem) { .traka nav ul { grid-template-columns: max-content minmax(0, 1fr); column-gap: var(--space-md); } .traka nav a { font-size: var(--text-sm); } }
+@media (max-width: 21rem) { .traka nav ul { column-gap: var(--space-xs); letter-spacing: -0.01em; } .traka nav a { font-size: 0.875rem; } }
 @media (max-width: 22rem) { .dani { grid-template-columns: minmax(0, 1fr); } .dani li { padding-inline: 0; border-left: 0; } }
