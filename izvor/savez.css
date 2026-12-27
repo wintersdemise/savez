@@ -1,5 +1,5 @@
 /* Hallmark · shape: Index-First · genre: editorial · theme: Newsprint (deal 1/3, seed savez-serbian-cyrillic-daily-df92·4422a7cd·2026-12-27·r0) · job: listen, a publication · draw: bb0fbb, letter and pill swapped for an index and a masthead
- * hero: Index · nav: masthead · footer: mast · imagery: none · signature: the wordmark over the day's turnout, one figure in bordeaux
+ * hero: Index · nav: masthead · footer: mast · imagery: licensed archive photographs, 3:2 · signature: the wordmark over one photograph, the day's figure in bordeaux below
  * axes: light/roman-serif/warm · posture: committed, a bordeaux field closes every page · modes: light+dark · copy: verbatim · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: S, a front page fits any paper; led with the turnout figure and the paper's own wordmark at full size */
 /* Hallmark · waive 49b · наслови вести као везе у листама · наслови Савеза, Мисао дана и рубрике су цели наслови вести, па се не скраћују */
@@ -54,23 +54,34 @@ h1 a:hover, h2 a:hover, h3 a:hover { color: var(--color-accent); }
 .sitno { font-size: var(--text-sm); line-height: 1.45; color: var(--color-muted); }
 
 /* Насловна: главна вест */
-main > .glavna { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--space-2xl); align-items: center; padding-block: var(--space-2xl); }
+main > .glavna { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--space-2xl); align-items: center; padding-block: var(--space-2xl); }
 .glavna.sama { grid-template-columns: minmax(0, 1fr); }
-.glavna h1 { font-size: var(--text-display); max-width: 14ch; line-height: 1; }
+.glavna h1 { font-size: var(--text-display-s); max-width: 14ch; line-height: 1.02; }
+.glavna.sama h1 { font-size: var(--text-display); }
 .glavna .podnaslov { margin-top: var(--space-lg); }
 .glavna .veza { margin-top: var(--space-sm); }
-.prikaz { padding-left: var(--space-xl); border-left: var(--rule-hair) solid var(--color-rule); }
-.velika { font-family: var(--font-display); font-weight: var(--display-weight); font-size: clamp(4rem, 8vw, 7.75rem); line-height: 0.95; letter-spacing: -0.045em; color: var(--color-accent); white-space: nowrap; }
+.prikaz { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--space-2xl); align-items: center; padding-block: var(--space-xl); }
+.velika { font-family: var(--font-display); font-weight: var(--display-weight); font-size: clamp(4rem, 7vw, 6.5rem); line-height: 0.95; letter-spacing: -0.045em; color: var(--color-accent); white-space: nowrap; }
 .velika + p { margin-top: var(--space-sm); max-width: 34ch; }
-.prikaz .stubici { margin-top: var(--space-lg); }
+
+/* Фотографије */
+.slika { margin: 0; }
+.slika img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--color-paper-2); }
+.slika a:has(img) { display: block; }
+.slika figcaption { margin-top: var(--space-xs); font-size: 0.8125rem; line-height: 1.4; color: var(--color-muted); }
+.slika figcaption a { text-decoration-color: var(--color-rule); } .slika figcaption a:hover { color: var(--color-accent); }
+.tri .slika { margin-bottom: var(--space-md); }
+.clanak .slika, .grupa .slika { margin-top: var(--space-lg); }
+.clanak .slika + .tekst, .grupa .slika + .tekst { margin-top: var(--space-lg); }
+.sa-slikom { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: start; padding-block: var(--space-lg) var(--space-xl); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.sa-slikom h3 { font-size: var(--text-section); line-height: 1.08; max-width: 20ch; }
 
 /* Насловна: три вести */
-.tri { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tri { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: calc(2 * var(--gap-columns)); }
 main > section.uz-liniju { padding-top: 0; }
 .uz-liniju > .tri { padding-top: var(--space-xl); }
-.tri > article { padding-inline: var(--gap-columns); border-left: var(--rule-hair) solid var(--color-rule); }
-.tri > article:first-child { padding-left: 0; border-left: 0; }
-.tri > article:last-child { padding-right: 0; }
+.tri > article { position: relative; }
+.tri > article + article::before { content: ""; position: absolute; inset-block: 0; left: calc(-1 * var(--gap-columns)); border-left: var(--rule-hair) solid var(--color-rule); }
 article h3 + p, article h2 + p { margin-top: var(--space-sm); }
 
 /* Насловна: депеша */
@@ -244,9 +255,11 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
   .traka nav a { min-height: 46px; font-size: var(--text-md); border: 0; }
   .samo-meni { display: block; }
   main > .glavna { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); padding-block: var(--space-xl); }
-  .prikaz, .misao { padding-left: 0; border-left: 0; }
+  .glavna .slika { order: -1; }
+  .prikaz { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); padding-block: var(--space-lg); }
+  .misao { padding-left: 0; border-left: 0; }
   .tri { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); }
-  .tri > article { padding-inline: 0; border-left: 0; } .tri > article + article { border-top: var(--rule-hair) solid var(--color-rule); padding-top: var(--space-lg); }
+  .tri > article + article::before { display: none; } .tri > article + article { border-top: var(--rule-hair) solid var(--color-rule); padding-top: var(--space-lg); }
   .rub { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); }
   .dani { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); }
   .dani li:nth-child(odd) { padding-left: 0; border-left: 0; }
@@ -266,6 +279,7 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
   .vrh-strane { padding-top: var(--space-xl); }
 }
 @media (max-width: 40rem) {
+  .sa-slikom { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-md); }
   .pomocni .tema span { display: none; }
   .redovi > li { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xs); }
   .tekst { font-size: 1.125rem; }
