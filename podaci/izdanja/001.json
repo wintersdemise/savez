@@ -130,7 +130,8 @@
   "„Тајмсејвер“",
   "„Тек хакер“",
   "„Неовин“",
-  "„Тексас скоркард“"
+  "„Тексас скоркард“",
+  "Српскаинфо"
  ],
  "prvenstva": [
   {
@@ -280,10 +281,10 @@
   {
    "id": "izbori",
    "rubrika": "srbija",
-   "naslov": "Србија данас бира председника",
-   "podnaslov": "Биралишта се затварају у 20 часова. До 18 часова гласало је 30,17 одсто уписаних бирача.",
+   "naslov": "Затворена биралишта, чекају се први резултати",
+   "podnaslov": "Србија је бирала председника. До 18 часова гласало је 30,17 одсто уписаних бирача, а први резултати очекују се вечерас после 21 час.",
    "telo": [
-    "Гласање је почело у 7 часова. На листићу су тројица кандидата, редом који је одредио жреб: Богољуб Карић, Ивица Дачић и Радомир Саичић. Уписано је 6.448.150 бирача, а гласа се на 8.307 места, од којих је 81 у иностранству.",
+    "Биралишта су затворена у 20 часова, а ко је тада био у реду може да гласа. Бирало се између тројице кандидата, редом са листића: Богољуба Карића, Ивице Дачића и Радомира Саичића. Уписано је 6.448.150 бирача, а гласало се на 8.307 места, од којих је 81 у иностранству.",
     "Излазност је, у име Републичке изборне комисије и статистике, саопштио директор Републичког завода за статистику Бранко Јосиповић. Податак не обухвата Косово и Метохију.",
     {
      "t": "stubici",
@@ -309,8 +310,8 @@
      "izvor": "Без Косова и Метохије. Иста размера на оба графикона. Извор: РИК и РЗС."
     },
     "Црта процењује да је до 19 часова гласало 31,8 одсто бирача, уз грешку од 1,1 поена. То је процена са узорка бирачких места, а не званичан податак.",
-    "Председник РИК-а Владимир Димитријевић рекао је да гласање протиче у најбољем реду. Црта, која посматра 500 бирачких места, до 16 часова није забележила веће проблеме. Најчешћа неправилност, на девет одсто места, била је недоследна употреба УВ лампе и спреја.",
-    "Ко је у реду у 20 часова, моћи ће да гласа.",
+    "Председник РИК-а Владимир Димитријевић рекао је током дана да гласање протиче у најбољем реду. Црта, која посматра 500 бирачких места, до 16 часова није забележила веће проблеме. Најчешћа неправилност, на девет одсто места, била је недоследна употреба УВ лампе и спреја.",
+    "Први резултати очекују се вечерас после 21 час, а прелиминарни резултати РИК-а у понедељак, 28. децембра.",
     {
      "t": "tok",
      "redovi": [
@@ -378,12 +379,17 @@
        "sat": "19.27",
        "tekst": "Црта процењује да је до 19 часова гласало 31,8 одсто бирача.",
        "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["Инсајдер", "https://insajder.net/prenosimo/crta-do-19-casova-na-predsednicke-izbore-izaslo-318-odsto-biraca"]]
+      },
+      {
+       "sat": "20.00",
+       "tekst": "Затворена су биралишта. Ко је тада био у реду, може да гласа.",
+       "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["„Дневник“", "https://www.dnevnik.rs/vesti/politika/uzivo-zatvorena-biralista-srbiji-do-19-casova-glasalo-vise-od-dva-miliona-gradjana-izlaznost-znatno-manja-nego-na-prethodnim-izborima-2026-12-27"]]
       }
      ]
     }
    ],
-   "izvor": "РТС, Недељник, Танјуг, „Политика“, Инсајдер, „Курир“, Н1, „Данас“",
-   "adrese": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-14-casova-glasalo-1925-odsto-biraca-crta-do-16-casova-glasalo-249-odsto-biraca-.html"], ["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["Танјуг", "https://www.tanjug.rs/srbija/politika/309801/josipovic-do-18-sati-na-izbore-izaslo-3017-odsto-upisanih-biraca/vest"], ["„Политика“", "https://www.politika.rs/scc/clanak/814889/do-16-00-sati-na-izbore-izaslo-24-98-odsto-upisanih-biraca"], ["Инсајдер", "https://insajder.net/prenosimo/crta-do-19-casova-na-predsednicke-izbore-izaslo-318-odsto-biraca"], ["„Курир“", "https://www.kurir.rs/vesti/politika/10204278/rik-saopstio-izlaznost-na-predsednickim-izborima-do-16-casova"], ["Н1", "https://n1info.rs/vesti/blog-uzivo-predsednicki-izbori-2026-srbija/"], ["„Данас“", "https://www.danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic/"]],
+   "izvor": "РТС, Недељник, Танјуг, „Политика“, Инсајдер, „Курир“, Н1, „Данас“, „Дневник“, Српскаинфо",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-14-casova-glasalo-1925-odsto-biraca-crta-do-16-casova-glasalo-249-odsto-biraca-.html"], ["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["Танјуг", "https://www.tanjug.rs/srbija/politika/309801/josipovic-do-18-sati-na-izbore-izaslo-3017-odsto-upisanih-biraca/vest"], ["„Политика“", "https://www.politika.rs/scc/clanak/814889/do-16-00-sati-na-izbore-izaslo-24-98-odsto-upisanih-biraca"], ["Инсајдер", "https://insajder.net/prenosimo/crta-do-19-casova-na-predsednicke-izbore-izaslo-318-odsto-biraca"], ["„Курир“", "https://www.kurir.rs/vesti/politika/10204278/rik-saopstio-izlaznost-na-predsednickim-izborima-do-16-casova"], ["Н1", "https://n1info.rs/vesti/blog-uzivo-predsednicki-izbori-2026-srbija/"], ["„Данас“", "https://www.danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic/"], ["„Дневник“", "https://www.dnevnik.rs/vesti/politika/uzivo-zatvorena-biralista-srbiji-do-19-casova-glasalo-vise-od-dva-miliona-gradjana-izlaznost-znatno-manja-nego-na-prethodnim-izborima-2026-12-27"], ["Српскаинфо", "https://srpskainfo.com/politika/zatvorena-biralista-u-srbiji-moze-li-slaba-izlaznost-dovesti-do-ponavljanja-predsjednickih-izbora/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg/960px-House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg",
     "opis": "Дом Народне скупштине у Београду",
@@ -395,7 +401,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "19.54"
+   "izmenjeno": "20.14"
   },
   {
    "id": "kandidati",
@@ -438,11 +444,11 @@
   {
    "id": "posle-20",
    "rubrika": "srbija",
-   "naslov": "Председнички избори: шта бива после 20 часова",
+   "naslov": "Председнички избори: ко побеђује и кад има другог круга",
    "najava": "Побеђује кандидат за кога гласа већина изашлих.",
    "telo": [
     "Побеђује кандидат за кога гласа већина изашлих. Не успе ли то никоме, двојица првих иду у други круг, који се одржава у року од 15 дана од одлуке РИК-а.",
-    "Најмања излазност није прописана, па избори важе колико год људи изашло. Укупне резултате РИК објављује најкасније 96 сати пошто прими збирне извештаје."
+    "Најмања излазност није прописана, па избори важе без обзира на то колико је људи изашло. Укупне резултате РИК објављује најкасније 96 сати пошто прими збирне извештаје."
    ],
    "izvor": "„Политика“, „Данас“",
    "adrese": [["„Политика“", "https://www.politika.rs/scc/clanak/814684/srbija-sutra-bira-predsednika-republike"], ["„Данас“", "https://www.danas.rs/vesti/politika/sta-su-pravila-o-izboru-predsednika-srbije/"]],
@@ -457,7 +463,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "16.05"
+   "izmenjeno": "20.14"
   },
   {
    "id": "vlada",
@@ -575,13 +581,13 @@
    "naslov": "Због експлозије у Баричу пресељено 11 бирачких места",
    "najava": "Због експлозије је пресељено једанаест бирачких места.",
    "telo": [
-    "Због експлозије је пресељено једанаест бирачких места. Барич гласа у Обреновцу, а део Умке у другим зградама."
+    "Због експлозије је пресељено једанаест бирачких места. Барич је гласао у Обреновцу, а део Умке у другим зградама."
    ],
    "izvor": "Нова, Недељник",
    "adrese": [["Нова", "https://nova.rs/vesti/politika/zbog-eksplozije-u-prvoj-iskri-promenjena-biracka-mesta-u-baricu-i-umci-evo-gde-ce-gradjani-glasati-27-decembra"], ["Недељник", "https://www.nedeljnik.rs/gde-glasaju-gradjani-barica-ovo-su-nove-lokacije-11-birackih-mesta-u-obrenovcu-i-na-cukarici/"]],
    "grafika": "11",
    "objavljeno": "13.20",
-   "izmenjeno": "14.16"
+   "izmenjeno": "20.14"
   },
   {
    "id": "ustavni-sud",
@@ -699,9 +705,9 @@
    "rubrika": "srbija",
    "odeljak": "kim",
    "naslov": "Са Косова и Метохије без организованог превоза на гласање",
-   "najava": "Бирачи са Косова и Метохије ни данас не гласају код куће.",
+   "najava": "Бирачи са Косова и Метохије ни данас нису гласали код куће.",
    "telo": [
-    "Бирачи са Косова и Метохије ни данас не гласају код куће. За њих је отворено 55 бирачких места у Рашкој, Куршумлији, Врању и Тутину, пет мање него у октобру.",
+    "Бирачи са Косова и Метохије ни данас нису гласали код куће. За њих је било отворено 55 бирачких места у Рашкој, Куршумлији, Врању и Тутину, пет мање него у октобру.",
     "Први пут после неколико година нема потврде о организованом превозу. Српска листа каже да га није организовала. Превозник „Joe Travel“ позвао је бираче на вожњу до Рашке; последњи аутобус из северног дела Косовске Митровице кренуо је у 14.40, а последњи назад из Рашке у 16 часова.",
     "Према Црти, у списку је 93.654 бирача из 22 општине. У октобру је гласало око 35,5 одсто.",
     {
@@ -712,8 +718,8 @@
       ["Куршумлија", "Косовски округ, без Вучитрна"],
       ["Врање", "Косовскопоморавски округ"]
      ],
-     "naslov": "Ко гласа где",
-     "izvor": "Извор: КоССев. Вучитрн овог пута гласа у Рашкој."
+     "naslov": "Ко је где гласао",
+     "izvor": "Извор: КоССев. Вучитрн је овог пута гласао у Рашкој."
     }
    ],
    "izvor": "КоССев о превозу, КоССев о гласању, „Време“",
@@ -729,7 +735,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "16.05"
+   "izmenjeno": "20.14"
   },
   {
    "id": "pritvor",
