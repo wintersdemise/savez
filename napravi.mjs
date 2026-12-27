@@ -155,13 +155,13 @@ const imaPrvenstva = (b) => !!b.prvenstva?.length;
 
 /* Странице: svaka враћа { put, naslov, opis, tek, html } */
 const strane = [];
-const dodaj = (put, naslov, opis, html, tek = put) => strane.push({ put, naslov, opis, html, tek });
+const dodaj = (put, naslov, opis, html, tek = put, jos = {}) => strane.push({ put, naslov, opis, html, tek, ...jos });
 
 { // Насловна
   const b = NAJNOVIJE, po = (id) => b.vesti.find((v) => v.id === id), g = po(b.naslovna.glavna), p = b.naslovna.prikaz;
   const tri = b.naslovna.istaknute.map(po), gore = new Set([g, ...tri]);
   const vreme = b.vesti.find((v) => v.rubrika === 'vreme'), dani = vreme?.telo.find((x) => x.t === 'tabela'), mesta = vreme?.telo.find((x) => x.mesta);
-  dodaj('', '', `${LIST.slogan} ${g.naslov}.`, `
+  dodaj('', '', LIST.opis, `
 <section class="container glavna${g.slika ? '' : ' sama'}">
   <div class="glavna-tekst"><p class="tema-dana">Тема дана</p><h1><a href="${u(vestPut(b, g))}">${e(g.naslov)}</a></h1><p class="podnaslov">${e(najava(g))}</p><a class="veza" href="${u(vestPut(b, g))}">Прочитај вест</a></div>
   ${slika(g, { prva: true, put: u(vestPut(b, g)), sizes: '(max-width: 60rem) 100vw, 740px' })}
@@ -188,8 +188,9 @@ IZDANJA.forEach((b, i) => { // Дневна депеша: цело издање 
 <section class="grupa" id="r-dan">${linija}<h2>Курс и календар</h2>${uzDanHtml(b, 3)}</section>
 <section class="grupa" id="r-izvori">${linija}<h2>Коришћени извори</h2><ul class="izvori">${b.izvori.map((x) => `<li>${e(x)}</li>`).join('')}</ul></section></div>
 </div></div>`;
-  if (!i) dodaj('depesa', 'Дневна депеша', opis, html);
-  dodaj('depesa/' + br(b), `Дневна депеша бр. ${br(b)}`, opis, html, 'depesa');
+  const meta = `Дневна депеша листа Савез: преглед најважнијих вести дана. Издање бр. ${br(b)}, ${datum(b.datum, false)}`;
+  if (!i) dodaj('depesa', 'Дневна депеша', meta, html, 'depesa', { glavna: 'depesa/' + br(b) }); // иста страна има своју сталну адресу
+  dodaj('depesa/' + br(b), `Дневна депеша бр. ${br(b)}`, meta, html, 'depesa');
 
   b.vesti.forEach((v, j) => { // Свака вест
     const r = R[v.rubrika], sl = b.vesti[(j + 1) % b.vesti.length], jos = b.vesti.filter((x) => x.rubrika === v.rubrika && x !== v && x !== sl).slice(0, 6);
@@ -201,7 +202,7 @@ IZDANJA.forEach((b, i) => { // Дневна депеша: цело издање 
     <div class="tekst">${v.telo.map((d) => deo(d)).join('')}</div>${izvor(v)}</article>
   ${jos.length ? `<aside class="uz"><h2>Још у рубрици</h2><ul>${jos.map((x) => `<li>${veza(b, x, 3)}</li>`).join('')}</ul></aside>` : ''}
 </div>
-<section class="container dalje">${linija}<a href="${u(vestPut(b, sl))}"><span class="sitno">Следећа вест</span><strong>${e(sl.naslov)}</strong></a></section>`, r.vanMenija ? '' : r.put);
+<section class="container dalje">${linija}<a href="${u(vestPut(b, sl))}"><span class="sitno">Следећа вест</span><strong>${e(sl.naslov)}</strong></a></section>`, r.vanMenija ? '' : r.put, { clanak: true });
   });
 });
 
@@ -209,7 +210,7 @@ const sPrvom = (b, v) => { const x = v.find((y) => y.slika); return x ? `<articl
 const sPrv = IZDANJA.find(imaPrvenstva);
 for (const r of MENI) { // Рубрике, последњих седам издања
   const dani = IZDANJA.slice(0, IZDANJA_U_RUBRICI).map((b) => ({ b, v: b.vesti.filter((x) => x.rubrika === r.id) })).filter((x) => x.v.length);
-  dodaj(r.put, r.ime, r.opis || `Вести из рубрике ${r.ime}.`, `
+  dodaj(r.put, r.ime, `${r.ime} у листу Савез: ${r.opis ? r.opis.replace(/^.(?=[а-яђјљњћџ])/, (x) => x.toLowerCase()) : 'најважније вести дана.'}`, `
 <section class="container vrh-strane"><h1>${r.ime}</h1>${r.opis ? `<p class="podnaslov">${r.opis}</p>` : ''}</section>
 ${r.id === 'sport' && sPrv ? `<section class="container dan">${linija}<div class="dan-vrh"><h2>Три првенства</h2><p class="skok">${sPrv.prvenstva.map((l) => `<a class="veza" href="#liga-${l.id}">${e(l.kratko)}</a>`).join('')}<a class="veza" href="#liga-vesti">Вести</a></p></div>${prvenstva(sPrv, { n: 3, sidro: 'liga-' })}</section>` : ''}
 ${dani.length ? dani.map(({ b, v }, i) => `<section class="container dan"${r.id === 'sport' && !i ? ' id="liga-vesti"' : ''}>${linija}<div class="dan-vrh"><h2><a href="${u('depesa/' + br(b))}">${veliko(datum(b.datum))}</a></h2><a class="veza" href="${u('depesa/' + br(b))}">Отвори цео дневни лист</a></div>${sPrvom(b, v)}<ul class="redovi">${v.filter((x) => x !== v.find((y) => y.slika)).map((x) => `<li>${veza(b, x, 3)}<div><p>${e(najava(x))}</p>${kad(b, x)}</div></li>`).join('')}</ul></section>`).join('') : `<section class="container">${linija}<div class="prazno"><p class="podnaslov">${r.id === 'analize' ? `У издању бр. ${br(NAJNOVIJE)} нема анализа. Тумачења ће стајати овде, јасно означена и одвојена од вести.` : 'У последњим издањима нема вести из ове рубрике.'}</p><a class="veza" href="${u('depesa')}">Отвори Дневну депешу</a></div></section>`}
@@ -231,7 +232,8 @@ const VEZE = [...MENI.map((r) => [r.put, r.ime]), ['depesa', 'Дневна де�
 const DODATNE = [['arhiva', 'Архива'], ['o-nama', 'О нама'], ['uredjivacka-politika', 'Уређивачка политика'], ['impresum', 'Импресум'], ['ispravke', 'Исправке'], ['kontakt', 'Контакт']];
 const omotStrane = (s, koren, { glava = '', kraj = '' } = {}) => {
   const a = ([h, t], k = '') => `<li${k}><a href="${u(h)}"${h === s.tek ? ' aria-current="page"' : ''}>${t}</a></li>`;
-  const naslov = s.naslov ? `${s.naslov} | Савез` : 'Савез';
+  const naslov = s.naslov ? `${s.naslov} | Савез` : `Савез | ${LIST.slogan}`;
+  const put = s.glavna || s.put, adresa = `${LIST.adresa}/${put ? put + '/' : ''}`;
   return `<!DOCTYPE html>
 <html lang="sr-Cyrl">
 <head>
@@ -242,6 +244,15 @@ const omotStrane = (s, koren, { glava = '', kraj = '' } = {}) => {
 <meta property="og:title" content="${e(naslov)}">
 <meta property="og:description" content="${e(s.opis)}">
 <meta property="og:locale" content="sr_RS">
+<meta property="og:site_name" content="Савез">
+<meta property="og:type" content="${s.clanak ? 'article' : 'website'}">
+${s === NEMA ? '<meta name="robots" content="noindex">' : `<meta property="og:url" content="${adresa}">
+<link rel="canonical" href="${adresa}">`}
+<meta property="og:image" content="${LIST.adresa}/slike/deljenje.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Савез. ${e(LIST.slogan)}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${koren}slike/ikona.png">
 <script>document.documentElement.classList.add('js'); try { const m = localStorage.getItem('savez-tema'); if (m === 'light' || m === 'dark') document.documentElement.dataset.mode = m; } catch {}</script>
 <link rel="stylesheet" href="${koren}savez.css?v=${VERZIJA}">
