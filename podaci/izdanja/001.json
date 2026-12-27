@@ -437,7 +437,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "16.10"
+   "izmenjeno": "16.05"
   },
   {
    "id": "vlada",
@@ -476,7 +476,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "16.10"
+   "izmenjeno": "16.05"
   },
   {
    "id": "prosveta",
@@ -546,7 +546,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "16.10"
+   "izmenjeno": "16.05"
   },
   {
    "id": "preseljena-biralista",
@@ -709,7 +709,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "16.10"
+   "izmenjeno": "16.05"
   },
   {
    "id": "pritvor",
@@ -883,7 +883,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "16.10"
+   "izmenjeno": "16.05"
   },
   {
    "id": "pruga",
@@ -1217,8 +1217,8 @@
     "Пинк је у суботу објавио да је војска оборила дрон у црвеној зони око фабрике и да га полиција тражи на терену. Вест су пренели бројни медији.",
     "Ниједан од текстова које смо прочитали не наводи саопштење Министарства одбране, војске или полиције. До закључења издања званичну потврду нисмо нашли."
    ],
-   "izvor": "Пинк, преко „Новости“ и Танјуга",
-   "adrese": [["„Новости“", "https://www.novosti.rs/drustvo/vesti/1684530/vojska-srbije-dron-obaranje-baric-prva-iskra-eksplozija"], ["Танјуга", "https://www.tanjug.rs/srbija/politika/309695/pripadnici-vojske-srbije-oborili-dron-u-crvenoj-zoni-oko-fabrike-prva-iskra-baric/vest"]],
+   "izvor": "Пинк, „Новости“, Танјуг",
+   "adrese": [["„Новости“", "https://www.novosti.rs/drustvo/vesti/1684530/vojska-srbije-dron-obaranje-baric-prva-iskra-eksplozija"], ["Пинк", "https://pink.rs/drustvo/838479/pripadnici-vojske-srbije-oborili-dron-oko-fabrike-prva-iskra-baric-policija-izasla-na-teren"], ["Танјуг", "https://www.tanjug.rs/srbija/politika/309695/pripadnici-vojske-srbije-oborili-dron-u-crvenoj-zoni-oko-fabrike-prva-iskra-baric/vest"]],
    "grafika": "Непотврђено",
    "objavljeno": "13.20",
    "izmenjeno": "14.16"
@@ -1283,8 +1283,8 @@
     "Седморо чланова студентског покрета поднело је пријаве против непознатих особа у БИА, МУП-у, УКП-у и ВБА, као и одговорних у израелској фирми НСО. Тврде да су им телефони надзирани.",
     "Трагове „Пегаза“ потврдили су, наводе, Фондација Шер и Ситизен лаб из Торонта, а другог програма Амнести интернешенел. Одговор институција није објављен уз вест."
    ],
-   "izvor": "Бета преко РТС-а",
-   "adrese": [["РТС-а", "https://www.rts.rs/vesti/politika/6115432/studenti-podneli-krivicne-prijave-zbog-navodno-instaliranih-spijunskih-softvera-u-njihove-telefone.html"]],
+   "izvor": "Бета, РТС",
+   "adrese": [["Бета", "https://beta.rs/content/258372-spijunski-softver-na-telefonima-studenti-podneli-krivicne-prijave"], ["РТС", "https://www.rts.rs/vesti/politika/6115432/studenti-podneli-krivicne-prijave-zbog-navodno-instaliranih-spijunskih-softvera-u-njihove-telefone.html"]],
    "grafika": "„Пегаз“",
    "objavljeno": "13.20",
    "izmenjeno": "14.16"
@@ -1405,7 +1405,7 @@
     "arhivska": true
    },
    "objavljeno": "13.45",
-   "izmenjeno": "16.10"
+   "izmenjeno": "16.05"
   },
   {
    "id": "djokovic",
@@ -1712,7 +1712,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "16.10"
+   "izmenjeno": "16.05"
   }
  ]
 }
