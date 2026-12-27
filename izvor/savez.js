@@ -127,7 +127,8 @@
   const reci = (t) => [...t.matchAll(RECI)].map((m) => ({ r: svedi(m[0]), od: m.index, do: m.index + m[0].length }));
   // 3 иста реч, 2 почиње тако, 1 други падеж исте речи (Србија, Србије, Србијом)
   const slaze = (r, x) => (r === x.t ? 3 : r.startsWith(x.t) ? 2 : x.osnova && r.startsWith(x.osnova) && r.length - x.osnova.length <= 3 ? 1 : 0);
-  const osnova = (t) => (t.match(/^(.{4,})(?:ima|ama|om|em|og|eg|oj|ih|im)$/) || t.match(/^(.{3,})[aeiou]$/) || t.match(/^(.{5,})[kgh]$/) || [])[1] || ''; // без наставка: „председник“ нађе и „председничке“
+  // без наставка: „Београдом“ нађе и „Београд“, а „председник“ и „председничке“
+  const osnova = (t) => { const o = (t.match(/^(.{4,})(?:ima|ama|om|em|og|eg|oj|ih|im)$/) || t.match(/^(.{3,})[aeiou]$/) || [])[1] || t, k = o.length > 6 ? o.replace(/[kc]+$/, '') : o; return k === t ? '' : k; };
   const upitReci = (q) => [...new Set((q.match(RECI) || []).map(svedi))].map((t) => ({ t, osnova: osnova(t) }));
   const oznaci = (el, t, upit, od = 0, kraj = t.length) => {
     let p = od;
