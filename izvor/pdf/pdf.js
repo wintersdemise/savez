@@ -124,6 +124,14 @@
         y -= 1; pasus(`Објављено у ${v.objavljeno}${v.izmenjeno ? `, измењено у ${v.izmenjeno}` : ''}. ${viseIzvora(v.izvor) ? 'Извори' : 'Извор'}: ${v.izvor}`, { v: 7.6, boja: SIVO, posle: 6 });
       });
     }
+    if (b.uzDan) {
+      rubrika('Курс и календар', 90);
+      b.uzDan.forEach((d, i) => {
+        treba(80); if (i) { crta(X(), y, SIR); y += 8; }
+        pasus(d.ime, { f: 'srednje', v: 8.6, boja: BORDO, posle: 1 }); pasus(d.veliko + (d.jedinica ? ` ${d.jedinica}` : ''), { f: 'naslov', v: 15, k: 1.12, posle: 4 });
+        d.redovi.forEach((t) => pasus(t, { posle: 3 })); pasus(`${viseIzvora(d.izvor) ? 'Извори' : 'Извор'}: ${d.izvor}.`, { v: 7.6, boja: SIVO, posle: 6 });
+      });
+    }
     rubrika('Коришћени извори', 30); pasus(b.izvori.join(', ') + '.', { v: 8.6, posle: 8 });
     rubrika('Импресум', 110);
     [['Основан', L.osnovan], ['Оснивач', L.osnivac], ['Издавач', L.izdavac], ['Главни уредник', L.glavniUrednik], ['Ауторка текстова', `${L.autorka}, вештачка интелигенција`], ['Седиште', L.sediste]].forEach(([a, t]) => {

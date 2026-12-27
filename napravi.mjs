@@ -46,6 +46,10 @@ for (const b of IZDANJA) {
     if (!l.id || !l.naziv || !l.stanje || !l.izvor || !l.presek) throw new Error(gde + 'првенство мора да има id, назив, стање, извор и пресек');
     if (l.tabela.some((r, i) => r.length !== 3 || (i && r[2] > l.tabela[i - 1][2]))) throw new Error(gde + l.naziv + ': табела није поређана по бодовима');
   }
+  const D = /^\d{4}-\d\d-\d\d$/, k = b.kurs, c = b.kalendar;
+  if (!k || !k.izvor || !(k.vrednost > 0) || !D.test(k.od) || k.od > b.datum) throw new Error(gde + 'курс евра мора да има vrednost, od (дан од ког важи, најкасније датум издања) и izvor');
+  if (k.sledeci && (!(k.sledeci.vrednost > 0) || !D.test(k.sledeci.od) || k.sledeci.od <= b.datum)) throw new Error(gde + 'следећи курс мора да важи од неког дана после издања');
+  if (!c || !c.svetitelji || !c.post || !c.izvor || !c.praznik?.naziv || !D.test(c.praznik.datum) || c.praznik.datum <= b.datum) throw new Error(gde + 'календар мора да има svetitelji, post, izvor и следећи praznik (naziv и datum после издања)');
   for (const d of [b.naslovna.prikaz, ...b.vesti.flatMap((v) => v.telo)]) if (d?.t === 'rezultati') {
     if (d.obradjeno == null || !d.presek || !d.izvor) throw new Error(gde + 'резултати избора морају да имају обрађено, пресек и извор');
     if (d.ishod && !d.potvrda) throw new Error(gde + 'исход избора не иде без поља potvrda (ко га је потврдио)');
@@ -62,6 +66,24 @@ const MESECI = 'јануар фебруар март април мај јун ј
 const DANI = 'недеља понедељак уторак среда четвртак петак субота'.split(' ');
 const deoDatuma = (iso) => iso.split('-').map(Number);
 const datum = (iso, saDanom = true) => { const [g, m, d] = deoDatuma(iso); return `${saDanom ? DANI[new Date(Date.UTC(g, m - 1, d)).getUTCDay()] + ', ' : ''}${d}. ${MESECI[m - 1]} ${g}.`; };
+/* Курс евра и православни календар: стални део сваког издања. Реченице се слажу овде, исте за сајт и PDF */
+const DANA = 'недеље понедељка уторка среде четвртка петка суботе'.split(' ');
+const MESECA = 'јануара фебруара марта априла маја јуна јула августа септембра октобра новембра децембра'.split(' ');
+const uDatum = (iso) => { const [g, m, d] = deoDatuma(iso); return new Date(Date.UTC(g, m - 1, d)); };
+const odDana = (iso) => { const x = uDatum(iso); return `${DANA[x.getUTCDay()]}, ${x.getUTCDate()}.\u00a0${MESECA[x.getUTCMonth()]}`; };
+const uzDan = (b) => {
+  const k = b.kurs, c = b.kalendar, cetiri = (x) => x.toLocaleString('de-DE', { minimumFractionDigits: 4 }), j = uDatum(b.datum); j.setUTCDate(j.getUTCDate() - 13); // јулијански календар касни 13 дана до 2100.
+  const p = uDatum(c.praznik.datum);
+  return [
+    { ime: 'Курс евра', veliko: cetiri(k.vrednost), jedinica: 'динара', redovi: [
+      `Званични средњи курс Народне банке Србије, важи ${k.od === b.datum ? 'од данас' : `од ${odDana(k.od)}`}.`,
+      ...(k.sledeci ? [`Од ${odDana(k.sledeci.od)}, важиће ${cetiri(k.sledeci.vrednost)} динара.`] : [])], izvor: k.izvor },
+    { ime: 'Православни календар', veliko: c.naziv || c.nedelja || c.svetitelji, crveno: !!c.crvenoSlovo, redovi: [
+      `${veliko(datum(b.datum).replace(/ \d{4}\.$/, ''))}, по јулијанском календару ${j.getUTCDate()}.\u00a0${MESECI[j.getUTCMonth()]}.${c.crvenoSlovo ? ' Црвено слово.' : ''}`,
+      ...(c.naziv || c.nedelja ? [[c.naziv && c.nedelja, c.svetitelji].filter(Boolean).join('. ') + '.'] : []),
+      `${c.post}.`, `Следећи велики празник: ${c.praznik.naziv}, ${DANI[p.getUTCDay()]}, ${p.getUTCDate()}.\u00a0${MESECI[p.getUTCMonth()]}.`], izvor: c.izvor }];
+};
+const uzDanHtml = (b, n) => `<div class="uz-dan">${uzDan(b).map((d) => `<div><h${n}>${d.ime}</h${n}><p class="vece${d.crveno ? ' crveno' : ''}">${e(d.veliko)}${d.jedinica ? ` <span>${d.jedinica}</span>` : ''}</p>${d.redovi.map((r) => `<p>${e(r)}</p>`).join('')}<p class="sitno">${viseIzvora(d.izvor) ? 'Извори' : 'Извор'}: ${e(d.izvor)}.</p></div>`).join('')}</div>`;
 const veliko = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const br = (b) => String(b.broj ?? b).padStart(3, '0');
 const u = (put) => `@@${put}@@`; // адреса странице, замењује се при писању
@@ -149,7 +171,7 @@ ${p ? `<section class="container uz-liniju">${linija}<div class="prikaz">${p.t =
 <section class="container uz-liniju">${linija}<div class="tri">${tri.map((v) => `<article>${slika(v, { put: u(vestPut(b, v)), sizes: '(max-width: 60rem) 100vw, 420px', opis: false })}${veza(b, v, 2)}<p>${e(najava(v))}</p><p class="sitno uz-rubriku"><a class="tiha" href="${u(R[v.rubrika].put)}">${R[v.rubrika].ime}</a>${vremeTag(b, v, v.objavljeno)}</p></article>`).join('')}</div></section>
 <section class="container depesa-najava">${linija}<div><div><h2><a href="${u('depesa')}">Дневна депеша</a></h2><p class="podnaslov">Преглед најважнијих вести дана.</p><p class="ulaz">${ulaz(b)}</p></div>${misao(b)}</div></section>
 <section class="container" aria-label="Преглед по рубрикама">${MENI.map((r) => { const v = b.vesti.filter((x) => x.rubrika === r.id && !gore.has(x)); return v.length ? `<div class="rub"><h2><a href="${u(r.put)}">${r.ime}</a></h2><div><ul>${v.slice(0, 3).map((x) => `<li>${vremeTag(b, x, x.objavljeno)}${veza(b, x, 3)}</li>`).join('')}</ul></div></div>` : ''; }).join('')}</section>
-${dani ? `<section class="traka-vreme"><div class="container"><h2><a href="${u(vestPut(b, vreme))}">${e(vreme.naslov)}</a></h2><ul class="dani">${dani.redovi.slice(1, 5).map((d) => `<li><p>${e(d[0])}</p><b>${e(d[2])} °C</b><p class="sitno">Јутро ${e(d[1])} °C. ${e(veliko(d[3]))}.</p></li>`).join('')}</ul>${mesta ? `<p class="mesta"><b>${e(mesta.mesta)}, највише данас:</b> ${mesta.redovi.slice(1).map((r) => `<span>${e(r[0])} ${e(r[1].split(' до ')[1])} °C</span>`).join(', ')}.</p>` : ''}</div></section>` : ''}`);
+${dani ? `<section class="traka-vreme"><div class="container"><h2><a href="${u(vestPut(b, vreme))}">${e(vreme.naslov)}</a></h2><ul class="dani">${dani.redovi.slice(1, 5).map((d) => `<li><p>${e(d[0])}</p><b>${e(d[2])} °C</b><p class="sitno">Јутро ${e(d[1])} °C. ${e(veliko(d[3]))}.</p></li>`).join('')}</ul>${mesta ? `<p class="mesta"><b>${e(mesta.mesta)}, највише данас:</b> ${mesta.redovi.slice(1).map((r) => `<span>${e(r[0])} ${e(r[1].split(' до ')[1])} °C</span>`).join(', ')}.</p>` : ''}${uzDanHtml(b, 2)}</div></section>` : `<section class="traka-vreme"><div class="container">${uzDanHtml(b, 2)}</div></section>`}`);
 }
 
 IZDANJA.forEach((b, i) => { // Дневна депеша: цело издање на једној страни, са садржајем
@@ -161,8 +183,9 @@ IZDANJA.forEach((b, i) => { // Дневна депеша: цело издање 
   <p class="sitno">${napomena(b)}</p><p class="brojevi-veze">${pdf(b)}<span class="sitno" role="status" data-pdf-poruka></span></p>${susedi}${misao(b)}</section>
 <div class="container"><div class="depesa">
 <nav class="sadrzaj" aria-label="Садржај издања"><button type="button" class="sadrzaj-dugme" aria-expanded="false" aria-controls="sadrzaj-spisak"><span>Садржај</span><span class="gde">${rub[0].r.ime}</span></button>
-  <ol id="sadrzaj-spisak">${rub.map(({ r, v }) => `<li data-r="r-${r.id}"><a href="#r-${r.id}">${r.ime}</a><ol>${r.id === 'sport' && imaPrvenstva(b) ? '<li><a href="#v-prvenstva">Три првенства</a></li>' : ''}${v.map((x) => `<li><a href="#v-${x.id}">${e(x.naslov)}</a></li>`).join('')}</ol></li>`).join('')}<li data-r="r-izvori"><a href="#r-izvori">Коришћени извори</a></li></ol></nav>
+  <ol id="sadrzaj-spisak">${rub.map(({ r, v }) => `<li data-r="r-${r.id}"><a href="#r-${r.id}">${r.ime}</a><ol>${r.id === 'sport' && imaPrvenstva(b) ? '<li><a href="#v-prvenstva">Три првенства</a></li>' : ''}${v.map((x) => `<li><a href="#v-${x.id}">${e(x.naslov)}</a></li>`).join('')}</ol></li>`).join('')}<li data-r="r-dan"><a href="#r-dan">Курс и календар</a></li><li data-r="r-izvori"><a href="#r-izvori">Коришћени извори</a></li></ol></nav>
 <div class="izdanje-tekst">${rub.map(({ r, v }) => `<section class="grupa" id="r-${r.id}">${linija}<h2>${r.vanMenija ? r.ime : `<a href="${u(r.put)}">${r.ime}</a>`}</h2>${r.id === 'sport' && imaPrvenstva(b) ? `<article id="v-prvenstva"><h3>Три првенства</h3>${prvenstva(b, { n: 4, skupljeno: true })}</article>` : ''}${v.map((x) => `<article id="v-${x.id}">${veza(b, x, 3)}${x.podnaslov ? `<p class="podnaslov">${e(x.podnaslov)}</p>` : ''}${slika(x)}<div class="tekst">${x.telo.map((d) => deo(d, 4)).join('')}</div>${izvor(x, `Објављено у ${x.objavljeno}${x.izmenjeno ? `, измењено у ${x.izmenjeno}` : ''}. `)}</article>`).join('')}</section>`).join('')}
+<section class="grupa" id="r-dan">${linija}<h2>Курс и календар</h2>${uzDanHtml(b, 3)}</section>
 <section class="grupa" id="r-izvori">${linija}<h2>Коришћени извори</h2><ul class="izvori">${b.izvori.map((x) => `<li>${e(x)}</li>`).join('')}</ul></section></div>
 </div></div>`;
   if (!i) dodaj('depesa', 'Дневна депеша', opis, html);
@@ -258,7 +281,7 @@ const zajednicko = (kuda) => {
   fs.cpSync(path.join(K, 'izvor'), kuda, { recursive: true });
   const css = path.join(kuda, 'savez.css');
   upisi(css, fs.readFileSync(css, 'utf8').replace(/(@import url\("[^"]+\.css)/g, `$1?v=${VERZIJA}`));
-  for (const b of IZDANJA) upisi(path.join(kuda, 'izdanja', br(b) + '.json'), JSON.stringify(b));
+  for (const b of IZDANJA) upisi(path.join(kuda, 'izdanja', br(b) + '.json'), JSON.stringify({ ...b, uzDan: uzDan(b) }));
   upisi(path.join(kuda, 'izdanja/list.json'), JSON.stringify(LIST));
 };
 
