@@ -1,0 +1,36 @@
+# Објављивање на GitHub Pages. Покреће се само ручно: Actions, Објави сајт, Run workflow.
+name: Објави сајт
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  objavi:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.objava.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: strane
+        uses: actions/configure-pages@v5
+      - run: node napravi.mjs
+        env:
+          PUTANJA: ${{ steps.strane.outputs.base_path }}/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: gotovo
+      - id: objava
+        uses: actions/deploy-pages@v4

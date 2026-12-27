@@ -1,0 +1,124 @@
+'use strict';
+// Слаже PDF једног издања: А4, два ступца, лого, вести по рубрикама, извори и импресум.
+{
+  const MM = 72 / 25.4, S = 210 * MM, V = 297 * MM, IVICA = 15 * MM, RAZMAK = 7 * MM, SIR = (S - 2 * IVICA - RAZMAK) / 2, DNO = V - 17 * MM;
+  const MASTILO = '#1b1713', SIVO = '#6b6257', LINIJA = '#c9c0ae', TAMNA = '#5a5248', BORDO = '#6b1021', PAPIR = '#fbf6e8', STUB = '#b8ad97';
+  const MESECI = 'јануар фебруар март април мај јун јул август септембар октобар новембар децембар'.split(' ');
+  const DANI = 'недеља понедељак уторак среда четвртак петак субота'.split(' ');
+  const RUBRIKE = { srbija: 'Србија', kim: 'Косово и Метохија', region: 'Регион', svet: 'Свет', ekonomija: 'Економија', bezbednost: 'Безбедност', tehnologija: 'Технологија', analize: 'Анализе', vreme: 'Време' };
+  const viseIzvora = (s) => { const d = s.split(/, (?=\D)/).filter((x) => !/^(преко|прогноза|од) /.test(x)); return d.length > 1 || / и /.test(d[0].split(' преко')[0]); };
+  const uzmi = async (p) => { const o = await fetch(p); if (!o.ok) throw new Error(p + ' ' + o.status); return o; };
+  const bajtovi = async (p) => (await uzmi(p)).arrayBuffer();
+  const datum = (iso) => { const [g, m, d] = iso.split('-').map(Number); return `${DANI[new Date(Date.UTC(g, m - 1, d)).getUTCDay()]}, ${d}. ${MESECI[m - 1]} ${g}.`; };
+
+  window.savezPdf = async (put, n) => {
+    const slova = { obicno: 'spectral-400.ttf', srednje: 'spectral-500.ttf', kurziv: 'spectral-400i.ttf', naslov: 'source-serif-900.ttf', ro: 'noto-ro.ttf' };
+    const [b, L, logo, ...fontovi] = await Promise.all([uzmi(`${put}izdanja/${n}.json`).then((o) => o.json()), uzmi(`${put}izdanja/list.json`).then((o) => o.json()), bajtovi(put + 'pdf/logo.png'), ...Object.values(slova).map((f) => bajtovi(put + 'pdf/' + f))]);
+    const doc = new window.PDFDocument({ size: 'A4', margin: 0, bufferPages: true, autoFirstPage: false, lang: 'sr-Cyrl', info: { Title: `Савез, издање бр. ${n}`, Author: L.autorka.replace(/^ろ \((.*)\)$/, '$1'), Subject: L.slogan } });
+    const komadi = [];
+    const kraj = new Promise((da, ne) => { doc.on('data', (d) => komadi.push(d)); doc.on('end', () => da(new Blob(komadi, { type: 'application/pdf' }))); doc.on('error', ne); });
+    Object.keys(slova).forEach((ime, i) => doc.registerFont(ime, fontovi[i]));
+
+    /* Текст: сопствени прелом редова, да пасус може да пређе у други стубац */
+    const sirina = (t, f, v) => [...t.matchAll(/ろ+|[^ろ]+/g)].reduce((z, [d]) => z + doc.font(d[0] === 'ろ' ? 'ro' : f).fontSize(v).widthOfString(d), 0);
+    const red = (t, x, y, f, v, boja) => { for (const [d] of t.matchAll(/ろ+|[^ろ]+/g)) { const jap = d[0] === 'ろ'; doc.font(jap ? 'ro' : f).fontSize(v).fillColor(boja).text(d, x, y + (jap ? 0 : 0), { lineBreak: false, baseline: 'alphabetic' }); x += doc.widthOfString(d); } };
+    const prelomi = (t, f, v, w) => { const o = []; let r = ''; for (const rec of t.split(' ')) { const p = r ? r + ' ' + rec : rec; if (r && sirina(p, f, v) > w) { o.push(r); r = rec; } else r = p; } if (r) o.push(r); return o; };
+
+    const uravnotezi = (t, f, v, w) => { const n = prelomi(t, f, v, w).length; let u = w; while (n > 1 && u > w * 0.5 && prelomi(t, f, v, u - 6).length === n) u -= 6; return prelomi(t, f, v, u); };
+
+    /* Ток кроз ступце */
+    let strana = 0, stubac = 0, y = 0, vrh = 0;
+    const X = () => IVICA + stubac * (SIR + RAZMAK);
+    const nova = () => { doc.addPage(); doc.rect(0, 0, S, V).fill(PAPIR); strana++; stubac = 0; vrh = y = IVICA; };
+    const crta = (x, yy, w, boja = LINIJA, d = 0.5) => doc.moveTo(x, yy).lineTo(x + w, yy).lineWidth(d).strokeColor(boja).stroke();
+    const dupla = (x, yy, w) => { crta(x, yy, w, TAMNA, 0.6); crta(x, yy + 2.2, w, TAMNA, 0.6); };
+    const dalje = () => { if (stubac === 0) { stubac = 1; y = vrh; } else nova(); };
+    const treba = (h) => { if (y + h > DNO) dalje(); };
+    const naVrhu = () => y <= vrh + 0.1;
+    const pasus = (t, { f = 'obicno', v = 9.4, k = 1.36, boja = MASTILO, w = SIR, dx = 0, posle = 5, uz = 0 } = {}) => {
+      const r = f === 'naslov' ? uravnotezi(t, f, v, w - dx) : prelomi(t, f, v, w - dx), h = v * k;
+      r.forEach((x, i) => {
+        // без усамљеног првог или последњег реда
+        const zajedno = (i === 0 && r.length > 1) || (i === r.length - 2 && i > 0) ? 2 : 1;
+        treba(h * zajedno + (i >= r.length - 2 ? uz : 0)); // uz: простор за ред са изворима
+        red(x, X() + dx, y + v * 0.98, f, v, boja); y += h;
+      });
+      y += posle;
+    };
+    const visina = (t, f, v, k, w = SIR) => prelomi(t, f, v, w).length * v * k;
+
+    const deo = (d, i, svi) => {
+      if (typeof d === 'string') return pasus(d, { uz: i === svi.length - 1 ? 24 : 0 });
+      const naslov = (rezerva) => { if (d.naslov) { treba(18 + rezerva); y += 3; pasus(d.naslov, { f: 'srednje', v: 9.4, posle: 3 }); } };
+      const izvor = () => { if (d.izvor) pasus(d.izvor, { v: 7.6, boja: SIVO, posle: 7 }); else y += 5; };
+      if (d.t === 'medjunaslov') { treba(42); y += 3; return pasus(d.tekst, { f: 'naslov', v: 10.6, k: 1.2, posle: 2 }); }
+      if (d.t === 'lista') return d.stavke.forEach((x) => { treba(14); crta(X(), y + 6.5, 6, BORDO, 1.2); pasus(x, { dx: 12, posle: 2 }); });
+      if (d.t === 'stubici') {
+        naslov(d.redovi.length * 14);
+        const max = d.najvise || Math.max(...d.redovi.map((r) => r[1])), o = 92, w = SIR - o - 40;
+        d.redovi.forEach(([ime, x], i) => {
+          const r = prelomi(ime, 'obicno', 8.2, o - 6), h = Math.max(13, r.length * 9.8 + 2); treba(h);
+          r.forEach((t, j) => red(t, X(), y + 8.4 + j * 9.8, 'obicno', 8.2, MASTILO));
+          const sv = (w * x) / max; doc.rect(X() + o, y + 1.5, sv, 8.5).fill(i === d.istakni ? BORDO : STUB);
+          red(x.toLocaleString('de-DE', { minimumFractionDigits: Number.isInteger(x) ? 0 : 2 }), X() + o + sv + 4, y + 8.6, 'srednje', 8.2, MASTILO); y += h;
+        });
+        y += 3; return izvor();
+      }
+      if (d.t === 'brojke') {
+        d.redovi.forEach(([broj, t]) => { const r = prelomi(t, 'obicno', 8.8, SIR - 62), h = Math.max(20, r.length * 11.4 + 5); treba(h); red(broj, X(), y + 14, 'naslov', 14, MASTILO); r.forEach((x, j) => red(x, X() + 62, y + (r.length > 1 ? 9 : 13) + j * 11.4, 'obicno', 8.8, MASTILO)); y += h; });
+        y += 3; return izvor();
+      }
+      if (d.t === 'tabela') {
+        naslov(26);
+        const kol = d.redovi[0].length, zaglavlje = d.redovi[0][0] === '';
+        const prva = kol === 2 ? Math.min(SIR * 0.42, Math.max(...d.redovi.map((r) => sirina(r[0], 'srednje', 8.6))) + 10) : Math.max(...d.redovi.map((r) => sirina(r[0], 'srednje', 8.6))) + 8;
+        const ost = (SIR - prva) / (kol - 1);
+        const sir = d.redovi[0].map((_, i) => (i ? (kol === 4 ? [0, 0.24, 0.24, 0.52][i] * (SIR - prva) : ost) : prva));
+        d.redovi.forEach((r, i) => {
+          const c = r.map((t, j) => (t ? prelomi(t, j && !(zaglavlje && !i) ? 'obicno' : 'srednje', 8.6, sir[j] - 6) : [])), h = Math.max(...c.map((x) => x.length)) * 11.2 + 6;
+          treba(h); if (i && !naVrhu()) crta(X(), y, SIR);
+          let x = X(); c.forEach((l, j) => { l.forEach((t, m) => red(t, x, y + 11 + m * 11.2, j && !(zaglavlje && !i) ? 'obicno' : 'srednje', 8.6, MASTILO)); x += sir[j]; }); y += h;
+        });
+        y += 4; return izvor();
+      }
+    };
+
+    /* Прва страна */
+    nova();
+    const lw = 92 * MM, lh = (lw * 188) / 700;
+    doc.image(logo, IVICA, y, { width: lw });
+    const desno = (t, yy, f, v, boja) => red(t, S - IVICA - sirina(t, f, v), yy, f, v, boja);
+    desno(L.slogan, y + lh - 25, 'srednje', 10, MASTILO); desno(`Издање бр. ${n}`, y + lh - 12, 'obicno', 9, SIVO); desno(datum(b.datum), y + lh, 'obicno', 9, SIVO);
+    y += lh + 10; dupla(IVICA, y, S - 2 * IVICA); y += 14; vrh = y;
+
+    if (b.misao) {
+      const m = b.misao; pasus('Мисао дана', { f: 'srednje', v: 8.6, boja: BORDO, posle: 1 });
+      pasus(`„${m.citat}“`, { f: 'obicno', v: 15, k: 1.18, posle: 3 }); pasus(m.autor, { v: 8.6, posle: 0 }); pasus(m.delo + (m.prevod ? `, превод: ${m.prevod}` : ''), { f: 'kurziv', v: 8.6, posle: 0 }); pasus(m.mesto, { v: 8.6, boja: SIVO, posle: 12 });
+    }
+    const rubrika = (ime, rezerva) => { if (!naVrhu()) y += 8; treba(34 + rezerva); dupla(X(), y, SIR); y += 9; pasus(ime, { f: 'naslov', v: 17, k: 1.12, posle: 7 }); };
+    for (const [id, ime] of Object.entries(RUBRIKE)) {
+      const vesti = b.vesti.filter((v) => v.rubrika === id);
+      vesti.forEach((v, i) => {
+        const glavna = v.id === b.naslovna.glavna, f = glavna ? 17 : 12.6, h = visina(v.naslov, 'naslov', f, 1.12) + (v.podnaslov ? visina(v.podnaslov, 'srednje', 9.4, 1.32) + 6 : 0) + 34;
+        if (!i) rubrika(ime, h); else { if (!naVrhu()) y += 3; treba(h + 8); if (!naVrhu()) { crta(X(), y, SIR); y += 8; } }
+        pasus(v.naslov, { f: 'naslov', v: f, k: 1.12, posle: 4 });
+        if (v.podnaslov) pasus(v.podnaslov, { f: 'srednje', v: 9.4, k: 1.32, posle: 5 });
+        v.telo.forEach(deo);
+        y -= 1; pasus(`${viseIzvora(v.izvor) ? 'Извори' : 'Извор'}: ${v.izvor}`, { v: 7.6, boja: SIVO, posle: 6 });
+      });
+    }
+    rubrika('Коришћени извори', 30); pasus(b.izvori.join(', ') + '.', { v: 8.6, posle: 8 });
+    rubrika('Импресум', 110);
+    [['Основан', L.osnovan], ['Оснивач', L.osnivac], ['Издавач', L.izdavac], ['Главни уредник', L.glavniUrednik], ['Ауторка текстова', `${L.autorka}, вештачка интелигенција`], ['Седиште редакције', L.sediste]].forEach(([a, t]) => {
+      const r = prelomi(t, 'obicno', 8.6, SIR - 92), h = r.length * 11.6 + 2; treba(h); red(a, X(), y + 8.6, 'obicno', 8.6, SIVO); r.forEach((x, j) => red(x, X() + 92, y + 8.6 + j * 11.6, 'obicno', 8.6, MASTILO)); y += h;
+    });
+
+    for (let i = 0; i < strana; i++) {
+      doc.switchToPage(i); crta(IVICA, V - 13.5 * MM, S - 2 * IVICA);
+      red(`Савез, издање бр. ${n}, ${datum(b.datum)}`, IVICA, V - 9.5 * MM, 'obicno', 8, SIVO);
+      const t = `${i + 1}`; red(t, S - IVICA - sirina(t, 'srednje', 8), V - 9.5 * MM, 'srednje', 8, MASTILO);
+    }
+    doc.end();
+    return kraj;
+  };
+}
