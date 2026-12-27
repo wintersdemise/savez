@@ -1,0 +1,21 @@
+{
+  "postovi": [
+    {"naziv": "Божићни пост", "od": "2026-11-28", "do": "2027-01-06"}
+  ],
+  "praznici": [
+    {"datum": "2026-12-04", "naziv": "Ваведење", "veliki": true},
+    {"datum": "2026-12-19", "naziv": "Никољдан", "veliki": true},
+    {"datum": "2026-12-27", "naziv": "Материце"},
+    {"datum": "2027-01-03", "naziv": "Оци"},
+    {"datum": "2027-01-06", "naziv": "Бадњи дан"},
+    {"datum": "2027-01-07", "naziv": "Божић", "veliki": true},
+    {"datum": "2027-01-09", "naziv": "Стефањдан", "veliki": true},
+    {"datum": "2027-01-19", "naziv": "Богојављење", "veliki": true},
+    {"datum": "2027-01-20", "naziv": "Јовањдан", "veliki": true},
+    {"datum": "2027-01-27", "naziv": "Савиндан", "veliki": true},
+    {"datum": "2027-02-15", "naziv": "Сретење", "veliki": true},
+    {"datum": "2027-04-07", "naziv": "Благовести", "veliki": true},
+    {"datum": "2027-04-25", "naziv": "Цвети", "veliki": true},
+    {"datum": "2027-05-02", "naziv": "Васкрс", "veliki": true}
+  ]
+}

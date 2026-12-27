@@ -57,8 +57,8 @@ main > section { padding-top: var(--section-gap-s); }
 .traka-vreme ~ .kraj { height: 0; }
 
 /* Везе у насловима */
-h1 a, h2 a, h3 a { text-decoration: none; }
-h1 a:hover, h2 a:hover, h3 a:hover { color: var(--color-accent); text-decoration: underline 2px var(--color-hover); text-underline-offset: 0.14em; }
+h1 a, h2 a, h3 a, h4 a { text-decoration: none; }
+h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover { color: var(--color-accent); text-decoration: underline 2px var(--color-hover); text-underline-offset: 0.14em; }
 .veza { display: inline-flex; align-items: center; min-height: 44px; color: var(--color-accent); text-decoration: underline 1px light-dark(currentColor, var(--color-mark)); text-underline-offset: 0.2em; }
 .veza:hover { text-decoration-thickness: 2px; }
 .podnaslov { font-size: var(--text-lead); line-height: 1.42; color: var(--color-ink-2); max-width: 46ch; }
@@ -143,8 +143,49 @@ main > section.depesa-najava { padding-top: var(--space-2xl); }
 .dan .odeljak { margin-top: var(--space-xl); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); scroll-margin-top: var(--space-md); }
 .dan .dan-vrh + .odeljak { margin-top: var(--space-lg); }
 .rub .odeljak-ime { margin-bottom: var(--space-md); font-size: 1.375rem; } .rub ul + .odeljak, .rub .odeljak + .odeljak { margin-top: var(--space-xl); }
-.redovi h4, .rub h4, .sa-slikom h4 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); }
+.dan .odeljak-ime { font-size: var(--text-section); }
+.dan .odeljak .sa-slikom h4 { font-size: clamp(1.625rem, 1.2vw + 1rem, 2.125rem); max-width: 24ch; }
+.redovi h4, .rub h4, .sa-slikom h4 { margin: 0; text-wrap: balance; font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); }
 .rub h4 { font-size: var(--text-title); line-height: 1.18; max-width: 44ch; }
+
+/* Православни календар */
+.kal { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+main > .kal-vrh { padding-bottom: 0; } .kal-vrh + section { padding-top: var(--space-xl); }
+.kal-dan, .kal-slede { --color-focus: var(--color-field-ink); padding: var(--space-xl); color: var(--color-field-ink); background: var(--color-field); }
+.kal-slede { padding-left: 0; } .kal-slede > * { border-left: var(--rule-hair) solid oklch(96% 0.012 75 / 0.28); padding-left: var(--space-xl); }
+.kad-je { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-lg); min-height: 44px; font-weight: 500; }
+.kal-danas { min-height: 44px; padding: 0; border: 0; background: none; font-weight: 400; text-decoration: underline 1px; text-underline-offset: 0.2em; cursor: pointer; }
+.kal-datum { display: flex; align-items: center; gap: var(--space-lg); }
+.kal-datum b { font-family: var(--font-display); font-weight: var(--display-weight); font-size: clamp(5.5rem, 9vw, 9rem); line-height: 0.9; letter-spacing: -0.04em; font-variant-numeric: lining-nums tabular-nums; }
+.kal-datum p { font-size: var(--text-lead); line-height: 1.35; } .kal-datum small { font-size: var(--text-sm); }
+.kal-dan h2 { margin-top: var(--space-lg); } .kal-dan > p + p, .kal-dan h2 + p { margin-top: var(--space-sm); max-width: 56ch; } .kal-dan .kal-post { font-weight: 500; }
+.kal-slede h2 { padding-block: 10px var(--space-sm); font-family: var(--font-body); font-size: var(--text-md); font-weight: 500; letter-spacing: 0; line-height: 1.4; }
+.kal-slede li { display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem 6rem; gap: 0 var(--space-md); align-items: baseline; padding-block: 10px; border-top: var(--rule-hair) solid oklch(96% 0.012 75 / 0.28); }
+.kal-slede b { font-family: var(--font-display); font-weight: var(--display-weight); font-size: 1.25rem; line-height: 1.2; } .kal-slede li span { font-size: var(--text-sm); font-variant-numeric: tabular-nums; white-space: nowrap; } .kal-slede .jos { text-align: right; }
+.kal-meseci { grid-column: 1 / -1; padding-top: var(--space-2xl); }
+.js .mesec:not(.vidi) { display: none; } .mesec + .mesec:not(.vidi) { margin-top: var(--space-2xl); }
+.mesec-vrh { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 var(--space-lg); margin-bottom: var(--space-md); } .mesec-vrh p { display: flex; gap: var(--space-lg); }
+.mreza { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.mreza th { padding: var(--space-xs) var(--space-sm); font-size: var(--text-sm); font-weight: 400; text-align: left; color: var(--color-muted); } .mreza th:last-child { color: var(--color-label); } .mreza .kratko { display: none; }
+.mreza td { height: 1px; padding: 0; border: var(--rule-hair) solid var(--color-rule); }
+.mreza button { position: relative; display: flex; flex-direction: column; align-items: flex-start; width: 100%; height: 100%; min-height: 8rem; padding: var(--space-xs) var(--space-sm) var(--space-sm); border: 0; background: none; text-align: left; cursor: pointer; }
+.mreza button:hover { background: var(--color-paper-2); }
+.mreza b { font-family: var(--font-display); font-weight: var(--display-weight); font-size: 1.75rem; line-height: 1.2; letter-spacing: -0.02em; font-variant-numeric: lining-nums; }
+.mreza i { position: absolute; top: var(--space-sm); right: var(--space-sm); font-style: normal; font-size: 0.8125rem; line-height: 1.2; color: var(--color-muted); }
+.mreza .ime { margin-top: var(--space-2xs); font-size: 0.9375rem; line-height: 1.25; color: var(--color-ink-2); overflow-wrap: break-word; } .mreza .praznik .ime { font-weight: 500; color: var(--color-ink); }
+.mreza button .post { margin-top: auto; padding-top: var(--space-xs); color: var(--color-muted); }
+.mreza td:last-child b, .mreza .slovo b, .mreza .slovo .ime { color: var(--color-accent); }
+.mreza .slovo::before { content: ""; position: absolute; inset: -1px -1px auto; height: 4px; background: var(--color-mark); }
+.mreza .danas, .mreza .danas:hover { background: var(--color-field); } .mreza .danas :is(b, i, .ime, .post) { color: var(--color-field-ink); }
+.mreza button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--color-ink); } .mreza .danas[aria-pressed="true"] { box-shadow: none; }
+.mreza button:focus-visible { z-index: 1; outline-offset: -4px; } .mreza .danas:focus-visible { outline-color: var(--color-field-ink); }
+/* Пост: пун круг је вода, пола круга уље, празан круг риба */
+.post.voda, .post.ulje, .post.riba, .post.post { --kap: var(--color-mark); display: inline-flex; align-items: center; gap: 6px; font-size: 0.875rem; line-height: 1.2; }
+.post:is(.voda, .ulje, .riba, .post)::before { content: ""; flex: none; box-sizing: border-box; width: 10px; height: 10px; border: 1.5px solid var(--kap); border-radius: 50%; }
+.post.voda::before { background: var(--kap); } .post.ulje::before { background: linear-gradient(90deg, var(--kap) 50%, transparent 50%); } .post.post:not(.voda, .ulje, .riba)::before { border-color: var(--color-muted); background: var(--color-muted); }
+.danas .post { --kap: var(--color-field-ink) !important; }
+.kal-legenda { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-lg); margin-top: var(--space-md); } .kal-legenda .slovo::before { content: ""; display: inline-block; width: 18px; height: 4px; margin-right: 6px; vertical-align: middle; background: var(--color-mark); }
+.kal-meseci > .sitno + .sitno { margin-top: var(--space-xs); }
 
 /* На врх стране: стоји доле десно док се чита, а при дну стане у свој ред изнад подножја */
 .na-vrh { position: sticky; bottom: max(var(--space-md), env(safe-area-inset-bottom)); z-index: 5; display: grid; place-items: center; width: 44px; height: 44px; margin: var(--space-lg) var(--space-md) 0 auto; color: var(--color-ink); background: var(--color-paper); border: var(--rule-hair) solid var(--color-rule); border-radius: 50%; transition: opacity 160ms, visibility 160ms; }
@@ -377,6 +418,12 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
   .stranica { grid-template-columns: minmax(0, 1fr); } .stranica > *, .stranica > h2 { grid-column: 1; } .stranica > h2 + * { padding-top: var(--space-xs); }
   .uz { padding-left: 0; border-left: 0; }
   .vrh-strane { padding-top: var(--space-xl); }
+}
+@media (max-width: 60rem) { .kal { grid-template-columns: minmax(0, 1fr); } .kal-dan { padding: var(--space-lg); } .kal-meseci { order: 1; padding-top: var(--space-xl); } .kal-slede { order: 2; margin-top: var(--space-xl); padding: var(--space-lg); } .kal-slede > * { padding-left: 0; border-left: 0; } .mreza .dugo { display: none; } .mreza .kratko { display: inline; } .mreza button { padding-inline: var(--space-xs); } }
+@media (max-width: 48rem) {
+  .mreza th { padding-inline: 0; text-align: center; } .mreza button { min-height: 3.75rem; align-items: center; padding: 6px 0 8px; } .mreza b { font-size: 1.375rem; }
+  .mreza i, .mreza .ime { display: none; } .mreza button .post { padding-top: 0; font-size: 0; gap: 0; }
+  .kal-legenda > span:last-child { display: none; } .kal-dan { min-height: 21rem; }
 }
 @media (max-width: 40rem) {
   .sa-slikom { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-md); }

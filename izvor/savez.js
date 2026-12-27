@@ -87,6 +87,39 @@
   });
   strelica();
 
-  window.savezStrana = gdeSam;
-  gdeSam();
+  /* Православни календар: данашњи дан по београдском времену, изабрани дан и листање месеци */
+  const danaDo = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
+  const uDana = (n) => `${n} ${n % 10 === 1 && n % 100 !== 11 ? 'дан' : 'дана'}`;
+  const kadJe = (n) => ({ '-1': 'Јуче', 0: 'Данас', 1: 'Сутра' }[n] || (n > 0 ? `За ${uDana(n)}` : `Пре ${uDana(-n)}`));
+  let danas = null, dani = null;
+  const mesec = (id, fokus) => { const m = document.getElementById(id); if (!m) return; document.querySelectorAll('.mesec').forEach((x) => x.classList.toggle('vidi', x === m)); if (fokus) m.querySelector('h2').focus({ preventScroll: true }); };
+  const izaberi = (iso, pomeri) => {
+    const d = dani[iso], p = document.getElementById('kal-dan');
+    p.querySelectorAll('[data-p]').forEach((x) => { const t = x.dataset.p === 'kad' ? kadJe(danaDo(danas, iso)) : d[x.dataset.p]; if (x.textContent !== t) x.textContent = t; });
+    p.querySelector('.kal-danas').hidden = iso === danas || !dani[danas];
+    document.querySelectorAll('[data-dan]').forEach((x) => x.setAttribute('aria-pressed', x.dataset.dan === iso));
+    if (pomeri && p.getBoundingClientRect().top < 0) p.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  };
+  const kalendar = () => {
+    const izvor = document.getElementById('kal-podaci');
+    if (!izvor) return;
+    dani = JSON.parse(izvor.textContent);
+    danas = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Belgrade', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    let ima = 0;
+    document.querySelectorAll('.kal-slede li').forEach((x) => { const n = danaDo(danas, x.dataset.datum); x.hidden = n < 1 || ++ima > 7; x.querySelector('.jos').textContent = kadJe(n).toLowerCase(); });
+    const stari = document.querySelector('.mreza .danas'), novi = document.querySelector(`[data-dan="${danas}"]`);
+    if (stari !== novi) { stari?.classList.remove('danas'); stari?.removeAttribute('aria-current'); novi?.classList.add('danas'); novi?.setAttribute('aria-current', 'date'); }
+    if (novi) mesec('mesec-' + danas.slice(0, 7));
+    izaberi(novi ? danas : document.querySelector('[data-dan][aria-pressed="true"]').dataset.dan);
+  };
+  document.addEventListener('click', (d) => {
+    const x = d.target.closest?.('[data-dan], .kal-danas, .mesec-vrh a');
+    if (!x || !dani) return;
+    if (x.dataset.dan) izaberi(x.dataset.dan, true);
+    else if (x.matches('a')) { d.preventDefault(); mesec(x.hash.slice(1), true); }
+    else { mesec('mesec-' + danas.slice(0, 7)); izaberi(danas); document.querySelector('.mreza .danas')?.focus({ preventScroll: true }); }
+  });
+
+  window.savezStrana = () => { gdeSam(); kalendar(); strelica(); };
+  window.savezStrana();
 }
