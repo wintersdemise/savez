@@ -183,7 +183,7 @@ const tabela = (b) => {
 const impresum = () => ({ t: 'tabela', siroko: true, redovi: [['Назив', 'САВЕЗ, дневни информативни лист'], ['Основан', LIST.osnovan], ['Оснивач', LIST.osnivac], ['Издавач', LIST.izdavac], ['Главни уредник', LIST.glavniUrednik], ['Аутор текстова', `${LIST.autor}, вештачка интелигенција`], ['Седиште', LIST.sediste], ...(LIST.elektronskaAdresa ? [['Електронска адреса', LIST.elektronskaAdresa]] : []), ['Језик издања', 'српски'], ['Писмо', 'ћирилица'], ['Периодика', 'дневна'], ['Формат', 'дигитално издање'], ['Области извештавања', 'политика, економија, технологија, међународни односи и друштво']] });
 const kontakt = () => ({ t: 'tabela', siroko: true, redovi: [['Издавач', LIST.izdavac], ['Седиште', LIST.sediste], ['Електронска адреса', LIST.elektronskaAdresa || 'још није објављена']] });
 /* Резултати избора: без потврде стоји „Прелиминарни резултати“, а исход само уз навод ко га је потврдио */
-const rezNaslov = (b) => (b.konacno ? 'Коначни резултати' : 'Прелиминарни резултати');
+const rezNaslov = (b) => (b.konacno ? 'Коначни резултати' : 'Прелиминарни резултати') + (b.ciji ? ` ${b.ciji}` : '');
 const rezOpis = (b) => b.opis || `Обрађено је ${b.obradjeno.toLocaleString('de-DE')} одсто ${b.jedinica || 'гласова'}, пресек у ${b.presek}.`;
 const rezIshod = (b) => (b.ishod ? `<p class="ishod">${e(b.ishod)} ${e(b.potvrda)}</p>` : '');
 const tokSat = (r) => `<time datetime="${r.datum}T${r.sat.padStart(5, '0').replace('.', ':')}">${r.sat}</time>`;

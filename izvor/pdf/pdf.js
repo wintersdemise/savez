@@ -75,7 +75,7 @@
         y += 3; return izvor();
       }
       if (d.t === 'rezultati') {
-        deo({ t: 'stubici', naslov: `${d.konacno ? 'Коначни' : 'Прелиминарни'} резултати, у процентима`, redovi: d.redovi, najvise: d.najvise, istakni: -1 }, i, svi); y -= 5;
+        deo({ t: 'stubici', naslov: `${d.konacno ? 'Коначни' : 'Прелиминарни'} резултати${d.ciji ? ` ${d.ciji}` : ''}, у процентима`, redovi: d.redovi, najvise: d.najvise, istakni: -1 }, i, svi); y -= 5;
         if (d.ishod) pasus(`${d.ishod} ${d.potvrda}`, { f: 'srednje', posle: 3 });
         return pasus(d.opis ? `${d.opis} Извор: ${d.izvor}.` : `Обрађено је ${d.obradjeno.toLocaleString('de-DE')} одсто ${d.jedinica || 'гласова'}, пресек у ${d.presek}. Извор: ${d.izvor}.`, { v: 7.6, boja: SIVO, posle: 7 });
       }
