@@ -68,6 +68,11 @@
         d.redovi.forEach(([broj, t]) => { const r = prelomi(t, 'obicno', 8.8, SIR - 62), h = Math.max(20, r.length * 11.4 + 5); treba(h); red(broj, X(), y + 14, 'naslov', 14, MASTILO); r.forEach((x, j) => red(x, X() + 62, y + (r.length > 1 ? 9 : 13) + j * 11.4, 'obicno', 8.8, MASTILO)); y += h; });
         y += 3; return izvor();
       }
+      if (d.t === 'rezultati') {
+        deo({ t: 'stubici', naslov: `${d.konacno ? 'Коначни' : 'Прелиминарни'} резултати, у процентима`, redovi: d.redovi, najvise: d.najvise, istakni: -1 }, i, svi); y -= 5;
+        if (d.ishod) pasus(`${d.ishod} ${d.potvrda}`, { f: 'srednje', posle: 3 });
+        return pasus(`Обрађено је ${d.obradjeno.toLocaleString('de-DE')} одсто ${d.jedinica || 'гласова'}, пресек у ${d.presek}. Извор: ${d.izvor}.`, { v: 7.6, boja: SIVO, posle: 7 });
+      }
       if (d.t === 'tabela') {
         naslov(26);
         const kol = d.redovi[0].length, zaglavlje = d.redovi[0][0] === '';
@@ -96,11 +101,23 @@
       pasus(`„${m.citat}“`, { f: 'obicno', v: 15, k: 1.18, posle: 3 }); pasus(m.autor, { v: 8.6, posle: 0 }); pasus(m.delo + (m.prevod ? `, превод: ${m.prevod}` : ''), { f: 'kurziv', v: 8.6, posle: 12 });
     }
     const rubrika = (ime, rezerva) => { if (!naVrhu()) y += 8; treba(34 + rezerva); dupla(X(), y, SIR); y += 9; pasus(ime, { f: 'naslov', v: 17, k: 1.12, posle: 7 }); };
+    const liga = (l) => {
+      const v = 8.6, h = 13, desno2 = (t, x, yy, f, vel, boja) => red(t, x - sirina(t, f, vel), yy, f, vel, boja), k1 = SIR - 48;
+      treba(62 + 5 * h); if (!naVrhu()) { crta(X(), y, SIR); y += 8; }
+      pasus(l.naziv, { f: 'naslov', v: 12.6, k: 1.12, posle: 3 }); pasus(l.stanje, { v: 8.6, posle: 4 });
+      const vrsta = (r, glava) => { const bo = glava ? SIVO : MASTILO, z = glava ? 7.6 : v; if (!glava) crta(X(), y, SIR); red(r[0], X(), y + 9.4, 'obicno', z, SIVO); red(r[1], X() + 18, y + 9.4, 'obicno', z, bo); desno2(r[2], X() + k1, y + 9.4, 'obicno', z, bo); desno2(r[3], X() + SIR, y + 9.4, glava ? 'obicno' : 'srednje', z, bo); y += h; };
+      const glava = () => vrsta(['', 'Клуб', 'Одиграно', 'Бодови'], true);
+      glava(); l.tabela.forEach((r, i) => { const s = strana, st = stubac; treba(h); if (s !== strana || st !== stubac) glava(); vrsta([`${i + 1}.`, ...r.map(String)]); });
+      y += 6;
+      for (const [ime, k] of [['Последње', l.poslednje], ['Наредно', l.naredno]]) if (k) { treba(40); pasus(`${ime}, ${k.kolo}. коло, ${k.kada}`.replace(/\.$/, ''), { f: 'srednje', v: 8.6, posle: 1 }); pasus(k.redovi.map(([a, c, r]) => `${a} - ${c}${r ? ' ' + r : ''}`).join(', ') + '.', { v: 8.6, posle: 4 }); }
+      pasus(`Стање: ${l.presek} ${viseIzvora(l.izvor) ? 'Извори' : 'Извор'}: ${l.izvor}`, { v: 7.6, boja: SIVO, posle: 6 });
+    };
     for (const [id, ime] of Object.entries(RUBRIKE)) {
-      const vesti = b.vesti.filter((v) => v.rubrika === id);
+      const vesti = b.vesti.filter((v) => v.rubrika === id), lige = (id === 'sport' && b.prvenstva) || [];
+      if (lige.length) { rubrika(ime, 130); lige.forEach(liga); y += 4; }
       vesti.forEach((v, i) => {
         const glavna = v.id === b.naslovna.glavna, f = glavna ? 17 : 12.6, h = visina(v.naslov, 'naslov', f, 1.12) + (v.podnaslov ? visina(v.podnaslov, 'srednje', 9.4, 1.32) + 6 : 0) + 34;
-        if (!i) rubrika(ime, h); else { if (!naVrhu()) y += 3; treba(h + 8); if (!naVrhu()) { crta(X(), y, SIR); y += 8; } }
+        if (!i && !lige.length) rubrika(ime, h); else { if (!naVrhu()) y += 3; treba(h + 8); if (!naVrhu()) { crta(X(), y, SIR); y += 8; } }
         pasus(v.naslov, { f: 'naslov', v: f, k: 1.12, posle: 4 });
         if (v.podnaslov) pasus(v.podnaslov, { f: 'srednje', v: 9.4, k: 1.32, posle: 5 });
         v.telo.forEach(deo);

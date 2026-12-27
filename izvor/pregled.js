@@ -16,6 +16,7 @@
     const nov = klik; klik = false;
     if (h === 'sadrzaj') return main.focus();
     if (/^[rv]-/.test(h)) { mesto = h; h = /^depesa/.test(sada) ? sada : 'depesa'; }
+    if (/^liga-/.test(h)) { mesto = h; h = 'sport'; }
     if (h !== sada) {
       try { strane ??= await (await fetch('./strane.json?v=' + document.body.dataset.verzija)).json(); } catch { return; }
       if (!prvi) mesta.set(sada, visina);

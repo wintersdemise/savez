@@ -37,6 +37,8 @@ node napravi.mjs
 
 - `slika` уз вест: `datoteka` (без наставка, у `izvor/slike/`, уз њу и `-m` верзија од 640 px, обе 3:2), `sirina`, `opis`, `snimljeno`, `autor`, `licenca`, `licencaVeza`, `izvorVeza` и `arhivska` ако није са самог догађаја. Само слободне лиценце. Без добре слике вест остаје без ње.
 
+- `prvenstva`: стални одељак у Спорту (на врху рубрике, у депеши и у PDF-у). За сваку лигу: `id`, `naziv`, `kratko` (за скок на телефону), `stanje` (траје ли пауза и кад се наставља), `tabela` са редовима `[клуб, одиграно, бодови]` по редоследу, `poslednje` и `naredno` (`kolo`, `kada`, `redovi` са `[домаћин, гост, резултат]`), `izvor` и `presek`. У новом издању мењају се само ови подаци. Ако издање нема `prvenstva`, рубрика приказује последње познато стање.
+
 Рубрике: `srbija`, `kim`, `region`, `svet`, `ekonomija`, `bezbednost`, `tehnologija`, `sport`, `analize` и `vreme` (прогноза, ван менија).
 
 У `telo` иде обичан пасус као текст, или:
@@ -46,6 +48,7 @@ node napravi.mjs
 - `{ "t": "tabela", "naslov": "", "redovi": [[]], "izvor": "" }`, са заглављем ако је прво поље првог реда празно
 - `{ "t": "stubici", "naslov": "", "redovi": [["Ознака", 1.5]], "istakni": 0, "najvise": 10, "izvor": "" }`
 - `{ "t": "brojke", "redovi": [["20", "опис"]] }`
+- `{ "t": "rezultati", "obradjeno": 35.2, "presek": "21.30", "redovi": [["Име Презиме", 12.3]], "izvor": "" }`: резултати избора. Док нема `"konacno": true` стоји ознака „Прелиминарни резултати“. `ishod` („У други круг иду…“ или ко је изабран) не може без `potvrda` (ко га је потврдио). Исто важи и за `naslovna.prikaz`.
 
 Текстови прате уређивачку политику из `podaci/stranice.json`. Дуге црте се не користе, осим у туђем називу.
 

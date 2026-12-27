@@ -165,6 +165,34 @@ main > section.traka-vreme { padding-top: var(--space-2xl); }
 .redovi { margin-top: var(--space-md); }
 .dan-vrh { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-2xs) var(--space-lg); padding-top: var(--space-lg); }
 
+/* Првенства */
+.prvenstva { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: calc(2 * var(--gap-columns)); margin-top: var(--space-xl); }
+.liga { position: relative; container-type: inline-size; scroll-margin-top: var(--space-lg); }
+.liga + .liga::before { content: ""; position: absolute; inset-block: 0; left: calc(-1 * var(--gap-columns)); border-left: var(--rule-hair) solid var(--color-rule); }
+.liga h3, .grupa .liga h4:first-child { margin: 0; font-size: 1.375rem; line-height: 1.15; }
+.liga .stanje { margin-top: var(--space-xs); min-height: 2.9em; }
+.lista-klubova { margin-top: var(--space-sm); }
+.lista-klubova th, .lista-klubova td { padding: 7px 0; white-space: nowrap; }
+.lista-klubova thead th, .lista-klubova thead td { border-top: 0; font-weight: 400; font-size: 0.8125rem; color: var(--color-muted); }
+.lista-klubova td:first-child { width: 1%; min-width: 2em; padding-right: 0.6em; color: var(--color-muted); }
+.lista-klubova tbody th { white-space: normal; }
+.lista-klubova :is(th, td):nth-child(n + 3) { width: 1%; padding-left: var(--space-sm); text-align: right; }
+.lista-klubova tbody td:last-child { font-weight: 500; }
+.liga h4, .grupa .liga h4 { margin: var(--space-lg) 0 0; font-family: var(--font-display); font-weight: var(--display-weight); font-size: 1.125rem; line-height: 1.25; }
+@container (max-width: 20rem) { .lista-klubova { font-size: 0.9375rem; } .lista-klubova thead th { font-size: 0.75rem; } .lista-klubova :is(th, td):nth-child(n + 3) { padding-left: 0.625rem; } .lista-klubova td:first-child { padding-right: 0.4em; } .parovi { font-size: 0.9375rem; } }
+.parovi { margin-top: var(--space-xs); }
+.parovi li { display: flex; justify-content: space-between; gap: var(--space-sm); padding-block: 6px; border-top: var(--rule-hair) solid var(--color-rule); line-height: 1.35; }
+.parovi b { font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.izvor-lige { margin-top: var(--space-md); }
+.skok { display: flex; flex-wrap: wrap; gap: 0 var(--space-lg); }
+.liga summary { min-height: 44px; display: flex; align-items: center; margin-top: var(--space-xs); cursor: pointer; color: var(--color-accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; list-style: none; }
+.liga summary::-webkit-details-marker { display: none; }
+.liga details h4:first-of-type { margin-top: var(--space-xs); }
+.grupa .prvenstva { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--space-xl); margin-top: var(--space-lg); }
+.grupa .liga + .liga::before { display: none; }
+.prikaz h2 + p { margin-top: var(--space-sm); } .prikaz .stubici + .sitno { margin-top: var(--space-sm); }
+.ishod { margin-top: var(--space-sm); font-weight: 500; }
+
 /* Чланак */
 .clanak { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); column-gap: var(--space-2xl); padding-top: var(--space-2xl); align-items: start; }
 .clanak h1 { max-width: 20ch; }
@@ -248,6 +276,7 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
 
 .podnozje a:active, .puno:active { color: var(--color-field-ink); opacity: 0.78; }
 
+@media (min-width: 60.01rem) and (max-width: 75rem) { .prvenstva { column-gap: var(--space-xl); } .liga + .liga::before { left: calc(var(--space-xl) / -2); } }
 @media (min-width: 60.01rem) and (max-width: 70rem) { .traka nav a { font-size: var(--text-sm); } .traka nav ul { column-gap: var(--space-sm); } }
 @media (min-width: 60.01rem) { .js .sadrzaj li:not(.sada) > ol { display: none; } }
 @media (max-width: 60rem) {
@@ -270,6 +299,7 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
   .misao { padding-left: 0; border-left: 0; }
   .tri { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); }
   .tri > article + article::before { display: none; } .tri > article + article { border-top: var(--rule-hair) solid var(--color-rule); padding-top: var(--space-lg); }
+  .prvenstva { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-2xl); } .liga + .liga::before, .grupa .liga + .liga::before { display: none; } .liga .stanje { min-height: 0; }
   .rub { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); }
   .dani { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); }
   .dani li:nth-child(odd) { padding-left: 0; border-left: 0; }
