@@ -16,18 +16,9 @@
    "istakni": 0,
    "najvise": 46.53,
    "redovi": [
-    [
-     "Данас",
-     19.25
-    ],
-    [
-     "Председнички, 2022.",
-     31.56
-    ],
-    [
-     "Парламентарни, октобар 2026.",
-     46.53
-    ]
+    ["Данас", 19.25],
+    ["Председнички, 2022.", 31.56],
+    ["Парламентарни, октобар 2026.", 46.53]
    ],
    "izvor": "Све до 14 часова. Извор: РИК и РЗС.",
    "izmenjeno": "15.15"
@@ -59,7 +50,6 @@
  },
  "izvori": [
   "РИК",
-  "Републички завод за статистику",
   "Црта",
   "РТС",
   "РТВ",
@@ -76,27 +66,17 @@
   "„Новости“",
   "Телеграф",
   "Недељник",
-  "ТВ Инсајдер",
   "Пинк",
-  "Еспресо",
   "РХМЗ",
-  "Батут",
-  "Градски завод за јавно здравље",
-  "Фискални савет",
   "Блумберг Адрија",
-  "РТ Балкан",
   "Еуроњуз",
-  "„Новаја газета Европа“",
-  "АБЦ њуз",
   "Аксиос",
-  "„Мануфакчуринг дајв“",
   "„Дифенс блог“",
   "РТВ БН",
   "Мондо",
   "Портал Аналитика",
   "СРДА",
   "dis.org.rs",
-  "AI.info",
   "ФИДЕ",
   "„ЧесБејс“",
   "Спортска централа",
@@ -106,33 +86,27 @@
   "Нетфликс",
   "„Курир“",
   "„Дневник“",
-  "Фудбалски савез Србије",
-  "Фудбалски савез Републике Српске",
-  "Фудбалски савез БиХ",
   "„Глас Српске“",
-  "СпортДЦ",
-  "Кликс",
-  "„Спортспорт“",
   "Стим",
-  "СтимДБ",
   "„Аутсајдер гејминг“",
   "„ВГ тајмс“",
-  "„Близард воч“",
   "„Тексас полиси рисрч“",
-  "„Техерис“",
   "„Енгаџет“",
   "„ММОРПГ“",
   "Норвешки метеоролошки институт",
   "„Комик шоп локејтор“",
   "„Шинра“",
-  "„Аниме шедјул“",
-  "„Комикбук“",
-  "„Ступид доуп“",
   "„Отаку стади“",
   "„Гејмдејли“",
   "Жиг инфо",
   "„Дифенс пост“",
   "„Вашингтон тајмс“",
+  "Фудбалски савез Србије",
+  "Фудбалски савез Републике Српске",
+  "Фудбалски савез БиХ",
+  "СпортДЦ",
+  "Кликс",
+  "„Спортспорт“",
   "Уна",
   "„Франс Жапон“",
   "„Аниме корнер“",
@@ -140,7 +114,23 @@
   "„Пинк њуз“",
   "Народна банка Србије",
   "„Црквени календар“",
-  "„Православно.рс“"
+  "„Православно.рс“",
+  "Инсајдер",
+  "021",
+  "„Ало“",
+  "Индекс онлајн",
+  "„Дан“",
+  "Бизпортал",
+  "Ал Џазира",
+  "„Ди-Ем њуз“",
+  "„Тек тајмс“",
+  "„Спектрум њуз“",
+  "„Тенис365“",
+  "„Кин гејмер“",
+  "„Тајмсејвер“",
+  "„Тек хакер“",
+  "„Неовин“",
+  "„Тексас скоркард“"
  ],
  "prvenstva": [
   {
@@ -149,150 +139,45 @@
    "kratko": "Србија",
    "stanje": "Зимска пауза. Наставља се 6. фебруара 2027.",
    "tabela": [
-    [
-     "Црвена звезда",
-     18,
-     52
-    ],
-    [
-     "Војводина",
-     18,
-     38
-    ],
-    [
-     "Железничар Панчево",
-     18,
-     38
-    ],
-    [
-     "ИМТ",
-     18,
-     29
-    ],
-    [
-     "Чукарички",
-     18,
-     28
-    ],
-    [
-     "Раднички 1923",
-     18,
-     26
-    ],
-    [
-     "Радник Сурдулица",
-     18,
-     26
-    ],
-    [
-     "Нови Пазар",
-     18,
-     25
-    ],
-    [
-     "Партизан",
-     18,
-     23
-    ],
-    [
-     "Младост Лучани",
-     18,
-     18
-    ],
-    [
-     "ОФК Београд",
-     18,
-     14
-    ],
-    [
-     "Раднички Ниш",
-     18,
-     14
-    ],
-    [
-     "Мачва",
-     18,
-     13
-    ],
-    [
-     "Земун",
-     18,
-     10
-    ]
+    ["Црвена звезда", 18, 52],
+    ["Војводина", 18, 38],
+    ["Железничар Панчево", 18, 38],
+    ["ИМТ", 18, 29],
+    ["Чукарички", 18, 28],
+    ["Раднички 1923", 18, 26],
+    ["Радник Сурдулица", 18, 26],
+    ["Нови Пазар", 18, 25],
+    ["Партизан", 18, 23],
+    ["Младост Лучани", 18, 18],
+    ["ОФК Београд", 18, 14],
+    ["Раднички Ниш", 18, 14],
+    ["Мачва", 18, 13],
+    ["Земун", 18, 10]
    ],
    "poslednje": {
     "kolo": 18,
     "kada": "од 5. до 10. децембра",
     "redovi": [
-     [
-      "Црвена звезда",
-      "Железничар",
-      "3:0"
-     ],
-     [
-      "Мачва",
-      "Радник",
-      "0:1"
-     ],
-     [
-      "Младост",
-      "Земун",
-      "0:2"
-     ],
-     [
-      "Војводина",
-      "Нови Пазар",
-      "2:3"
-     ],
-     [
-      "Раднички Ниш",
-      "ИМТ",
-      "3:2"
-     ],
-     [
-      "ОФК Београд",
-      "Чукарички",
-      "3:0"
-     ],
-     [
-      "Раднички 1923",
-      "Партизан",
-      "1:3"
-     ]
+     ["Црвена звезда", "Железничар", "3:0"],
+     ["Мачва", "Радник", "0:1"],
+     ["Младост", "Земун", "0:2"],
+     ["Војводина", "Нови Пазар", "2:3"],
+     ["Раднички Ниш", "ИМТ", "3:2"],
+     ["ОФК Београд", "Чукарички", "3:0"],
+     ["Раднички 1923", "Партизан", "1:3"]
     ]
    },
    "naredno": {
     "kolo": 19,
     "kada": "6. фебруар 2027, сатница још није одређена",
     "redovi": [
-     [
-      "Раднички Ниш",
-      "Мачва"
-     ],
-     [
-      "ИМТ",
-      "Раднички 1923"
-     ],
-     [
-      "Партизан",
-      "Младост"
-     ],
-     [
-      "Земун",
-      "ОФК Београд"
-     ],
-     [
-      "Чукарички",
-      "Црвена звезда"
-     ],
-     [
-      "Железничар",
-      "Војводина"
-     ],
-     [
-      "Нови Пазар",
-      "Радник"
-     ]
+     ["Раднички Ниш", "Мачва"],
+     ["ИМТ", "Раднички 1923"],
+     ["Партизан", "Младост"],
+     ["Земун", "ОФК Београд"],
+     ["Чукарички", "Црвена звезда"],
+     ["Железничар", "Војводина"],
+     ["Нови Пазар", "Радник"]
     ]
    },
    "izvor": "Фудбалски савез Србије, Супер лига Србије",
@@ -304,150 +189,45 @@
    "kratko": "Република Српска",
    "stanje": "Зимска пауза. Пролећни део по календару почиње 27. и 28. фебруара 2027.",
    "tabela": [
-    [
-     "Лакташи",
-     17,
-     43
-    ],
-    [
-     "Леотар",
-     17,
-     43
-    ],
-    [
-     "Козара",
-     17,
-     30
-    ],
-    [
-     "Дрина Зворник",
-     17,
-     28
-    ],
-    [
-     "Рудар Приједор",
-     17,
-     28
-    ],
-    [
-     "Поткозарје",
-     17,
-     26
-    ],
-    [
-     "Мајевица",
-     17,
-     25
-    ],
-    [
-     "Фамос",
-     17,
-     20
-    ],
-    [
-     "Омарска",
-     17,
-     19
-    ],
-    [
-     "Романија",
-     17,
-     19
-    ],
-    [
-     "Славија",
-     17,
-     18
-    ],
-    [
-     "Сутјеска",
-     17,
-     13
-    ],
-    [
-     "Вележ Невесиње",
-     17,
-     12
-    ],
-    [
-     "Звијезда 09",
-     17,
-     11
-    ]
+    ["Лакташи", 17, 43],
+    ["Леотар", 17, 43],
+    ["Козара", 17, 30],
+    ["Дрина Зворник", 17, 28],
+    ["Рудар Приједор", 17, 28],
+    ["Поткозарје", 17, 26],
+    ["Мајевица", 17, 25],
+    ["Фамос", 17, 20],
+    ["Омарска", 17, 19],
+    ["Романија", 17, 19],
+    ["Славија", 17, 18],
+    ["Сутјеска", 17, 13],
+    ["Вележ Невесиње", 17, 12],
+    ["Звијезда 09", 17, 11]
    ],
    "poslednje": {
     "kolo": 17,
     "kada": "од 18. до 22. новембра",
     "redovi": [
-     [
-      "Славија",
-      "Дрина",
-      "1:2"
-     ],
-     [
-      "Романија",
-      "Козара",
-      "1:2"
-     ],
-     [
-      "Вележ",
-      "Рудар",
-      "1:4"
-     ],
-     [
-      "Леотар",
-      "Омарска",
-      "4:0"
-     ],
-     [
-      "Мајевица",
-      "Звијезда 09",
-      "4:1"
-     ],
-     [
-      "Поткозарје",
-      "Фамос",
-      "1:0"
-     ],
-     [
-      "Сутјеска",
-      "Лакташи",
-      "0:2"
-     ]
+     ["Славија", "Дрина", "1:2"],
+     ["Романија", "Козара", "1:2"],
+     ["Вележ", "Рудар", "1:4"],
+     ["Леотар", "Омарска", "4:0"],
+     ["Мајевица", "Звијезда 09", "4:1"],
+     ["Поткозарје", "Фамос", "1:0"],
+     ["Сутјеска", "Лакташи", "0:2"]
     ]
    },
    "naredno": {
     "kolo": 18,
     "kada": "крај фебруара 2027.",
     "redovi": [
-     [
-      "Звијезда 09",
-      "Романија"
-     ],
-     [
-      "Рудар",
-      "Славија"
-     ],
-     [
-      "Фамос",
-      "Мајевица"
-     ],
-     [
-      "Козара",
-      "Леотар"
-     ],
-     [
-      "Омарска",
-      "Вележ"
-     ],
-     [
-      "Дрина",
-      "Сутјеска"
-     ],
-     [
-      "Лакташи",
-      "Поткозарје"
-     ]
+     ["Звијезда 09", "Романија"],
+     ["Рудар", "Славија"],
+     ["Фамос", "Мајевица"],
+     ["Козара", "Леотар"],
+     ["Омарска", "Вележ"],
+     ["Дрина", "Сутјеска"],
+     ["Лакташи", "Поткозарје"]
     ]
    },
    "izvor": "Фудбалски савез Републике Српске, „Глас Српске“, СпортДЦ",
@@ -459,112 +239,37 @@
    "kratko": "БиХ",
    "stanje": "Зимска пауза. Наставља се 6. и 7. фебруара 2027.",
    "tabela": [
-    [
-     "Борац",
-     18,
-     47
-    ],
-    [
-     "Зрињски",
-     18,
-     45
-    ],
-    [
-     "Сарајево",
-     18,
-     32
-    ],
-    [
-     "БСК Бања Лука",
-     18,
-     20
-    ],
-    [
-     "Широки Бријег",
-     18,
-     20
-    ],
-    [
-     "Челик",
-     18,
-     20
-    ],
-    [
-     "Радник Бијељина",
-     18,
-     19
-    ],
-    [
-     "Вележ Мостар",
-     18,
-     17
-    ],
-    [
-     "Жељезничар",
-     18,
-     16
-    ],
-    [
-     "Слога Добој",
-     18,
-     12
-    ]
+    ["Борац", 18, 47],
+    ["Зрињски", 18, 45],
+    ["Сарајево", 18, 32],
+    ["БСК Бања Лука", 18, 20],
+    ["Широки Бријег", 18, 20],
+    ["Челик", 18, 20],
+    ["Радник Бијељина", 18, 19],
+    ["Вележ Мостар", 18, 17],
+    ["Жељезничар", 18, 16],
+    ["Слога Добој", 18, 12]
    ],
    "poslednje": {
     "kolo": 18,
     "kada": "12. и 13. децембар",
     "redovi": [
-     [
-      "Широки Бријег",
-      "Вележ",
-      "1:0"
-     ],
-     [
-      "Зрињски",
-      "Слога",
-      "2:0"
-     ],
-     [
-      "БСК",
-      "Борац",
-      "0:1"
-     ],
-     [
-      "Жељезничар",
-      "Радник",
-      "1:0"
-     ],
-     [
-      "Сарајево",
-      "Челик",
-      "3:1"
-     ]
+     ["Широки Бријег", "Вележ", "1:0"],
+     ["Зрињски", "Слога", "2:0"],
+     ["БСК", "Борац", "0:1"],
+     ["Жељезничар", "Радник", "1:0"],
+     ["Сарајево", "Челик", "3:1"]
     ]
    },
    "naredno": {
     "kolo": 19,
     "kada": "6. и 7. фебруар 2027.",
     "redovi": [
-     [
-      "Борац",
-      "Вележ"
-     ],
-     [
-      "Сарајево",
-      "Радник"
-     ],
-     [
-      "Жељезничар",
-      "БСК"
-     ],
-     [
-      "Зрињски",
-      "Челик"
-     ],
-     [
-      "Широки Бријег",
-      "Слога"
-     ]
+     ["Борац", "Вележ"],
+     ["Сарајево", "Радник"],
+     ["Жељезничар", "БСК"],
+     ["Зрињски", "Челик"],
+     ["Широки Бријег", "Слога"]
     ]
    },
    "izvor": "Фудбалски савез БиХ, Кликс, „Спортспорт“",
@@ -586,18 +291,9 @@
      "istakni": 0,
      "najvise": 46.53,
      "redovi": [
-      [
-       "Данас",
-       19.25
-      ],
-      [
-       "Председнички, 2022.",
-       31.56
-      ],
-      [
-       "Парламентарни, октобар 2026.",
-       46.53
-      ]
+      ["Данас", 19.25],
+      ["Председнички, 2022.", 31.56],
+      ["Парламентарни, октобар 2026.", 46.53]
      ]
     },
     {
@@ -605,22 +301,10 @@
      "naslov": "По регионима до 14 часова, у процентима",
      "najvise": 46.53,
      "redovi": [
-      [
-       "Београд",
-       22.82
-      ],
-      [
-       "Војводина",
-       19.39
-      ],
-      [
-       "Шумадија и западна Србија",
-       18.17
-      ],
-      [
-       "Јужна и источна Србија",
-       16.22
-      ]
+      ["Београд", 22.82],
+      ["Војводина", 19.39],
+      ["Шумадија и западна Србија", 18.17],
+      ["Јужна и источна Србија", 16.22]
      ],
      "izvor": "Без Косова и Метохије. Иста размера на оба графикона. Извор: РИК и РЗС."
     },
@@ -630,20 +314,56 @@
     {
      "t": "tok",
      "redovi": [
-      { "sat": "7.00", "tekst": "Отворена су биралишта. Гласа се на 8.307 места, од којих је 81 у иностранству.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"]] },
-      { "sat": "8.03", "tekst": "Ивица Дачић гласао је на Дедињу.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] },
-      { "sat": "8.45", "tekst": "РИК: сва бирачка места су отворена, а мањи технички проблеми решени.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"]] },
-      { "sat": "8.50", "tekst": "Радомир Саичић гласао је на Вождовцу.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] },
-      { "sat": "11.00", "tekst": "Црта: осам одсто бирачких места отворено је са закашњењем, а озбиљних неправилности до 10 часова није било. Њена процена излазности је пет одсто.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] },
-      { "sat": "11.06", "tekst": "РИК: до 10 часова гласало је 5,01 одсто бирача. На председничким изборима 2022. било је 9,59.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] },
-      { "sat": "13.15", "tekst": "РИК: до 12 часова гласало је 12,32 одсто бирача, највише у Београду, 14,59.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] },
-      { "sat": "13.30", "tekst": "Црта процењује да је до 13 часова гласало 16 одсто бирача.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] },
-      { "sat": "15.08", "tekst": "РИК: до 14 часова гласало је 19,25 одсто бирача, највише у Београду, 22,82.", "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]] }
+      {
+       "sat": "7.00",
+       "tekst": "Отворена су биралишта. Гласа се на 8.307 места, од којих је 81 у иностранству.",
+       "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"]]
+      },
+      {
+       "sat": "8.03",
+       "tekst": "Ивица Дачић гласао је на Дедињу.",
+       "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]]
+      },
+      {
+       "sat": "8.45",
+       "tekst": "РИК: сва бирачка места су отворена, а мањи технички проблеми решени.",
+       "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"]]
+      },
+      {
+       "sat": "8.50",
+       "tekst": "Радомир Саичић гласао је на Вождовцу.",
+       "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]]
+      },
+      {
+       "sat": "11.00",
+       "tekst": "Црта: осам одсто бирачких места отворено је са закашњењем, а озбиљних неправилности до 10 часова није било. Њена процена излазности је пет одсто.",
+       "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]]
+      },
+      {
+       "sat": "11.06",
+       "tekst": "РИК: до 10 часова гласало је 5,01 одсто бирача. На председничким изборима 2022. било је 9,59.",
+       "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]]
+      },
+      {
+       "sat": "13.15",
+       "tekst": "РИК: до 12 часова гласало је 12,32 одсто бирача, највише у Београду, 14,59.",
+       "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]]
+      },
+      {
+       "sat": "13.30",
+       "tekst": "Црта процењује да је до 13 часова гласало 16 одсто бирача.",
+       "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]]
+      },
+      {
+       "sat": "15.08",
+       "tekst": "РИК: до 14 часова гласало је 19,25 одсто бирача, највише у Београду, 22,82.",
+       "izvor": [["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"]]
+      }
      ]
     }
    ],
-   "izvor": "РИК, РЗС, Црта, РТВ, РТС, Бета, „Новости“, Телеграф, Недељник",
-   "adrese": [["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"], ["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"]],
+   "izvor": "РТС, Недељник, Н1, „Данас“, Телеграф, Црта",
+   "adrese": [["РТС", "https://rts.rs/lat/vesti/predsednicki-izbori-2026/6115570/srbija-bira-izmedju-tri-predsednicka-kandidata--rik-do-podne-glasalo-1232-odsto-biraca-crta-do-13-casova-izaslo-16-odsto-glasaca.html"], ["Недељник", "https://nedeljnik.rs/predsednicki-izbori-uzivo"], ["Н1", "https://n1info.rs/vesti/blog-uzivo-predsednicki-izbori-2026-srbija/"], ["„Данас“", "https://www.danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic/"], ["Телеграф", "https://politika.telegraf.rs/izbori-2026/4459039-rik-saopstio-kolika-je-izlaznost-na-predsednickim-izborima-do-14-casova"], ["Црта", "https://crta.rs/do-13-casova-na-predsednickim-izborima-glasalo-16-odsto-biraca/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg/960px-House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg",
     "opis": "Дом Народне скупштине у Београду",
@@ -680,8 +400,8 @@
     "Рођен 1961. у Београду. Хемичар, редовни професор Хемијског факултета и члан САНУ. Предложила га је група грађана „Студенти поново побеђују!“. Изабран је за посланика у октобру, па се повукао из Скупштине због кандидатуре.",
     "Редослед је са гласачког листића."
    ],
-   "izvor": "РИК, Н1 и Фонет преко КоССева, РТС",
-   "adrese": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6104832/predsednicki-izbori-2026-rik-zreb.html"]],
+   "izvor": "РТС, Н1, КоССев",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6104832/predsednicki-izbori-2026-rik-zreb.html"], ["Н1", "https://n1info.rs/vesti/biznismen-politicki-veteran-i-hemicar-na-izborima-samo-tri-imena"], ["КоССев", "https://kossev.info/rik-utvrdio-redosled-predsednickih-kandidata-karic-prvi-dacic-drugi-saicic-treci/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Stari_i_Novi_dvor.jpg/960px-Stari_i_Novi_dvor.jpg",
     "opis": "Стари двор и парк између њега и Новог двора, у којем је седиште председника",
@@ -701,11 +421,11 @@
    "naslov": "Председнички избори: шта бива после 20 часова",
    "najava": "Побеђује кандидат за кога гласа већина изашлих.",
    "telo": [
-    "Побеђује кандидат за кога гласа већина изашлих. Не успе ли то никоме, двојица првих иду у други круг, који се одржава у року од 15 дана.",
+    "Побеђује кандидат за кога гласа већина изашлих. Не успе ли то никоме, двојица првих иду у други круг, који се одржава у року од 15 дана од одлуке РИК-а.",
     "Најмања излазност није прописана, па избори важе колико год људи изашло. Укупне резултате РИК објављује најкасније 96 сати пошто прими збирне извештаје."
    ],
-   "izvor": "РТВ, „Данас“, „Време“, „Политика“",
-   "adrese": [["„Политика“", "https://www.politika.rs/scc/clanak/814684/srbija-sutra-bira-predsednika-republike"]],
+   "izvor": "„Политика“, „Данас“",
+   "adrese": [["„Политика“", "https://www.politika.rs/scc/clanak/814684/srbija-sutra-bira-predsednika-republike"], ["„Данас“", "https://www.danas.rs/vesti/politika/sta-su-pravila-o-izboru-predsednika-srbije/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Beograd_-_Novi_Dvor_%2830011870327%29.jpg/960px-Beograd_-_Novi_Dvor_%2830011870327%29.jpg",
     "opis": "Нови двор у Београду, седиште председника Републике",
@@ -717,7 +437,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "14.16"
+   "izmenjeno": "16.10"
   },
   {
    "id": "vlada",
@@ -726,45 +446,25 @@
    "podnaslov": "Краћи пут води до гласања 13. јануара, дужи до одлуке 17. јануара. Који ће бити изабран, још није одлучено.",
    "telo": [
     "Дејан Шошкић, кандидат за мандатара, очекује да нова влада буде изабрана одмах после новогодишњих и божићних празника. Предложио га је Александар Чупић, вршилац дужности председника Републике. Уставни рок истиче 15. фебруара.",
-    "Још се не зна како ће се бирати министри. На столу су два модела, пренела је „Правда“ позивајући се на Нову. По краћем би предлози стигли већ 29. и 30. децембра, а гласање би трајало од 9. до 12. јануара. Дужи почиње 4. јануара и даје пленумима право вета.",
+    "Још се не зна како ће се бирати министри. На столу су два модела, објавила је Нова. По краћем би предлози стигли већ 29. и 30. децембра, а гласање би трајало од 9. до 12. јануара. Дужи почиње 4. јануара и даје пленумима право вета.",
     "Шошкић је за краћи. „Важан фактор је време“, рекао је он. О томе ко има последњу реч, студенти или мандатар, каже да у начелу треба тражити консензус.",
-    "Професор Економског факултета, Шошкић је био гувернер Народне банке од 2010. до 2012. Посланичка група „Александар Вучић – Србија побеђује“ неће га подржати, рекао је Миленко Јованов и најавио оштру опозицију.",
+    "Професор Економског факултета, Шошкић је био гувернер Народне банке од 2010. до 2012. Посланичка група СНС-а неће га подржати, рекао је Миленко Јованов и најавио „оштру, али одговорну“ опозицију.",
     {
      "t": "tabela",
      "redovi": [
-      [
-       "",
-       "Краћи модел",
-       "Дужи модел"
-      ],
-      [
-       "Почетак",
-       "29. децембар",
-       "4. јануар"
-      ],
-      [
-       "Предлажу",
-       "факултети, кандидати Студентске листе, мандатар",
-       "пленуми, кандидати Студентске листе, мандатар"
-      ],
-      [
-       "Одлука",
-       "гласање од 9. до 12. јануара",
-       "мандатар бира између двоје најбољих"
-      ],
-      [
-       "Крај",
-       "Скупштина од 13. јануара",
-       "17. јануар"
-      ]
+      ["", "Краћи модел", "Дужи модел"],
+      ["Почетак", "29. децембар", "4. јануар"],
+      ["Предлажу", "факултети, кандидати Студентске листе, мандатар", "пленуми, кандидати Студентске листе, мандатар"],
+      ["Одлука", "гласање од 9. до 12. јануара", "мандатар бира између двоје најбољих"],
+      ["Крај", "Скупштина од 13. јануара", "17. јануар"]
      ],
      "naslov": "Два календара за министре",
-     "izvor": "Извор: „Правда“, према текстовима предлога које је видела Нова. Ниједан још није усвојен.",
+     "izvor": "Извори: Нова и 021. Ниједан још није усвојен.",
      "slozi": true
     }
    ],
-   "izvor": "„Политика“, „Правда“, Нова, ТВ Инсајдер",
-   "adrese": [["Нова", "https://nova.rs/vesti/politika/otkrivamo-dva-predloga-za-izbor-ministara-ovo-su-datumi-kada-bismo-mogli-da-dobijemo-novu-vladu/"]],
+   "izvor": "Нова, 021, Н1, Инсајдер, Б92, „Ало“, Мондо",
+   "adrese": [["Нова", "https://nova.rs/vesti/politika/otkrivamo-dva-predloga-za-izbor-ministara-ovo-su-datumi-kada-bismo-mogli-da-dobijemo-novu-vladu/"], ["021", "https://www.021.rs/info/srbija/466055/dva-modaliteta-za-odabir-ministara-evo-sta-svaki-predvidja"], ["Н1", "https://n1info.rs/vesti/soskic-postoje-dve-opcije-za-izbor-ministara-ja-sam-za-kracu-i-brzu/"], ["Инсајдер", "https://insajder.net/vesti/cupic-predlozio-dejana-soskica-za-mandatara-za-sastav-nove-vlade-srbije"], ["Б92", "https://b92.net/info/politika/296157/dejan-soskic-o-formiranju-vlade-srbije/vest"], ["„Ало“", "https://www.alo.rs/vesti/politika/17110588/milenko-jovanov-nakon-konsultacija-sa-cupicem-o-izboru-mandatara.html"], ["Мондо", "https://mondo.rs/Info/Politika/a2331013/soskic-ima-rok-do-sretenja-za-izbor-vlade-sprema-se-rez-ministarstava.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Belgrade_-_Nemanjina.jpg/960px-Belgrade_-_Nemanjina.jpg",
     "opis": "Немањина улица у Београду",
@@ -776,7 +476,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "14.16"
+   "izmenjeno": "16.10"
   },
   {
    "id": "prosveta",
@@ -811,54 +511,30 @@
     {
      "t": "brojke",
      "redovi": [
-      [
-       "20",
-       "погинулих"
-      ],
-      [
-       "1.700",
-       "повређених, приближно"
-      ],
-      [
-       "170",
-       "људи још на лечењу"
-      ],
-      [
-       "9",
-       "у критичном стању"
-      ],
-      [
-       "60%",
-       "зграда привремено или трајно неупотребљиво"
-      ]
+      ["20", "погинулих"],
+      ["1.700", "повређених, приближно"],
+      ["170", "људи још на лечењу"],
+      ["9", "у критичном стању"],
+      ["60%", "зграда привремено или трајно неупотребљиво"]
      ]
     },
-    "Експлозија у фабрици „Прва искра – Наменска“ догодила се 12. децембра нешто после три ујутру. Узрок још није званично утврђен.",
+    "Експлозија у фабрици „Прва искра – Наменска“ догодила се 12. децембра рано ујутру. Узрок још није званично утврђен.",
     "У Баричу се и даље обилазе куће и процењује да ли је у њима безбедно. Око 60 одсто прегледаних зграда проглашено је привремено или потпуно неупотребљивим, јавља РТС. Мајстори и волонтери из целе Србије поправљају кровове, а у црквеној порти се сваког дана кува за мештане, војску и Црвени крст.",
     "Барич је и даље црвена зона, а у Чукарици и Обреновцу је на снази ванредна ситуација, каже градски секретар за одбрану Дарко Главаш. Градски и општински штаб препоручили су тужилаштву да зону смањи према фабрици и Железничкој улици, како би се рашчистило уз Обреновачки пут и људи вратили кућама.",
     "Око 270 страних држављана смештених на Београдском сајму вечерас путује организованим летом у Индију. Остаје 14 држављана Индонезије, чији се статус решава са амбасадом.",
     {
      "t": "tabela",
      "redovi": [
-      [
-       "Пут",
-       "Обреновачки пут је код Барича од 7 до 19 часова једносмеран, према Обреновцу. За Београд се иде преко Мислођина и ауто-пута."
-      ],
-      [
-       "Вода",
-       "Из водовода је исправна. Воду из бунара, јавних чесми и са извора не користите док не стигну налази."
-      ],
-      [
-       "Чишћење",
-       "Рукавице, заштита за главу и маска. Батут упозорава да у шуту може бити азбеста."
-      ]
+      ["Пут", "Обреновачки пут је код Барича од 7 до 19 часова једносмеран, према Обреновцу. За Београд се иде преко Мислођина и ауто-пута."],
+      ["Вода", "Из водовода је исправна. Воду из бунара, јавних чесми и са извора не користите док не стигну налази."],
+      ["Чишћење", "Рукавице, заштита за главу и маска. Батут упозорава да у шуту може бити азбеста."]
      ],
      "naslov": "Ако сте у околини",
-     "izvor": "Извори: Градски завод за јавно здравље, Батут, РТВ."
+     "izvor": "Извори: „Време“, РТВ и „Данас“, према препорукама Градског завода за јавно здравље и Батута."
     }
    ],
-   "izvor": "РТС, РТВ, Бета, Танјуг, Жиг инфо",
-   "adrese": [["РТС", "https://www.rts.rs/vesti/drustvo/6115769/baric-eksplozija-posledice-steta-procena-pomoc-.html"], ["Жиг инфо", "https://ziginfo.rs/drustvo/oko-270-stranih-drzavljana-iz-barica-odlazi-u-indiju/"]],
+   "izvor": "РТС, РТВ, „Време“, Индекс онлајн, „Курир“, „Данас“, Жиг инфо",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/drustvo/6115769/baric-eksplozija-posledice-steta-procena-pomoc-.html"], ["Жиг инфо", "https://ziginfo.rs/drustvo/oko-270-stranih-drzavljana-iz-barica-odlazi-u-indiju/"], ["РТВ", "https://rtv.rs/sr_lat/drustvo/baric-dve-nedelje-od-katastrofe-stotinu-sedamdeset-osoba-jos-uvek-na-lecenju-devetoro-u-kriticnom-stanju_1769573.html"], ["„Време“", "https://vreme.com/drustvo/posledice-eksplozije-prva-iskra-baric-procena-stete/"], ["Индекс онлајн", "https://indeksonline.rs/vesti/novi-bilans-tragedije-u-baricu-oko-170-povredenih-na-lecenju-devetoro-u-kriticnom-stanju"], ["„Курир“", "https://www.kurir.rs/vesti/drustvo/10203869/darko-glavas-270-stranih-drzavljana-odlazi-sa-beogradskog-sajma"], ["„Данас“", "https://www.danas.rs/vesti/drustvo/batutu-preporuke-baric-zastita-osteceni-objekti-eksplozija/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg/960px-Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg",
     "opis": "Барич и Сава из ваздуха",
@@ -869,7 +545,8 @@
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg",
     "arhivska": true
    },
-   "objavljeno": "13.20"
+   "objavljeno": "13.20",
+   "izmenjeno": "16.10"
   },
   {
    "id": "preseljena-biralista",
@@ -912,8 +589,8 @@
     "Материце падају у другу недељу пред Божић, између Детињаца и Отаца. На Детињце родитељи везују децу, а на Оце, идуће недеље, на ред долазе очеви.",
     "Поклон не мора да буде скуп. Обичај је ту да се породица окупи и да се мајци каже хвала."
    ],
-   "izvor": "РТВ, КоССев, „Дневник“",
-   "adrese": [["„Дневник“", "https://www.dnevnik.rs/vesti/drustvo/danas-su-materice-ovaj-obicaj-mnogi-zaboravljaju-nekada-strogo-postovao-veruje-da-donosi-potomstvo-2026-12-27"]],
+   "izvor": "КоССев, „Дневник“",
+   "adrese": [["„Дневник“", "https://www.dnevnik.rs/vesti/drustvo/danas-su-materice-ovaj-obicaj-mnogi-zaboravljaju-nekada-strogo-postovao-veruje-da-donosi-potomstvo-2026-12-27"], ["КоССев", "https://kossev.info/materice-praznik-majki-porodicni-obicaji/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Presentation_of_the_Mother_of_God_in_the_Temple%2C_Church_of_St._Joachim_and_Anne%2C_King%27s_Church_in_Studenica%2C_1313-14.jpg/960px-The_Presentation_of_the_Mother_of_God_in_the_Temple%2C_Church_of_St._Joachim_and_Anne%2C_King%27s_Church_in_Studenica%2C_1313-14.jpg",
     "opis": "Ваведење Пресвете Богородице, фреска у Краљевој цркви у Студеници",
@@ -934,8 +611,8 @@
    "telo": [
     "Полиција подсећа да је продаја петарди млађима од 18 година забрањена и моли родитеље да их деци не купују. „Не ризикујте њихову безбедност због неколико секунди забаве“, поручује МУП."
    ],
-   "izvor": "Фонет преко РТВ-а, „Правда“",
-   "adrese": [["„Правда“", "https://pravda.rs/srbija/mup-srbije-upozorava-ne-kupujte-deci-petarde-2026-12-27"]],
+   "izvor": "021, „Правда“",
+   "adrese": [["„Правда“", "https://pravda.rs/srbija/mup-srbije-upozorava-ne-kupujte-deci-petarde-2026-12-27"], ["021", "https://www.021.rs/info/srbija/466078/mup-apeluje-na-roditelje-ne-kupujte-deci-petarde"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Small_firecrackers_%282026%29.jpg/960px-Small_firecrackers_%282026%29.jpg",
     "opis": "Мале петарде",
@@ -957,8 +634,8 @@
    "telo": [
     "Председник Скупштине Александар Чупић позвао је фирме да се придруже посланицима и донирају готове новогодишње и божићне пакетиће за децу из Барича и из свратишта. Примају се у згради Скупштине до среде, 30. децембра, у 18 часова, а деле се у четвртак у 10."
    ],
-   "izvor": "Скупштина Србије, преко КоССева, РТВ",
-   "adrese": [["РТВ", "https://www.rtv.rs/sr_ci/politika/cupic-pozvao-kompanije-da-se-ukljuce-u-humanitarnu-akciju-paketici-za-decu-iz-barica-i-svratista_1769689.html"]],
+   "izvor": "КоССев, РТВ",
+   "adrese": [["РТВ", "https://www.rtv.rs/sr_ci/politika/cupic-pozvao-kompanije-da-se-ukljuce-u-humanitarnu-akciju-paketici-za-decu-iz-barica-i-svratista_1769689.html"], ["КоССев", "https://kossev.info/predsednik-skupstine-srbije-pozvao-kompanije-da-doniraju-novogodisnje-i-bozicne-paketice-za-decu-iz-barica/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Christmastime_Traditions_%28Unsplash%29.jpg/960px-Christmastime_Traditions_%28Unsplash%29.jpg",
     "opis": "Празнични поклон",
@@ -984,7 +661,7 @@
     "Исти портал подсећа да слање тих јединица северно од Ибра и даље тражи претходну сагласност команданта Кфора. Министар одбране у привременој влади у Приштини Ејуп Маћедонци најавио је и фабрику муниције код Ђаковице, са до 20 милиона метака годишње, у првој половини 2027."
    ],
    "izvor": "РТС, КоССев, РТВ",
-   "adrese": [["РТВ", "https://www.rtv.rs/sr_ci/politika/dok-srbija-upozorava-na-ugrozavanje-bezbednosti-sad-opremaju-kurtijeve-snage-novim-naoruzanjem_1769687.html"]],
+   "adrese": [["РТВ", "https://www.rtv.rs/sr_ci/politika/dok-srbija-upozorava-na-ugrozavanje-bezbednosti-sad-opremaju-kurtijeve-snage-novim-naoruzanjem_1769687.html"], ["РТС", "https://www.rts.rs/vesti/politika/6114694/kosovo-pristina-municija-oruzje-fabrika-djakovica-madjedonci.html"], ["КоССев", "https://kossev.info/kosovske-bezbednosne-snage-novo-naoruzanje-sad/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Kosovo_Government_Building_and_Parliament%2C_Prishtina.jpg/960px-Kosovo_Government_Building_and_Parliament%2C_Prishtina.jpg",
     "opis": "Зграда у којој су привремене институције у Приштини",
@@ -1005,34 +682,22 @@
    "najava": "Бирачи са Косова и Метохије ни данас не гласају код куће.",
    "telo": [
     "Бирачи са Косова и Метохије ни данас не гласају код куће. За њих је отворено 55 бирачких места у Рашкој, Куршумлији, Врању и Тутину, пет мање него у октобру.",
-    "Први пут после неколико година нема потврде о организованом превозу. Српска листа каже да га није организовала. Превозник „Joe Travel“ позвао је бираче на вожњу до Рашке; аутобуси из северног дела Косовске Митровице крећу још у 13.30 и 14.40, а назад из Рашке у 16 часова.",
-    "Према Црти, у списку је 93.654 бирача из 22 општине. У октобру је гласало њих 35.654, односно око 35,5 одсто.",
+    "Први пут после неколико година нема потврде о организованом превозу. Српска листа каже да га није организовала. Превозник „Joe Travel“ позвао је бираче на вожњу до Рашке; последњи аутобус из северног дела Косовске Митровице кренуо је у 14.40, а последњи назад из Рашке у 16 часова.",
+    "Према Црти, у списку је 93.654 бирача из 22 општине. У октобру је гласало око 35,5 одсто.",
     {
      "t": "tabela",
      "redovi": [
-      [
-       "Рашка",
-       "Косовскомитровачки округ, без Зубиног Потока"
-      ],
-      [
-       "Тутин",
-       "Пећки и Призренски округ и Зубин Поток (Рибариће)"
-      ],
-      [
-       "Куршумлија",
-       "Косовски округ, без Вучитрна"
-      ],
-      [
-       "Врање",
-       "Косовскопоморавски округ"
-      ]
+      ["Рашка", "Косовскомитровачки округ, без Зубиног Потока"],
+      ["Тутин", "Пећки и Призренски округ и Зубин Поток (Рибариће)"],
+      ["Куршумлија", "Косовски округ, без Вучитрна"],
+      ["Врање", "Косовскопоморавски округ"]
      ],
      "naslov": "Ко гласа где",
      "izvor": "Извор: КоССев. Вучитрн овог пута гласа у Рашкој."
     }
    ],
-   "izvor": "КоССев, Црта, „Време“",
-   "adrese": [["КоССев", "https://kossev.info/godinama-organizovano-na-glasanje-sada-bez-najave-prevoza-kako-ce-biraci-sa-kosova-u-nedelju-do-biralista/"]],
+   "izvor": "КоССев о превозу, КоССев о гласању, „Време“",
+   "adrese": [["КоССев о превозу", "https://kossev.info/godinama-organizovano-na-glasanje-sada-bez-najave-prevoza-kako-ce-biraci-sa-kosova-u-nedelju-do-biralista/"], ["КоССев о гласању", "https://kossev.info/predsednicki-izbori-srbija-glasanje-biraci-sa-kosova/"], ["„Време“", "https://vreme.com/vesti/blog-gradjani-srbije-biraju-predsednika/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Mitrovica_Bridge_1.JPG/960px-Mitrovica_Bridge_1.JPG",
     "opis": "Мост на Ибру у Косовској Митровици",
@@ -1044,7 +709,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "14.16"
+   "izmenjeno": "16.10"
   },
   {
    "id": "pritvor",
@@ -1156,8 +821,8 @@
     "Према незваничним наводима које преноси Портал Аналитика, Зечевић се сумњичи у вези са рачуном од 5.000 евра за превоз који наводно није обављен. Пресуде нема. Његов адвокат Мироје Јовановић тврди да за то нема доказа и оспорава притвор.",
     "Радуновић, Зечевић и Вранеш су функционери Нове српске демократије. Њен лидер и председник Скупштине Андрија Мандић назвао је хапшења хибридним нападом на странку. Скупови подршке одржани су у Подгорици и Пљевљима."
    ],
-   "izvor": "Портал Аналитика, РТС, „Новости“",
-   "adrese": [["Портал Аналитика", "https://www.portalanalitika.me/clanak/zecevicu-i-vranesu-odreden-pritvor-do-30-dana"]],
+   "izvor": "Портал Аналитика, „Дан“, Нова, „Новости“",
+   "adrese": [["Портал Аналитика", "https://www.portalanalitika.me/clanak/zecevicu-i-vranesu-odreden-pritvor-do-30-dana"], ["„Дан“", "https://www.dan.co.me/vijesti/hronika/zecevicu-i-vranesu-odreden-pritvor-do-30-dana/"], ["Нова", "https://nova.rs/vesti/svet/kad-zagusti-ugrozeno-je-srpstvo-jesu-li-hapsenja-funkcionera-nsd-a-vratila-andriju-mandica-na-fabricka-podesavanja"], ["„Новости“", "https://www.novosti.rs/crna-gora/vesti/1684183/srbi-zbijaju-redove-predsednik-skupstine-crne-gore-lider-nsd-pozvao-clanstvo-politicku-borbu"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Pljevlja_View.jpg/960px-Pljevlja_View.jpg",
     "opis": "Поглед на Пљевља",
@@ -1203,10 +868,10 @@
    "telo": [
     "Три особе погинуле су у пожару који је у петак, 25. децембра, нешто после два сата ујутру избио у ресторану „Базени“ на Бентбаши у Сарајеву. Број погинулих потврдило је Тужилаштво Кантона Сарајево.",
     "Полиција је ухапсила мушкарца осумњиченог да је подметнуо пожар, рекла је портпарол МУП-а Кантона Сарајево Мерсиха Новалић. Истрагу води кантонално тужилаштво, а кривица није доказана.",
-    "Ватру је гасило 45 до 50 ватрогасаца са 13 возила. Објекат је готово потпуно изгорео, а кров се урушио. Незванично, међу погинулима су и двојица држављана Турске."
+    "Ватру је гасило 45 до 50 ватрогасаца са 13 возила. Објекат је готово потпуно изгорео, а кров се урушио. Незванично, погинули су власник ресторана и брачни пар из Турске."
    ],
-   "izvor": "РТС, Н1",
-   "adrese": [["РТС", "https://www.rts.rs/vesti/region/6115354/poceo-uvidjaj-u-restoranu-bazeni-u-sarajevu-potvrdjena-smrt-tri-osobe.html"]],
+   "izvor": "РТС, Н1 Србија, Н1 БиХ, „Глас Српске“",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/region/6115354/poceo-uvidjaj-u-restoranu-bazeni-u-sarajevu-potvrdjena-smrt-tri-osobe.html"], ["Н1 Србија", "https://n1info.rs/region/uhapsen-osumnjiceni-za-podmetanje-pozara-u-sarajevskom-restoranu-u-kojem-su-stradale-tri-osobe"], ["Н1 БиХ", "https://n1info.ba/vijesti/na-bentbasi-bilo-13-vozila-i-do-50-vatrogasaca-komandir-voda-ekipe-ostaju-jos-dan-dva-jer-se-vatra-ponovo-javlja"], ["„Глас Српске“", "https://www.glassrpske.com/lat/hronika/hronika_vijesti/uhapsen-osumnjiceni-za-podmetanje-pozara-u-restoranu-na-bentbasi-u-kojem-su-poginule-tri-osobe/668648"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bembasa%2C_Sarajevo_%2842457663171%29.jpg/960px-Bembasa%2C_Sarajevo_%2842457663171%29.jpg",
     "opis": "Миљацка код Бентбаше у Сарајеву",
@@ -1217,7 +882,8 @@
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Bembasa,_Sarajevo_(42457663171).jpg",
     "arhivska": true
    },
-   "objavljeno": "13.20"
+   "objavljeno": "13.20",
+   "izmenjeno": "16.10"
   },
   {
    "id": "pruga",
@@ -1253,16 +919,7 @@
     "Званичан број других погинулих није објављен."
    ],
    "izvor": "Еуроњуз, „Дифенс пост“",
-   "adrese": [
-    [
-     "Еуроњуз",
-     "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"
-    ],
-    [
-     "„Дифенс пост“",
-     "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/"
-    ]
-   ],
+   "adrese": [["Еуроњуз", "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"], ["„Дифенс пост“", "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/"]],
    "grafika": "Либан",
    "objavljeno": "15.45"
   },
@@ -1277,16 +934,7 @@
     "Министар територијалне управе Пол Атанга Нжи говорио је о гужви на улазу и трагичним догађајима, али број жртава није потврдио."
    ],
    "izvor": "Јаху њуз, „Пинк њуз“",
-   "adrese": [
-    [
-     "Јаху њуз",
-     "https://uk.news.yahoo.com/least-nine-killed-stadium-crush-100835880.html"
-    ],
-    [
-     "„Пинк њуз“",
-     "https://www.thepinknews.com/2026/12/27/tiakola-concert-crush-cameroon-2026/"
-    ]
-   ],
+   "adrese": [["Јаху њуз", "https://uk.news.yahoo.com/least-nine-killed-stadium-crush-100835880.html"], ["„Пинк њуз“", "https://www.thepinknews.com/2026/12/27/tiakola-concert-crush-cameroon-2026/"]],
    "grafika": "9",
    "objavljeno": "15.45"
   },
@@ -1301,7 +949,7 @@
     "Руско министарство одбране саопштило је да гађа војну индустрију и енергетику. Руска страна оптужује Украјину за напад на аутобус на линији од Мелитопоља до Москве, у којем је погинуло троје људи. Украјински медији јављају о погоцима на фабрику у Карачеву и барутану у Перму.",
     "Друго примирје од 48 сати требало би да траје од 31. децембра до 2. јануара. Већину података дају саме зараћене стране и нису независно потврђени."
    ],
-   "izvor": "Еуроњуз, Б92, РТС, РТВ",
+   "izvor": "Еуроњуз, Б92, РТВ",
    "adrese": [["Б92", "https://www.b92.net/info/svet/296847/rat-u-ukrajini-1766-dan/vest"], ["Еуроњуз", "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"], ["РТВ", "https://www.rtv.rs/sr_ci/evropa/ukrajinska-kriza-eskalacija-nakon-primirja-napadi-na-kijev-i-ruski-autobus-u-zaporoskoj-oblasti_1769749.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_%289644947002%29.jpg/960px-%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_%289644947002%29.jpg",
@@ -1313,7 +961,8 @@
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_(9644947002).jpg",
     "arhivska": true
    },
-   "objavljeno": "13.20", "izmenjeno": "15.50"
+   "objavljeno": "13.20",
+   "izmenjeno": "15.50"
   },
   {
    "id": "izrael",
@@ -1348,22 +997,10 @@
     {
      "t": "tabela",
      "redovi": [
-      [
-       "2027.",
-       "Норвешка"
-      ],
-      [
-       "2028.",
-       "Азербејџан"
-      ],
-      [
-       "2029.",
-       "Аустрија"
-      ],
-      [
-       "2030.",
-       "Јерменија"
-      ]
+      ["2027.", "Норвешка"],
+      ["2028.", "Азербејџан"],
+      ["2029.", "Аустрија"],
+      ["2030.", "Јерменија"]
      ]
     },
     "Договор је постигнут у суботу у Бечу, пет дана пре истека швајцарског мандата. Важиће ако до 31. децембра ниједна од 57 држава не уложи приговор."
@@ -1390,8 +1027,8 @@
    "telo": [
     "У Доминиканској Републици заплењено је око 265.000 литара дизела намењеног Куби, а амерички ратни брод виђен је близу њене обале. Доналд Трамп каже да ће у наредним недељама одлучити да ли је војна акција потребна. Мигел Дијаз-Канел поручује да предаје неће бити. Одлука о нападу није потврђена."
    ],
-   "izvor": "РТВ и Танјуг, РТС",
-   "adrese": [["РТС", "https://www.rts.rs/vesti/svet/6115906/havana-odgovara-na-pretnje-vasingtona-dijaz-kanel-kuba-se-nece-predati.html"]],
+   "izvor": "РТС, Танјуг, Н1 БиХ",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/svet/6115906/havana-odgovara-na-pretnje-vasingtona-dijaz-kanel-kuba-se-nece-predati.html"], ["Танјуг", "https://www.tanjug.rs/svet/politika/309775/dominikanska-republika-zaplenila-vise-od-265-hiljada-litara-dizela-namenjenog-kubi/vest"], ["Н1 БиХ", "https://n1info.ba/svijet/americki-ratni-brod-uocen-nadomak-kube-zaplijenjeno-265000-litara-dizela-havana-upozorava-da-ce-pruziti-otpor/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Skyline_of_Havana_DSC01711_%2837621328844%29.jpg/960px-Skyline_of_Havana_DSC01711_%2837621328844%29.jpg",
     "opis": "Хавана са морске стране",
@@ -1419,54 +1056,27 @@
      "naslov": "Нето плата у октобру 2026, у динарима",
      "istakni": 2,
      "redovi": [
-      [
-       "Програмери",
-       299541
-      ],
-      [
-       "Стари град",
-       191374
-      ],
-      [
-       "Просек Србије",
-       119724
-      ],
-      [
-       "Медијана",
-       94937
-      ],
-      [
-       "Трговиште",
-       80536
-      ],
-      [
-       "Угоститељи",
-       71941
-      ]
+      ["Програмери", 299541],
+      ["Стари град", 191374],
+      ["Просек Србије", 119724],
+      ["Медијана", 94937],
+      ["Трговиште", 80536],
+      ["Угоститељи", 71941]
      ],
      "izvor": "Медијана: половина запослених прима мање, половина више. Извор: РЗС преко РТС-а."
     },
     {
      "t": "brojke",
      "redovi": [
-      [
-       "4,6%",
-       "инфлација у новембру, изнад горње границе циља НБС од 4,5"
-      ],
-      [
-       "405",
-       "динара по сату, нови минималац од 1. јануара, сада 371"
-      ],
-      [
-       "7,5%",
-       "веће пензије, од децембарске која стиже у јануару"
-      ]
+      ["4,6%", "инфлација у новембру, изнад горње границе циља НБС од 4,5"],
+      ["405", "динара по сату, нови минималац од 1. јануара, сада 371"],
+      ["7,5%", "веће пензије, од децембарске која стиже у јануару"]
      ],
-     "izvor": "Извори: РЗС, Блумберг Адрија, РТС."
+     "izvor": "Извори: Блумберг Адрија, Бизпортал."
     }
    ],
-   "izvor": "РЗС, РТС, РТ Балкан",
-   "adrese": [["РТС", "https://www.rts.rs/vesti/ekonomija/6115592/platni-jaz-izmedju-juga-i-prestonice--u-starom-gradu-duplo-vece-plate-nego-u-trgovistu.html"]],
+   "izvor": "РТС, РЗС, „Време“, Блумберг Адрија, Бизпортал",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/ekonomija/6115592/platni-jaz-izmedju-juga-i-prestonice--u-starom-gradu-duplo-vece-plate-nego-u-trgovistu.html"], ["РЗС", "https://www.stat.gov.rs/sr-latn/oblasti/trziste-rada/zarade"], ["„Време“", "https://vreme.com/ekonomija/prosecna-neto-zarada-srbija-oktobar-2026-godine/"], ["Блумберг Адрија", "https://rs.bloombergadria.com/ekonomija/srbija/118861/inflacija-u-srbiji-premasila-gornju-granicu-cilja-nbs/news"], ["Бизпортал", "https://bizportal.rs/biz-info/srbija/101097121/od-januara-2027-vise-novca-za-zaposlene-i-penzionere---menjaju-se-i-uslovi-za-odlazak-u-penziju.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Knez_Mihailova_ulica_Beograd.jpg/960px-Knez_Mihailova_ulica_Beograd.jpg",
     "opis": "Кнез Михаилова улица на Старом граду",
@@ -1488,8 +1098,8 @@
     "Буџет за 2027. није усвојен до 20. децембра, па Србија од 1. јануара прелази на привремено финансирање. Прва три месеца сме да се потроши највише четвртина износа из ребаланса за 2026.",
     "Плате и пензије се исплаћују. Нови капитални пројекти, зајмови и гаранције чекају нову владу. Слично је било и 2007."
    ],
-   "izvor": "РТС, Фискални савет",
-   "adrese": [["РТС", "https://www.rts.rs/vesti/ekonomija/6106609/privremeno-finansiranje-budzet-fisklani-savet-radojka-nikolic-marko-milanovic.html"]],
+   "izvor": "РТС, Мондо",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/ekonomija/6106609/privremeno-finansiranje-budzet-fisklani-savet-radojka-nikolic-marko-milanovic.html"], ["Мондо", "https://mondo.rs/Info/Ekonomija/a2328943/sta-znaci-privremeno-finansiranje.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ministarstvo_finansija.jpg/960px-Ministarstvo_finansija.jpg",
     "opis": "Зграда Владе Србије у Београду, некадашње Министарство финансија",
@@ -1513,7 +1123,7 @@
     "Руски гас је такође уговорен само до краја јануара. Дугорочног споразума Гаспрома и Србијагаса још нема."
    ],
    "izvor": "Танјуг преко РТС-а, Блумберг Адрија",
-   "adrese": [["РТС-а", "https://www.rts.rs/vesti/ekonomija/6115745/zabrana-izvoza-nafte-i-naftnih-derivata-produzena-do-31-januara.html"]],
+   "adrese": [["РТС-а", "https://www.rts.rs/vesti/ekonomija/6115745/zabrana-izvoza-nafte-i-naftnih-derivata-produzena-do-31-januara.html"], ["Блумберг Адрија", "https://rs.bloombergadria.com/ekonomija/srbija/118786/produzen-dogovor-o-isporukama-ruskog-gasa-srbiji/news"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Rafinerija_nafte_Pancevo_iz_vazduha.jpg/960px-Rafinerija_nafte_Pancevo_iz_vazduha.jpg",
     "opis": "Рафинерија нафте у Панчеву",
@@ -1538,7 +1148,7 @@
     "Оружане снаге БиХ сада углавном лете на старијим хеликоптерима UH-1H и „газела“."
    ],
    "izvor": "РТВ БН, Мондо, „Дифенс блог“",
-   "adrese": [["Мондо", "https://mondo.ba/Info/Politika/a1530435/bih-nabavlja-nove-helikoptere-iz-sad-a.html"]],
+   "adrese": [["Мондо", "https://mondo.ba/Info/Politika/a1530435/bih-nabavlja-nove-helikoptere-iz-sad-a.html"], ["РТВ БН", "https://www.rtvbn.com/4100968/bih-nabavlja-sest-novih-helikoptera-iz-amerike"], ["„Дифенс блог“", "https://defence-blog.com/bosnia-to-get-six-new-u-s-built-helicopters-for-74-9-million/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wagners_%28VH-WJY%29_AgustaWestland_AW119Kx_on_display_at_the_2015_Australian_International_Airshow.jpg/960px-Wagners_%28VH-WJY%29_AgustaWestland_AW119Kx_on_display_at_the_2015_Australian_International_Airshow.jpg",
     "opis": "Цивилни хеликоптер типа AW119Kx на аеромитингу у Аустралији",
@@ -1559,8 +1169,8 @@
    "telo": [
     "Руски војни авион је у петак увече вероватно накратко ушао у фински ваздушни простор код Порвоа. Два дана раније фински ловац оборио је над средиштем земље летелицу за коју власти кажу да је најпре била руска крстарећа ракета Х-101. Хелсинки не види основ да то сматра намерним нападом."
    ],
-   "izvor": "„Новаја газета Европа“, „Дифенс пост“",
-   "adrese": [["„Дифенс пост“", "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/"]],
+   "izvor": "„Дифенс пост“, Ал Џазира",
+   "adrese": [["„Дифенс пост“", "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/"], ["Ал Џазира", "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Porvoo_Old_Town_Hall_in_September_2024.jpg/960px-Porvoo_Old_Town_Hall_in_September_2024.jpg",
     "opis": "Стара градска већница у Порвоу",
@@ -1583,8 +1193,8 @@
     "Влада Србије у техничком мандату именовала је Душана Ђурковића за вршиоца дужности директора Југоимпорта – СДПР од 31. децембра. Одлуку је потписао Ђуро Мацут.",
     "Дан раније истиче мандат Југославу Петковићу, који је на чело тог државног предузећа први пут постављен у новембру 2012."
    ],
-   "izvor": "Танјуг преко РТВ-а, „Данас“",
-   "adrese": [["„Данас“", "https://www.danas.rs/vesti/ekonomija/vlada-srbije-u-tehnickom-mandatu-imenovala-novog-v-d-ditektora-kompanije-jugoimport-sdpr/"]],
+   "izvor": "„Данас“, „Време“",
+   "adrese": [["„Данас“", "https://www.danas.rs/vesti/ekonomija/vlada-srbije-u-tehnickom-mandatu-imenovala-novog-v-d-ditektora-kompanije-jugoimport-sdpr/"], ["„Време“", "https://vreme.com/vesti/ko-je-dusan-djurkovic-novi-v-d-direktora-jugoimport-sdpr-a/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Lazar_2_SDPR.jpg/960px-Lazar_2_SDPR.jpg",
     "opis": "Оклопно возило „Лазар 2“ Југоимпорта",
@@ -1607,8 +1217,8 @@
     "Пинк је у суботу објавио да је војска оборила дрон у црвеној зони око фабрике и да га полиција тражи на терену. Вест су пренели бројни медији.",
     "Ниједан од текстова које смо прочитали не наводи саопштење Министарства одбране, војске или полиције. До закључења издања званичну потврду нисмо нашли."
    ],
-   "izvor": "Пинк, преко „Новости“ и „Правде“",
-   "adrese": [["„Новости“", "https://www.novosti.rs/drustvo/vesti/1684530/vojska-srbije-dron-obaranje-baric-prva-iskra-eksplozija"]],
+   "izvor": "Пинк, преко „Новости“ и Танјуга",
+   "adrese": [["„Новости“", "https://www.novosti.rs/drustvo/vesti/1684530/vojska-srbije-dron-obaranje-baric-prva-iskra-eksplozija"], ["Танјуга", "https://www.tanjug.rs/srbija/politika/309695/pripadnici-vojske-srbije-oborili-dron-u-crvenoj-zoni-oko-fabrike-prva-iskra-baric/vest"]],
    "grafika": "Непотврђено",
    "objavljeno": "13.20",
    "izmenjeno": "14.16"
@@ -1624,8 +1234,8 @@
     "„Мислим да тај закон може да изазове много проблема, али ћу га потписати“, рекао је Доналд Трамп за Ен-Би-Си. Деловима закона противе се и велики произвођачи чипова, а НР Кина је, према писању америчких медија, запретила одговором.",
     "Закон је уследио после саслушања о томе како је НР Кина долазила до забрањених чипова."
    ],
-   "izvor": "АБЦ њуз, Аксиос, „Мануфакчуринг дајв“, од 22. до 24. децембра",
-   "adrese": [["Аксиос", "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"]],
+   "izvor": "Аксиос, „Ди-Ем њуз“, „Тек тајмс“, од 21. до 24. децембра",
+   "adrese": [["Аксиос", "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"], ["„Ди-Ем њуз“", "https://dmnews.com/trump-says-he-will-sign-a-chip-bill-he-told-nbc-news-by-phone-from-florida-can-cause-lots-of-problems-one-that-would-bar-us-licenses-to-sell-the-most-advanced-ai-chips-to-companies-in-china/"], ["„Тек тајмс“", "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Turing_Chips_TU104_TU106_TU116_DSC09169-DSC09169_%2850914923407%29.jpg/960px-Turing_Chips_TU104_TU106_TU116_DSC09169-DSC09169_%2850914923407%29.jpg",
     "opis": "Графички чипови компаније Енвидија, старија серија",
@@ -1710,8 +1320,8 @@
    "telo": [
     "У америчкој држави Њујорк центри за податке од 20 мегавата навише мораће до 2040. да користе најмање 70 одсто обновљиве енергије, а губе и државне пореске олакшице. Закон је потписала гувернер Кети Хокул."
    ],
-   "izvor": "канцеларија гувернера, преко AI.info, „Вашингтон тајмс“",
-   "adrese": [["„Вашингтон тајмс“", "https://www.washingtontimes.com/news/2026/dec/24/new-york-enacts-data-center-law-requiring-renewable-power-community/"]],
+   "izvor": "„Спектрум њуз“, „Вашингтон тајмс“",
+   "adrese": [["„Вашингтон тајмс“", "https://www.washingtontimes.com/news/2026/dec/24/new-york-enacts-data-center-law-requiring-renewable-power-community/"], ["„Спектрум њуз“", "https://spectrumlocalnews.com/nys/central-ny/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/New_York_State_Capitol%2C_October_2019.jpg/960px-New_York_State_Capitol%2C_October_2019.jpg",
     "opis": "Капитол државе Њујорк у Олбанију",
@@ -1735,8 +1345,8 @@
     "Црним фигурама је победио Индијца Арџуна Еригаисија, па у петом колу и Американца Фабијана Каруану. Сарана је на турнир дошао као тринаести носилац.",
     "По четири и по поена имају Алдијар Ансат из Казахстана и Хрват Леон Ливаић, који је Саранин следећи противник на првој табли. Магнус Карлсен има четири поена. Играче чека још осам кола, а првенство се наставља данас."
    ],
-   "izvor": "ФИДЕ, „ЧесБејс“, „Новости“",
-   "adrese": [["„ЧесБејс“", "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1"]],
+   "izvor": "ФИДЕ, „ЧесБејс“",
+   "adrese": [["„ЧесБејс“", "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1"], ["ФИДЕ", "https://www.fide.com/fide-world-rapid-championship-2026-day-1-sarana-leads-open-4-way-tie-in-women/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Alexey_Sarana_WTRBCC2026_R9.jpg/960px-Alexey_Sarana_WTRBCC2026_R9.jpg",
     "opis": "Алексеј Сарана на Светском екипном првенству у убрзаном и брзопотезном шаху",
@@ -1759,8 +1369,8 @@
     "Најефикаснији је био Карлик Џонс са 17 поена, а Итан Томпсон је дао 13. Партизан је погодио само две од двадесет тројки.",
     "„Нисмо у најбољем моменту и сада је на нама да се издигнемо и будемо бољи“, рекао је после утакмице тренер Ђоан Пењароја. Партизан у уторак у 20.45 у Београду дочекује Жалгирис."
    ],
-   "izvor": "Спортска централа, Спортклуб, Б92, „Новости“",
-   "adrese": [["Спортска централа", "https://www.sportskacentrala.com/2026/12/26/partizan-kluz-aba-liga/"], ["Б92", "https://www.b92.net/sport/kosarka/aba/297002/bizaran-finis-meca-kluza-i-partizana/vest"]],
+   "izvor": "Спортска централа, Спортклуб, Б92",
+   "adrese": [["Спортска централа", "https://www.sportskacentrala.com/2026/12/26/partizan-kluz-aba-liga/"], ["Б92", "https://www.b92.net/sport/kosarka/aba/297002/bizaran-finis-meca-kluza-i-partizana/vest"], ["Спортклуб", "https://sportklub.rs/kosarka/aba-league/cluj-partizan-uzivo-prenos-live-stream-aba-liga-tabela-kosarka-vesti-sport-klub/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/BT_Arena_Cluj.jpg/960px-BT_Arena_Cluj.jpg",
     "opis": "БТ арена у Клужу, са раније утакмице",
@@ -1777,13 +1387,13 @@
    "id": "zvezda",
    "rubrika": "sport",
    "naslov": "Звезда данас у Братислави",
-   "najava": "Кошаркаши Црвене звезде играју данас у 16 часова у Братислави против Слована, у 13. колу АБА лиге. Пренос је на каналу Арена спорт премијум 1.",
+   "najava": "Кошаркаши Црвене звезде играју данас у 16 часова у Братислави против Слована, у 13. колу АБА лиге. Преноси Арена спорт.",
    "telo": [
-    "Кошаркаши Црвене звезде играју данас у 16 часова у Братислави против Слована, у 13. колу АБА лиге. Пренос је на каналу Арена спорт премијум 1.",
+    "Кошаркаши Црвене звезде играју данас у 16 часова у Братислави против Слована, у 13. колу АБА лиге. Преноси Арена спорт.",
     "Звезда је везала пет победа."
    ],
    "izvor": "„Новости“, „ХотСпорт“",
-   "adrese": [["„Новости“", "https://www.novosti.rs/sport/kosarka/1684590/evo-gde-mozete-gledate-prenos-meca-slovan-crvena-zvezda-aba-ligi"]],
+   "adrese": [["„Новости“", "https://www.novosti.rs/sport/kosarka/1684590/evo-gde-mozete-gledate-prenos-meca-slovan-crvena-zvezda-aba-ligi"], ["„ХотСпорт“", "https://hotsport.rs/2026/12/27/slovan-crvena-zvezda-aba-liga-najava/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bratislava_Danube_panorama_with_river_ships_and_Bratislava_Castle.jpg/960px-Bratislava_Danube_panorama_with_river_ships_and_Bratislava_Castle.jpg",
     "opis": "Братислава, замак и Дунав",
@@ -1794,7 +1404,8 @@
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Bratislava_Danube_panorama_with_river_ships_and_Bratislava_Castle.jpg",
     "arhivska": true
    },
-   "objavljeno": "13.45"
+   "objavljeno": "13.45",
+   "izmenjeno": "16.10"
   },
   {
    "id": "djokovic",
@@ -1806,8 +1417,8 @@
     "У другом полуфиналу, од 17.30, Карлос Алкараз игра са победником меча између Данила Медведева и Лоренца Музетија. Финале је у среду, такође не пре 19 часова.",
     "Сваком од шесторице играча обећано је по милион и по долара, а турнир не доноси бодове за АТП листу. Мечеве преноси Нетфликс."
    ],
-   "izvor": "Нетфликс, „Курир“, „ХотСпорт“, Мондо",
-   "adrese": [["„ХотСпорт“", "https://hotsport.rs/2026/12/27/novak-djokovic-rijad/"]],
+   "izvor": "Нетфликс, „Курир“, „ХотСпорт“, „Тенис365“",
+   "adrese": [["„ХотСпорт“", "https://hotsport.rs/2026/12/27/novak-djokovic-rijad/"], ["Нетфликс", "https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026"], ["„Курир“", "https://www.kurir.rs/sport/tenis/10204060/poznato-kada-novak-izlazi-na-teren-u-rijadu"], ["„Тенис365“", "https://www.tennis365.com/tennis-news/six-kings-slam-who-is-playing-alcaraz-zverev-djokovic"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Novak_Djokovic_in_action_against_Jan-Lennard_Struff_DSC05719.jpg/960px-Novak_Djokovic_in_action_against_Jan-Lennard_Struff_DSC05719.jpg",
     "opis": "Новак Ђоковић у мечу против Јана Ленарда Штруфа",
@@ -1831,8 +1442,8 @@
     "Спремају се за Светски куп, који се од 11. до 16. јануара игра у Истанбулу. Циљ је завршни турнир у Атини, од 24. до 28. фебруара.",
     "„Новости“ пишу да на списку нема 13 играча који су ове године у Београду освојили европско злато."
    ],
-   "izvor": "„Дневник“, „Данас“, „Новости“, Уна",
-   "adrese": [["Уна", "https://una.rs/sport/ostali-sportovi/vujasinovic-objavio-spisak-vaterpolista-za-svetski-kup-delfini-ce-se-pripremati-sa-rusima"]],
+   "izvor": "„Данас“, „Новости“, Уна",
+   "adrese": [["Уна", "https://una.rs/sport/ostali-sportovi/vujasinovic-objavio-spisak-vaterpolista-za-svetski-kup-delfini-ce-se-pripremati-sa-rusima"], ["„Данас“", "https://www.danas.rs/sport/vladimir-vujasinovic-vaterpolo-srbija-svetski-kup/"], ["„Новости“", "https://www.novosti.rs/sport/ostali-sportovi/1684466/pogled-atini-vaterpolisti-futogu-poceli-pripreme-turnir-divizije-1-svetskog-kupa-istanbulu"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/2026_Men_European_Water_Polo_Championship_Final_-_4.jpg/960px-2026_Men_European_Water_Polo_Championship_Final_-_4.jpg",
     "opis": "Финале Европског првенства у Београду",
@@ -1856,37 +1467,19 @@
      "t": "tabela",
      "naslov": "Неки од попуста",
      "redovi": [
-      [
-       "Red Dead Redemption 2",
-       "75%"
-      ],
-      [
-       "Cyberpunk 2077",
-       "70%"
-      ],
-      [
-       "Dead by Daylight",
-       "60%"
-      ],
-      [
-       "Resident Evil Requiem",
-       "43%"
-      ],
-      [
-       "Elden Ring",
-       "35%"
-      ],
-      [
-       "Baldur's Gate 3",
-       "35%"
-      ]
+      ["Red Dead Redemption 2", "75%"],
+      ["Cyberpunk 2077", "70%"],
+      ["Dead by Daylight", "60%"],
+      ["Resident Evil Requiem", "43%"],
+      ["Elden Ring", "35%"],
+      ["Baldur's Gate 3", "35%"]
      ],
-     "izvor": "Извор: насловна страна Стима. Цена зависи од земље."
+     "izvor": "Извори: „Кин гејмер“ и „Тајмсејвер“. Цена зависи од земље."
     },
     "Траје и гласање за Стимове награде, до 2. јануара у 19 часова. Победници се објављују чим се гласање затвори."
    ],
-   "izvor": "Стим (Steamworks), СтимДБ, „Аутсајдер гејминг“",
-   "adrese": [["Стим (Steamworks)", "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"]],
+   "izvor": "Стим (Steamworks), „Аутсајдер гејминг“, „Кин гејмер“, „Тајмсејвер“, „Тек хакер“",
+   "adrese": [["Стим (Steamworks)", "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"], ["„Аутсајдер гејминг“", "https://outsidergaming.com/best-steam-winter-sale-deals-2026/"], ["„Кин гејмер“", "https://www.keengamer.com/articles/guides/steam-winter-sale-2026-50-best-game-deals/"], ["„Тајмсејвер“", "https://timesaver.gg/blog/dead-by-daylight-sale"], ["„Тек хакер“", "https://thetechhacker.com/news/steam-awards-2026-nominations-voting-badge/"]],
    "najava": "Зимска распродаја на Стиму почела је 17. децембра и траје до понедељка, 4. јануара, у 19 часова по нашем времену.",
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg/960px-Steam_Deck_OLED_framsida_hemsk%C3%A4rm.jpg",
@@ -1908,8 +1501,8 @@
     "У Епиковој продавници до данас у 17 часова може бесплатно да се преузме Unbeatable, ритмичка авантура студија D-Cell Games. Ко је дода у библиотеку до тада, остаје му заувек. Иначе кошта 27,99 долара.",
     "Чим тај рок истекне, Епик открива следећу игру. У празничној акцији се смењују сваког дана у 17 часова."
    ],
-   "izvor": "„ВГ тајмс“, „Близард воч“",
-   "adrese": [["„ВГ тајмс“", "https://vgtimes.com/gaming-news/178797-unbeatable-is-free-to-claim-on-the-epic-games-store-for-24-hours.html"]],
+   "izvor": "„ВГ тајмс“, „Неовин“",
+   "adrese": [["„ВГ тајмс“", "https://vgtimes.com/gaming-news/178797-unbeatable-is-free-to-claim-on-the-epic-games-store-for-24-hours.html"], ["„Неовин“", "https://www.neowin.net/news/rhythm-adventure-unbeatable-is-free-to-claim-on-the-epic-games-store-today/"]],
    "najava": "У Епиковој продавници до данас у 17 часова може бесплатно да се преузме Unbeatable, ритмичка авантура студија D-Cell Games. Ко је дода у библиотеку до тада, остаје му заувек. Иначе кошта 27,99 долара.",
    "slika": {
     "adresa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/a3fe80f8848d0583be61f24292799e7f796e6319/header.jpg",
@@ -1928,8 +1521,8 @@
     "Пре ћаскања ће сваки играч морати да прође проверу узраста. Млађи од 16 година неће моћи да се дописују са одраслима, осим са повезаним родитељем или одобреним пријатељима. Родитељи ће до краја 2027. добити и ограничење времена за игру.",
     "Договор почиње да важи кад га потпише судија. Из објављених текстова није јасно да ли ће иста правила важити и ван Тексаса."
    ],
-   "izvor": "„Тексас полиси рисрч“, „Техерис“",
-   "adrese": [["„Тексас полиси рисрч“", "https://www.texaspolicyresearch.com/texas-reaches-75-million-roblox-settlement-over-child-safety/"]],
+   "izvor": "„Тексас полиси рисрч“, „Тексас скоркард“",
+   "adrese": [["„Тексас полиси рисрч“", "https://www.texaspolicyresearch.com/texas-reaches-75-million-roblox-settlement-over-child-safety/"], ["„Тексас скоркард“", "https://texasscorecard.com/state/roblox-agrees-to-75-million-settlement-with-texas-child-safety-changes/"]],
    "najava": "Роблокс се нагодио са Тексасом у спору о безбедности деце: платиће 75 милиона долара у пет рата, објављено је 23. децембра. Компанија оптужбе одбија и не признаје кривицу.",
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Texas_State_Capitol_-_Austin%2C_Texas_-_DSC07601.jpg/960px-Texas_State_Capitol_-_Austin%2C_Texas_-_DSC07601.jpg",
@@ -1952,7 +1545,7 @@
     "Амазонова мрежна игра New World: Aeternum престаје да ради 31. јануара, кад се гасе сервери. Продаја је обустављена још у јануару ове године, а ко је има може да игра до последњег дана."
    ],
    "izvor": "„Енгаџет“, „ММОРПГ“",
-   "adrese": [["„Енгаџет“", "https://www.engadget.com/gaming/amazons-new-world-aeternum-mmo-will-go-offline-january-31-2027-205449407.html"]],
+   "adrese": [["„Енгаџет“", "https://www.engadget.com/gaming/amazons-new-world-aeternum-mmo-will-go-offline-january-31-2027-205449407.html"], ["„ММОРПГ“", "https://www.mmorpg.com/news/new-world-aeternum-will-officially-sunset-on-january-31-2027-2000137038"]],
    "najava": "Амазонова мрежна игра New World: Aeternum престаје да ради 31. јануара, кад се гасе сервери. Продаја је обустављена још у јануару ове године, а ко је има може да игра до последњег дана.",
    "slika": {
     "adresa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1063730/bd98bbdc4fdf388d07afa6ec8d781cb863bccfb0/header.jpg",
@@ -1972,38 +1565,14 @@
      "t": "tabela",
      "naslov": "Кад шта стиже",
      "redovi": [
-      [
-       "THE ONE PIECE, Netflix",
-       "4. фебруар"
-      ],
-      [
-       "Kagurabachi",
-       "3. април"
-      ],
-      [
-       "Haikyu!!, други филм",
-       "4. јун"
-      ],
-      [
-       "Dan Da Dan, трећа сезона",
-       "јул"
-      ],
-      [
-       "Chainsaw Man, наставак серије",
-       "лето"
-      ],
-      [
-       "One Piece Film: God Valley",
-       "6. август"
-      ],
-      [
-       "Jujutsu Kaisen, четврта сезона",
-       "октобар"
-      ],
-      [
-       "Spy x Family, четврта сезона",
-       "октобар"
-      ]
+      ["THE ONE PIECE, Netflix", "4. фебруар"],
+      ["Kagurabachi", "3. април"],
+      ["Haikyu!!, други филм", "4. јун"],
+      ["Dan Da Dan, трећа сезона", "јул"],
+      ["Chainsaw Man, наставак серије", "лето"],
+      ["One Piece Film: God Valley", "6. август"],
+      ["Jujutsu Kaisen, четврта сезона", "октобар"],
+      ["Spy x Family, четврта сезона", "октобар"]
      ]
     },
     "THE ONE PIECE је нова екранизација студија WIT и излази свих седам епизода одједном. Датуми филмова важе за биоскопе у Јапану, а за Европу још нису објављени."
@@ -2033,47 +1602,19 @@
      "t": "tabela",
      "naslov": "Повратници",
      "redovi": [
-      [
-       "",
-       "Почетак",
-       "Где"
-      ],
-      [
-       "Marriagetoxin, 2. сезона",
-       "5. јануар",
-       "Crunchyroll"
-      ],
-      [
-       "One-Punch Man, 3. сезона, други део",
-       "9. јануар",
-       "Crunchyroll"
-      ],
-      [
-       "Mashle, 3. сезона",
-       "9. јануар",
-       "Crunchyroll"
-      ],
-      [
-       "Shangri-La Frontier, 3. сезона",
-       "10. јануар",
-       "Crunchyroll"
-      ],
-      [
-       "Spice and Wolf, 2. сезона",
-       "13. јануар",
-       "Crunchyroll"
-      ],
-      [
-       "Sakamoto Days, 2. сезона",
-       "18. јануар",
-       "Netflix"
-      ]
+      ["", "Почетак", "Где"],
+      ["Marriagetoxin, 2. сезона", "5. јануар", "Crunchyroll"],
+      ["One-Punch Man, 3. сезона, други део", "9. јануар", "Crunchyroll"],
+      ["Mashle, 3. сезона", "9. јануар", "Crunchyroll"],
+      ["Shangri-La Frontier, 3. сезона", "10. јануар", "Crunchyroll"],
+      ["Spice and Wolf, 2. сезона", "13. јануар", "Crunchyroll"],
+      ["Sakamoto Days, 2. сезона", "18. јануар", "Netflix"]
      ],
      "izvor": "Доступност зависи од земље."
     }
    ],
-   "izvor": "„Аниме шедјул“, „Комикбук“, „Ступид доуп“, „Франс Жапон“",
-   "adrese": [["„Франс Жапон“", "https://furansujapon.com/en/winter-2027-anime/"]],
+   "izvor": "„Аниме корнер“, „Франс Жапон“",
+   "adrese": [["„Франс Жапон“", "https://furansujapon.com/en/winter-2027-anime/"], ["„Аниме корнер“", "https://animecorner.me/11-anime-sequels-to-watch-in-winter-2027/"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Akihabara_Night.jpg/960px-Akihabara_Night.jpg",
     "opis": "Акихабара у Токију, четврт аниме и манга продавница",
@@ -2096,7 +1637,7 @@
     "Crunchyroll га приказује свуда осим у Јапану, НР Кини, Русији и Белорусији."
    ],
    "izvor": "„Отаку стади“, „Гејмдејли“, „Аниме корнер“",
-   "adrese": [["„Аниме корнер“", "https://animecorner.me/sekiro-no-defeat-tv-anime-reveals-main-trailer-opening-song-and-january-6-premiere/"]],
+   "adrese": [["„Аниме корнер“", "https://animecorner.me/sekiro-no-defeat-tv-anime-reveals-main-trailer-opening-song-and-january-6-premiere/"], ["„Отаку стади“", "https://www.otakustudy.com/anime/2026/12/sekiro-no-defeat-main-trailer-crunchyroll-6-january-2027/"], ["„Гејмдејли“", "https://gamedaily.com/news/sekiro-no-defeat-anime-trailer-crunchyroll-january-6"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%E6%B2%83%E6%87%B8%E5%9C%B0%E8%91%B5%E7%B4%8B%E8%9E%BA%E9%88%BF%E8%92%94%E7%B5%B5%E6%89%93%E5%88%80%2C_Katana-style_mounting_attached_to_a_tachi_forged_by_Sukezane.jpg/960px-%E6%B2%83%E6%87%B8%E5%9C%B0%E8%91%B5%E7%B4%8B%E8%9E%BA%E9%88%BF%E8%92%94%E7%B5%B5%E6%89%93%E5%88%80%2C_Katana-style_mounting_attached_to_a_tachi_forged_by_Sukezane.jpg",
     "opis": "Јапански мач у музејској поставци",
@@ -2114,91 +1655,30 @@
    "id": "vreme",
    "rubrika": "vreme",
    "naslov": "Магла па облаци, у среду до 14 степени",
-   "najava": "До 3. јануара биће облачно и нешто топлије, повремено са кишом.",
+   "najava": "Од четвртка до 3. јануара биће претежно облачно и нешто топлије, повремено са кишом.",
    "telo": [
     {
      "t": "tabela",
      "redovi": [
-      [
-       "",
-       "Јутро, °C",
-       "Дан, °C",
-       "Какво ће бити"
-      ],
-      [
-       "Недеља",
-       "−1 до 3",
-       "3 до 8",
-       "магла и слаб мраз, па облачно, увече понегде киша"
-      ],
-      [
-       "Понедељак",
-       "0 до 3",
-       "5 до 9",
-       "облачно, углавном суво, ноћу разведравање"
-      ],
-      [
-       "Уторак",
-       "−1 до 5",
-       "8 до 13",
-       "хладно јутро, па сунчано"
-      ],
-      [
-       "Среда",
-       "−3 до 4",
-       "9 до 14",
-       "пре подне сунчано, после облачније"
-      ]
+      ["", "Јутро, °C", "Дан, °C", "Какво ће бити"],
+      ["Недеља", "−1 до 3", "3 до 8", "магла и слаб мраз, па облачно, увече понегде киша"],
+      ["Понедељак", "0 до 3", "5 до 9", "облачно, углавном суво, ноћу разведравање"],
+      ["Уторак", "−1 до 5", "8 до 13", "хладно јутро, па сунчано"],
+      ["Среда", "−3 до 4", "9 до 14", "пре подне сунчано, после облачније"]
      ]
     },
-    "Јутрос је за део земље важило упозорење на густу маглу, са видљивошћу испод 200 метара. До 3. јануара биће облачно и нешто топлије, повремено са кишом.",
+    "Јутрос је за део земље важило упозорење на густу маглу, са видљивошћу испод 200 метара. Од четвртка до 3. јануара биће претежно облачно и нешто топлије, повремено са кишом.",
     {
      "t": "tabela",
      "mesta": "Косово и Метохија",
      "naslov": "Косово и Метохија, °C",
      "redovi": [
-      [
-       "",
-       "Данас",
-       "Пон",
-       "Уто",
-       "Сре"
-      ],
-      [
-       "Косовска Митровица",
-       "0 до 7",
-       "−1 до 6",
-       "1 до 9",
-       "2 до 9"
-      ],
-      [
-       "Звечан",
-       "−1 до 6",
-       "−1 до 6",
-       "1 до 9",
-       "1 до 9"
-      ],
-      [
-       "Зубин Поток",
-       "0 до 6",
-       "−1 до 7",
-       "1 до 9",
-       "2 до 10"
-      ],
-      [
-       "Зупче",
-       "−1 до 6",
-       "−2 до 6",
-       "1 до 9",
-       "1 до 9"
-      ],
-      [
-       "Приштина",
-       "−2 до 5",
-       "−2 до 5",
-       "0 до 7",
-       "1 до 9"
-      ]
+      ["", "Данас", "Пон", "Уто", "Сре"],
+      ["Косовска Митровица", "0 до 7", "−1 до 6", "1 до 9", "2 до 9"],
+      ["Звечан", "−1 до 6", "−1 до 6", "1 до 9", "1 до 9"],
+      ["Зубин Поток", "0 до 6", "−1 до 7", "1 до 9", "2 до 10"],
+      ["Зупче", "−1 до 6", "−2 до 6", "1 до 9", "1 до 9"],
+      ["Приштина", "−2 до 5", "−2 до 5", "0 до 7", "1 до 9"]
      ],
      "izvor": "Извор: Норвешки метеоролошки институт (Yr), прогноза за координате сваког места, стање у 12.27. За данас од 14 часова до поноћи."
     },
@@ -2206,48 +1686,21 @@
      "t": "tabela",
      "naslov": "Остали градови, највише данас",
      "redovi": [
-      [
-       "Суботица",
-       "2 °C"
-      ],
-      [
-       "Нови Сад",
-       "4 °C"
-      ],
-      [
-       "Лозница",
-       "8 °C"
-      ],
-      [
-       "Београд",
-       "7 °C"
-      ],
-      [
-       "Крагујевац",
-       "7 °C"
-      ],
-      [
-       "Краљево",
-       "7 °C"
-      ],
-      [
-       "Неготин",
-       "9 °C"
-      ],
-      [
-       "Ниш",
-       "6 °C"
-      ],
-      [
-       "Копаоник",
-       "0 °C"
-      ]
+      ["Суботица", "2 °C"],
+      ["Нови Сад", "4 °C"],
+      ["Лозница", "8 °C"],
+      ["Београд", "7 °C"],
+      ["Крагујевац", "7 °C"],
+      ["Краљево", "7 °C"],
+      ["Неготин", "9 °C"],
+      ["Ниш", "6 °C"],
+      ["Копаоник", "0 °C"]
      ],
      "izvor": "Извор: РХМЗ."
     }
    ],
    "izvor": "РХМЗ, прогноза од 27. децембра ујутру, преко РТС-а, Норвешки метеоролошки институт",
-   "adrese": [["РТС-а", "https://rts.rs/vesti/vreme/6115414/vremenska-prognoza-27-decembar-2026.html"]],
+   "adrese": [["РТС-а", "https://rts.rs/vesti/vreme/6115414/vremenska-prognoza-27-decembar-2026.html"], ["РХМЗ", "https://www.hidmet.gov.rs/"], ["Норвешки метеоролошки институт", "https://www.yr.no/en/forecast/daily-table/2-789224/Kosovo/Mitrovica%20District/Komuna%20e%20Mitrovic%C3%ABs/Kosovska%20Mitrovica"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Beograd_u_magli.JPG/960px-Beograd_u_magli.JPG",
     "opis": "Мост на Ади у магли",
@@ -2259,7 +1712,7 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "14.16"
+   "izmenjeno": "16.10"
   }
  ]
 }
