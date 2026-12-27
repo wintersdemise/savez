@@ -115,10 +115,10 @@
       const vesti = b.vesti.filter((v) => v.rubrika === id), lige = (id === 'sport' && b.prvenstva) || [];
       if (lige.length) { rubrika(ime, 130); lige.forEach(liga); y += 4; }
       vesti.forEach((v, i) => {
-        const odeljak = v.odeljak && v.odeljak !== vesti[i - 1]?.odeljak && odeljci.find(([o]) => o === v.odeljak);
-        const glavna = v.id === b.naslovna.glavna, f = glavna ? 17 : 12.6, h = visina(v.naslov, 'naslov', f, 1.12) + (v.podnaslov ? visina(v.podnaslov, 'srednje', 9.4, 1.32) + 6 : 0) + (odeljak ? 20 : 0) + 34;
+        const odeljak = v.odeljak && odeljci.find(([o]) => o === v.odeljak);
+        const glavna = v.id === b.naslovna.glavna, f = glavna ? 17 : 12.6, h = visina(v.naslov, 'naslov', f, 1.12) + (v.podnaslov ? visina(v.podnaslov, 'srednje', 9.4, 1.32) + 6 : 0) + (odeljak ? 12 : 0) + 34;
         if (!i && !lige.length) rubrika(ime, h); else { if (!naVrhu()) y += 3; treba(h + 8); if (!naVrhu()) { crta(X(), y, SIR); y += 8; } }
-        if (odeljak) pasus(odeljak[1], { f: 'srednje', v: 11, boja: BORDO, posle: 5 });
+        if (odeljak) pasus(odeljak[1], { f: 'srednje', v: 8.6, boja: BORDO, posle: 1 });
         pasus(v.naslov, { f: 'naslov', v: f, k: 1.12, posle: 4 });
         if (v.podnaslov) pasus(v.podnaslov, { f: 'srednje', v: 9.4, k: 1.32, posle: 5 });
         v.telo.forEach(deo);

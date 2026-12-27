@@ -22,7 +22,7 @@ const RUBRIKE = [
 ].map(([id, ime, opis, put, vanMenija]) => ({ id, ime, opis, put: put || id, vanMenija, odeljci: [] }));
 const R = Object.fromEntries(RUBRIKE.map((r) => [r.id, r]));
 const MENI = RUBRIKE.filter((r) => !r.vanMenija);
-/* Одељци рубрике, овим редом: [id, име, адреса ако није исто што и id]. Сваки има своју страну и увек се види, и кад нема вести. Вест без одељка стоји на врху рубрике. */
+/* Одељци рубрике, овим редом: [id, име, адреса ако није исто што и id]. Вести рубрике иду заједно, у једном току, са ознаком одељка, а сваки одељак има и своју страну, која се види и кад нема вести. */
 const ODELJCI = {
   srbija: [['kim', 'Косово и Метохија', 'kosovo-i-metohija'], ['beograd', 'Београд'], ['vojvodina', 'Војводина'], ['centralna-srbija', 'Централна Србија']],
   'srpske-zemlje': [['republika-srpska', 'Република Српска'], ['crna-gora', 'Црна Гора'], ['srbi-u-susedstvu', 'Срби у суседству']],
@@ -34,7 +34,8 @@ const uOdeljku = (v, id) => v.odeljak === id || !!v.kraj?.includes(id); // kraj:
 const SVE_STRANE_ODELJAKA = Object.fromEntries(RUBRIKE.flatMap((r) => r.odeljci.map((o) => [o.id, o])));
 const odeljak = (v) => R[v.rubrika].odeljci.find((o) => o.id === v.odeljak);
 const mestoVesti = (v) => odeljak(v) || R[v.rubrika]; // име и адреса за ознаку уз вест
-const poOdeljcima = (r, vesti) => ({ opste: vesti.filter((v) => !v.odeljak), odeljci: r.odeljci.map((o) => ({ o, v: vesti.filter((v) => v.odeljak === o.id) })).filter((x) => x.v.length) });
+/* Ознаке уз вест: рубрика и одељци као везе, без оних на чијој смо страни */
+const oznake = (v, ...bez) => { const o = [R[v.rubrika], odeljak(v), ...(v.kraj || []).map((id) => SVE_STRANE_ODELJAKA[id])].filter((x) => x && !x.vanMenija && !bez.includes(x.id)); return o.length ? `<p class="oznake sitno">${o.map((x) => `<a href="${u(x.put)}">${x.ime}</a>`).join('')}</p>` : ''; };
 /* Курсна листа: ове валуте свако издање мора да има, овим редом */
 const VALUTE = { EUR: 'Евро', USD: 'Амерички долар', CHF: 'Швајцарски франак', GBP: 'Британска фунта', BAM: 'Конвертибилна марка', RUB: 'Руска рубља', CNY: 'Кинески јуан', JPY: 'Јапански јен' };
 
@@ -55,7 +56,6 @@ const zaDan = (iso) => {
   if (!veliki) throw new Error(`Календар: praznici.json нема велики празник после ${iso}`);
   return { ...d, veliki, izvor: m.izvor, postTekst: d.post ? [period?.naziv || 'Пост', POSTOVI[d.post]].filter(Boolean).join(', ') : 'Нема поста' };
 };
-const redOdeljka = (v) => R[v.rubrika]?.odeljci.findIndex((o) => o.id === v.odeljak);
 /* Провера издања: боље да градња стане него да изађе покварена страна */
 for (const b of IZDANJA) {
   const ids = b.vesti.map((v) => v.id), gde = `Издање ${b.broj}: `;
@@ -104,7 +104,7 @@ const e = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<'
 const saPostom = (s) => { const m = LIST.elektronskaAdresa, t = e(s).replaceAll('{posta}', m); return m ? t.replaceAll(m, `<a href="mailto:${m}">${m}</a>`) : t; };
 const MESECI = 'јануар фебруар март април мај јун јул август септембар октобар новембар децембар'.split(' ');
 const DANI = 'недеља понедељак уторак среда четвртак петак субота'.split(' ');
-for (const b of IZDANJA) b.vesti.sort((x, y) => RUBRIKE.indexOf(R[x.rubrika]) - RUBRIKE.indexOf(R[y.rubrika]) || redOdeljka(x) - redOdeljka(y)); // редослед рубрика и одељака, унутра како је у подацима
+for (const b of IZDANJA) b.vesti.sort((x, y) => RUBRIKE.indexOf(R[x.rubrika]) - RUBRIKE.indexOf(R[y.rubrika])); // редослед рубрика, унутра како је у подацима
 
 const deoDatuma = (iso) => iso.split('-').map(Number);
 const datum = (iso, saDanom = true) => { const [g, m, d] = deoDatuma(iso); return `${saDanom ? DANI[new Date(Date.UTC(g, m - 1, d)).getUTCDay()] + ', ' : ''}${d}. ${MESECI[m - 1]} ${g}.`; };
@@ -220,9 +220,9 @@ ${p ? `<section class="container uz-liniju">${linija}<div class="prikaz">${p.t =
 <section class="container uz-liniju">${linija}<div class="tri">${tri.map((v) => `<article>${slika(v, { put: u(vestPut(b, v)), sizes: '(max-width: 60rem) 100vw, 420px', opis: false })}${veza(b, v, 2)}<p>${e(najava(v))}</p><p class="sitno uz-rubriku"><a class="tiha" href="${u(mestoVesti(v).put)}">${mestoVesti(v).ime}</a>${vremeTag(b, v, v.objavljeno)}</p></article>`).join('')}</div></section>
 <section class="container depesa-najava">${linija}<div><div><h2><a href="${u('depesa')}">Дневна депеша</a></h2><p class="podnaslov">Преглед најважнијих вести дана.</p><p class="ulaz">${ulaz(b)}</p></div>${misao(b)}</div></section>
 <section class="container" aria-label="Преглед по рубрикама">${MENI.map((r) => {
-    const v = b.vesti.filter((x) => x.rubrika === r.id && !gore.has(x)), { opste, odeljci } = poOdeljcima(r, v);
-    const red = (vesti, n) => `<ul>${vesti.slice(0, 3).map((x) => `<li>${vremeTag(b, x, x.objavljeno)}${veza(b, x, n)}</li>`).join('')}</ul>`;
-    return v.length || r.odeljci.length ? `<div class="rub"><h2><a href="${u(r.put)}">${r.ime}</a></h2><div>${opste.length ? red(opste, 3) : ''}${odeljci.map(({ o, v: w }) => `<div class="odeljak"><h3 class="odeljak-ime"><a href="${u(o.put)}">${o.ime}</a></h3>${red(w, 4)}</div>`).join('')}${r.odeljci.length ? `<p class="sitno jos-odeljci">${odeljci.length ? 'Још' : 'Одељци'}: ${r.odeljci.filter((o) => !odeljci.some((x) => x.o === o)).map((o) => `<a href="${u(o.put)}">${o.ime}</a>`).join(', ')}</p>` : ''}</div></div>` : '';
+    const v = b.vesti.filter((x) => x.rubrika === r.id && !gore.has(x)), prve = v.slice(0, 3);
+    for (const o of r.odeljci) { const x = v.find((y) => y.odeljak === o.id); if (x && !prve.some((y) => y.odeljak === o.id)) prve.push(x); } // сваки одељак са вестима бар једном
+    return v.length || r.odeljci.length ? `<div class="rub"><h2><a href="${u(r.put)}">${r.ime}</a></h2><div>${prve.length ? `<ul>${prve.map((x) => `<li>${vremeTag(b, x, x.objavljeno)}<div>${veza(b, x, 3)}${oznake(x, r.id)}</div></li>`).join('')}</ul>` : ''}${r.odeljci.length ? `<p class="sitno jos-odeljci">Одељци: ${r.odeljci.map((o) => `<a href="${u(o.put)}">${o.ime}</a>`).join(', ')}</p>` : ''}</div></div>` : '';
   }).join('')}</section>
 ${dani ? `<section class="traka-vreme"><div class="container"><h2><a href="${u(vestPut(b, vreme))}">${e(vreme.naslov)}</a></h2><ul class="dani">${dani.redovi.slice(1, 5).map((d) => `<li><p>${e(d[0])}</p><b>${e(d[2])} °C</b><p class="sitno">Јутро ${e(d[1])} °C. ${e(veliko(d[3]))}.</p></li>`).join('')}</ul>${mesta ? `<p class="mesta"><b>${e(mesta.mesta)}, највише данас:</b> ${mesta.redovi.slice(1).map((r) => `<span>${e(r[0])} ${e(r[1].split(' до ')[1])} °C</span>`).join(', ')}.</p>` : ''}${uzDanHtml(b, 2)}</div></section>` : `<section class="traka-vreme"><div class="container">${uzDanHtml(b, 2)}</div></section>`}`);
 }
@@ -230,16 +230,14 @@ ${dani ? `<section class="traka-vreme"><div class="container"><h2><a href="${u(v
 IZDANJA.forEach((b, i) => { // Дневна депеша: цело издање на једној страни, са садржајем
   const nov = IZDANJA[i - 1], star = IZDANJA[i + 1], opis = `Издање бр. ${br(b)}, ${b.mesto}, ${datum(b.datum)}`;
   const rub = RUBRIKE.map((r) => ({ r, v: b.vesti.filter((x) => x.rubrika === r.id) })).filter((x) => x.v.length || (x.r.id === 'sport' && imaPrvenstva(b)));
-  const stavke = (vesti) => vesti.map((x) => `<li><a href="#v-${x.id}">${e(x.naslov)}</a></li>`).join('');
-  const clanci = (vesti, n) => vesti.map((x) => `<article id="v-${x.id}">${veza(b, x, n)}${x.podnaslov ? `<p class="podnaslov">${e(x.podnaslov)}</p>` : ''}${slika(x)}<div class="tekst">${x.telo.map((d) => deo(d, n + 1)).join('')}</div>${izvor(x, `Објављено у ${x.objavljeno}${x.izmenjeno ? `, измењено у ${x.izmenjeno}` : ''}. `)}</article>`).join('');
   const susedi = nov || star ? `<p class="brojevi-veze">${star ? `<a class="veza" href="${u('depesa/' + br(star))}">Претходно издање</a>` : ''}${nov ? `<a class="veza" href="${u(i === 1 ? 'depesa' : 'depesa/' + br(nov))}">Следеће издање</a>` : ''}</p>` : '';
   const html = `
 <section class="container vrh-strane"><h1>Дневна депеша</h1><p class="podnaslov">${opis}</p>
   <p class="sitno">${napomena(b)}</p><p class="brojevi-veze">${pdf(b)}<span class="sitno" role="status" data-pdf-poruka></span></p>${susedi}${misao(b)}</section>
 <div class="container"><div class="depesa">
 <nav class="sadrzaj" aria-label="Садржај издања"><button type="button" class="sadrzaj-dugme" aria-expanded="false" aria-controls="sadrzaj-spisak"><span>Садржај</span><span class="gde">${rub[0].r.ime}</span></button>
-  <ol id="sadrzaj-spisak">${rub.map(({ r, v }) => `<li data-r="r-${r.id}"><a href="#r-${r.id}">${r.ime}</a><ol${v.some((x) => x.odeljak) ? ' class="ima-od"' : ''}>${r.id === 'sport' && imaPrvenstva(b) ? '<li><a href="#v-prvenstva">Три првенства</a></li>' : ''}${(({ opste, odeljci }) => stavke(opste) + odeljci.map(({ o, v: w }) => `<li class="od"><a href="#o-${o.id}">${o.ime}</a></li>${stavke(w)}`).join(''))(poOdeljcima(r, v))}</ol></li>`).join('')}<li data-r="r-dan"><a href="#r-dan">Курсна листа и календар</a></li><li data-r="r-izvori"><a href="#r-izvori">Коришћени извори</a></li></ol></nav>
-<div class="izdanje-tekst">${rub.map(({ r, v }) => `<section class="grupa" id="r-${r.id}">${linija}<h2>${r.vanMenija ? r.ime : `<a href="${u(r.put)}">${r.ime}</a>`}</h2>${r.id === 'sport' && imaPrvenstva(b) ? `<article id="v-prvenstva"><h3>Три првенства</h3>${prvenstva(b, { n: 4, skupljeno: true })}</article>` : ''}${(({ opste, odeljci }) => clanci(opste, 3) + odeljci.map(({ o, v: w }) => `<div class="odeljak" id="o-${o.id}"><h3 class="odeljak-ime"><a href="${u(o.put)}">${o.ime}</a></h3>${clanci(w, 4)}</div>`).join(''))(poOdeljcima(r, v))}</section>`).join('')}
+  <ol id="sadrzaj-spisak">${rub.map(({ r, v }) => `<li data-r="r-${r.id}"><a href="#r-${r.id}">${r.ime}</a><ol>${r.id === 'sport' && imaPrvenstva(b) ? '<li><a href="#v-prvenstva">Три првенства</a></li>' : ''}${v.map((x) => `<li><a href="#v-${x.id}">${e(x.naslov)}</a></li>`).join('')}</ol></li>`).join('')}<li data-r="r-dan"><a href="#r-dan">Курсна листа и календар</a></li><li data-r="r-izvori"><a href="#r-izvori">Коришћени извори</a></li></ol></nav>
+<div class="izdanje-tekst">${rub.map(({ r, v }) => `<section class="grupa" id="r-${r.id}">${linija}<h2>${r.vanMenija ? r.ime : `<a href="${u(r.put)}">${r.ime}</a>`}</h2>${r.id === 'sport' && imaPrvenstva(b) ? `<article id="v-prvenstva"><h3>Три првенства</h3>${prvenstva(b, { n: 4, skupljeno: true })}</article>` : ''}${v.map((x) => `<article id="v-${x.id}">${oznake(x, r.id)}${veza(b, x, 3)}${x.podnaslov ? `<p class="podnaslov">${e(x.podnaslov)}</p>` : ''}${slika(x)}<div class="tekst">${x.telo.map((d) => deo(d, 4)).join('')}</div>${izvor(x, `Објављено у ${x.objavljeno}${x.izmenjeno ? `, измењено у ${x.izmenjeno}` : ''}. `)}</article>`).join('')}</section>`).join('')}
 <section class="grupa" id="r-dan">${linija}<h2>Курсна листа и календар</h2>${uzDanHtml(b, 3)}</section>
 <section class="grupa" id="r-izvori">${linija}<h2>Коришћени извори</h2><ul class="izvori">${b.izvori.map((x) => `<li>${e(x)}</li>`).join('')}</ul></section></div>
 </div></div>`;
@@ -262,9 +260,8 @@ IZDANJA.forEach((b, i) => { // Дневна депеша: цело издање 
   });
 });
 
-const izRubrike = (x, matica) => (matica && x.rubrika !== matica.id ? `<p class="sitno"><a class="tiha" href="${u(R[x.rubrika].put)}">${R[x.rubrika].ime}</a></p>` : '');
-const sPrvom = (b, v, n = 3, matica = null) => { const x = v.find((y) => y.slika); return x ? `<article class="sa-slikom">${slika(x, { put: u(vestPut(b, x)), sizes: '(max-width: 60rem) 100vw, 640px', opis: false })}<div>${veza(b, x, n)}<p>${e(najava(x))}</p>${kad(b, x)}${izRubrike(x, matica)}</div></article>` : ''; };
-const redVesti = (b, v, n = 3, matica = null) => `${sPrvom(b, v, n, matica)}<ul class="redovi">${v.filter((x) => x !== v.find((y) => y.slika)).map((x) => `<li>${veza(b, x, n)}<div><p>${e(najava(x))}</p>${kad(b, x)}${izRubrike(x, matica)}</div></li>`).join('')}</ul>`;
+const sPrvom = (b, v, ovde) => { const x = v.find((y) => y.slika); return x ? `<article class="sa-slikom">${slika(x, { put: u(vestPut(b, x)), sizes: '(max-width: 60rem) 100vw, 640px', opis: false })}<div>${veza(b, x, 3)}<p>${e(najava(x))}</p>${kad(b, x)}${oznake(x, ovde)}</div></article>` : ''; };
+const redVesti = (b, v, ovde) => { const ostale = v.filter((x) => x !== v.find((y) => y.slika)); return `${sPrvom(b, v, ovde)}${ostale.length ? `<ul class="redovi">${ostale.map((x) => `<li>${veza(b, x, 3)}<div><p>${e(najava(x))}</p>${kad(b, x)}${oznake(x, ovde)}</div></li>`).join('')}</ul>` : ''}`; };
 const sPrv = IZDANJA.find(imaPrvenstva);
 const STRANE_RUBRIKA = MENI.flatMap((r) => [r, ...r.odeljci.map((o) => ({ ...o, uRubrici: r, odeljci: [], opis: '' }))]);
 /* Ред са везама: рубрика и сви њени одељци, исти на свакој од тих страна */
@@ -272,17 +269,10 @@ const redOdeljaka = (r, ovde) => `<nav class="odeljci-red" aria-label="Одељ�
 for (const r of STRANE_RUBRIKA) { // Рубрике и одељци, последњих седам издања која имају такве вести
   const matica = r.uRubrici || r, jeste = (x) => (r.uRubrici ? uOdeljku(x, r.id) : x.rubrika === r.id || r.odeljci.some((o) => uOdeljku(x, o.id)));
   const dani = IZDANJA.map((b) => ({ b, v: b.vesti.filter(jeste) })).filter((x) => x.v.length || (matica.odeljci.length && x.b === NAJNOVIJE)).slice(0, IZDANJA_U_RUBRICI);
-  const nema = '<p class="nema-vesti">Данас нема вести из овог одељка.</p>';
-  const sadrzajDana = (b, v) => {
-    if (r.uRubrici) return v.length ? redVesti(b, v, 3, matica) : nema;
-    if (!r.odeljci.length) return redVesti(b, v);
-    const opste = v.filter((x) => x.rubrika === r.id && !x.odeljak);
-    return (opste.length ? redVesti(b, opste) : '') + r.odeljci.map((o) => ({ o, w: v.filter((x) => uOdeljku(x, o.id)) })).filter(({ w }) => w.length || b === NAJNOVIJE).map(({ o, w }) => `<div class="odeljak"><h3 class="odeljak-ime"><a href="${u(o.put)}">${o.ime}</a></h3>${w.length ? redVesti(b, w, 4, r) : nema}</div>`).join('');
-  };
   dodaj(r.put, r.ime, `${r.ime} у листу Савез: ${r.opis ? r.opis.replace(/^.(?=[а-яђјљњћџ])/, (x) => x.toLowerCase()) : 'најважније вести дана.'}`, `
 <section class="container vrh-strane"><h1>${r.ime}</h1>${r.opis ? `<p class="podnaslov">${r.opis}</p>` : ''}${matica.odeljci.length ? redOdeljaka(matica, r.put) : ''}</section>
 ${r.id === 'sport' && sPrv ? `<section class="container dan">${linija}<div class="dan-vrh"><h2>Три првенства</h2><p class="skok">${sPrv.prvenstva.map((l) => `<a class="veza" href="#liga-${l.id}">${e(l.kratko)}</a>`).join('')}<a class="veza" href="#liga-vesti">Вести</a></p></div>${prvenstva(sPrv, { n: 3, sidro: 'liga-' })}</section>` : ''}
-${dani.length ? dani.map(({ b, v }, i) => `<section class="container dan"${r.id === 'sport' && !i ? ' id="liga-vesti"' : ''}>${linija}<div class="dan-vrh"><h2><a href="${u('depesa/' + br(b))}">${veliko(datum(b.datum))}</a></h2><a class="veza" href="${u('depesa/' + br(b))}">Отвори цео дневни лист</a></div>${sadrzajDana(b, v)}</section>`).join('') : `<section class="container">${linija}<div class="prazno"><p class="podnaslov">${r.id === 'analize' ? `У издању бр. ${br(NAJNOVIJE)} нема анализа. Тумачења ће стајати овде, јасно означена и одвојена од вести.` : 'У последњим издањима нема вести из ове рубрике.'}</p><a class="veza" href="${u('depesa')}">Отвори Дневну депешу</a></div></section>`}
+${dani.length ? dani.map(({ b, v }, i) => `<section class="container dan"${r.id === 'sport' && !i ? ' id="liga-vesti"' : ''}>${linija}<div class="dan-vrh"><h2><a href="${u('depesa/' + br(b))}">${veliko(datum(b.datum))}</a></h2><a class="veza" href="${u('depesa/' + br(b))}">Отвори цео дневни лист</a></div>${v.length ? redVesti(b, v, r.id) : `<p class="nema-vesti">Данас нема вести из ${r.uRubrici ? 'овог одељка' : 'ове рубрике'}.</p>`}</section>`).join('') : `<section class="container">${linija}<div class="prazno"><p class="podnaslov">${r.id === 'analize' ? `У издању бр. ${br(NAJNOVIJE)} нема анализа. Тумачења ће стајати овде, јасно означена и одвојена од вести.` : 'У последњим издањима нема вести из ове рубрике.'}</p><a class="veza" href="${u('depesa')}">Отвори Дневну депешу</a></div></section>`}
 ${IZDANJA.length > IZDANJA_U_RUBRICI ? `<section class="container"><a class="veza" href="${u('arhiva')}">Старија издања су у Архиви</a></section>` : ''}`, matica.put);
 }
 
