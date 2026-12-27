@@ -56,9 +56,22 @@ const zaDan = (iso) => {
   if (!veliki) throw new Error(`Календар: praznici.json нема велики празник после ${iso}`);
   return { ...d, veliki, izvor: m.izvor, postTekst: d.post ? [period?.naziv || 'Пост', POSTOVI[d.post]].filter(Boolean).join(', ') : 'Нема поста' };
 };
+/* Терминологија о Косову и Метохији, по Уређивачкој политици. Наводи под знацима навода остају дословни. */
+const TERMINI = [
+  [/(?:(?:Основн|Апелацион|Врховн|Специјалн|Уставн)[а-я]* )?[Сс]уд[а-я]* у Приштини/, 'такозвани суд у Приштини'], [/[Пп]риштинск[а-я]* суд|[Сс]уд[а-я]* Косова/, 'такозвани суд у Приштини'],
+  [/[Пп]риштинск[а-я]* тужила|(?:[А-Яа-я]+ )?[Тт]ужила[а-яћ]* у Приштини/, 'такозвано тужилаштво у Приштини'], [/[Кк]осовск[а-я]* полициј/, 'такозвана косовска полиција'],
+  [/[Кк]осовск[а-я]* безбедносн/, 'такозване Косовске безбедносне снаге'], [/Независн[а-я]* комисиј[а-я]* за медије/, 'такозвана Независна комисија за медије у Приштини'],
+  [/[Пп]риштинск[а-я]* (?:полициј|министар|скупштин|влад)|[Кк]осовск[а-я]* (?:власт|влад|министар|скупштин|премијер|председни|суд|тужила)/, 'привремене институције у Приштини'],
+  [/Косов(?:о|а|у|ом)(?! и Метохиј| Пољ| [Оо]нлајн)/, 'Косово и Метохија'],
+];
+const bezNavoda = (t) => t.replace(/„[^“”]*[“”]/g, '„“').replace(/[Тт]акозван[а-яђјљњћџ]*(?: [А-Яа-яЂ-џ]+){1,4}/g, ''); // без навода и без облика који већ имају „такозвани“
+const sviTekstovi = (x) => (typeof x === 'string' ? [x] : Array.isArray(x) ? x.flatMap(sviTekstovi) : x && typeof x === 'object' ? Object.entries(x).filter(([k]) => !/^(id|adres|izvorVeza|licenca|autor)/.test(k)).flatMap(([, v]) => sviTekstovi(v)) : []);
+const proveriTermine = (gde, x) => { for (const t of sviTekstovi(x)) for (const [oblik, treba] of TERMINI) { const n = bezNavoda(t).match(oblik); if (n) throw new Error(`${gde}пише „${n[0]}“, а треба „${treba}“ (терминологија из Уређивачке политике): ${t.slice(0, 90)}`); } };
+
 /* Провера издања: боље да градња стане него да изађе покварена страна */
 for (const b of IZDANJA) {
   const ids = b.vesti.map((v) => v.id), gde = `Издање ${b.broj}: `;
+  proveriTermine(gde, [b.vesti, b.naslovna]);
   if (new Set(ids).size !== ids.length) throw new Error(gde + 'две вести имају исти id');
   for (const v of b.vesti) {
     if (!R[v.rubrika]) throw new Error(gde + v.id + ' има непознату рубрику ' + v.rubrika);
