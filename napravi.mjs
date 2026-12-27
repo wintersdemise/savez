@@ -239,7 +239,9 @@ const imaPrvenstva = (b) => !!b.prvenstva?.length;
 
 /* Странице: svaka враћа { put, naslov, opis, tek, html } */
 const strane = [];
-const dodaj = (put, naslov, opis, html, tek = put, jos = {}) => strane.push({ put, naslov, opis, html, tek, ...jos });
+/* Свака веза ван Савеза отвара се у новој картици, а читачу екрана се то каже. Унутрашње везе остају у истој */
+const spoljne = (html) => html.replace(/<a ([^>]*?)href="(https?:\/\/[^"]+)"([^>]*)>([\s\S]*?)<\/a>/g, (cela, pre, adresa, posle, tekst) => (adresa.startsWith(LIST.adresa + '/') || adresa === LIST.adresa ? cela : `<a ${pre}href="${adresa}"${posle} target="_blank" rel="noopener">${tekst}<span class="visually-hidden"> (нова картица)</span></a>`));
+const dodaj = (put, naslov, opis, html, tek = put, jos = {}) => strane.push({ put, naslov, opis, html: spoljne(html), tek, ...jos });
 
 { // Насловна
   const b = NAJNOVIJE, po = (id) => b.vesti.find((v) => v.id === id), g = po(b.naslovna.glavna), p = b.naslovna.prikaz;
