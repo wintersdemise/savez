@@ -140,7 +140,15 @@ main > section.depesa-najava { padding-top: var(--space-2xl); }
 .odeljak-ime { font-family: var(--font-display); font-weight: var(--display-weight); font-size: clamp(1.5rem, 1.1vw + 1rem, 2rem); line-height: 1.15; letter-spacing: var(--tracking-display); }
 .odeljak-ime a { text-decoration: none; } .odeljak-ime a:hover { color: var(--color-accent); text-decoration: underline 1px var(--color-hover); }
 .odeljak-ime::before { content: ""; display: block; width: 3rem; height: 3px; margin-bottom: var(--space-sm); background: var(--color-mark); }
-.dan .odeljak { margin-top: var(--space-xl); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); scroll-margin-top: var(--space-md); }
+.dan .odeljak { margin-top: var(--space-xl); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.odeljci-red { margin-top: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.odeljci-red ul { display: flex; flex-wrap: wrap; gap: 0 var(--space-xl); }
+.odeljci-red a { display: inline-flex; align-items: center; min-height: 48px; text-decoration: none; border-bottom: 3px solid transparent; margin-bottom: -1px; } .odeljci-red a:hover { color: var(--color-accent); border-bottom-color: var(--color-rule-2); }
+.odeljci-red [aria-current="page"] { color: var(--color-accent); font-weight: 500; border-bottom-color: var(--color-mark); }
+.nema-vesti { margin-top: var(--space-md); font-size: var(--text-read); color: var(--color-muted); } .dan-vrh + .nema-vesti { margin-top: var(--space-lg); }
+.jos-odeljci { margin-top: var(--space-lg); } .jos-odeljci a { display: inline-block; padding-block: var(--space-2xs); }
+.dopune { margin-top: var(--space-lg); padding-bottom: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); } .dopune h2 { font-family: var(--font-body); font-size: var(--text-md); font-weight: 500; letter-spacing: 0; line-height: 1.4; }
+.dopune li { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); align-items: baseline; margin-top: var(--space-xs); } .dopune time { font-size: var(--text-sm); color: var(--color-label); font-variant-numeric: tabular-nums; }
 .dan .dan-vrh + .odeljak { margin-top: var(--space-lg); }
 .rub .odeljak-ime { margin-bottom: var(--space-md); font-size: 1.375rem; } .rub ul + .odeljak, .rub .odeljak + .odeljak { margin-top: var(--space-xl); }
 .dan .odeljak-ime { font-size: var(--text-section); }
@@ -426,6 +434,7 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
   .kal-legenda > span:last-child { display: none; } .kal-dan { min-height: 21rem; }
 }
 @media (max-width: 40rem) {
+  .odeljci-red ul { gap: 0 var(--space-lg); } .odeljci-red a { min-height: 44px; }
   .sa-slikom { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-md); }
   .pomocni .tema span { display: none; }
   .redovi > li { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xs); }
