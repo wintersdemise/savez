@@ -232,7 +232,7 @@ const VEZE = [...MENI.map((r) => [r.put, r.ime]), ['depesa', 'Дневна де�
 const DODATNE = [['arhiva', 'Архива'], ['o-nama', 'О нама'], ['uredjivacka-politika', 'Уређивачка политика'], ['impresum', 'Импресум'], ['ispravke', 'Исправке'], ['kontakt', 'Контакт']];
 const omotStrane = (s, koren, { glava = '', kraj = '' } = {}) => {
   const a = ([h, t], k = '') => `<li${k}><a href="${u(h)}"${h === s.tek ? ' aria-current="page"' : ''}>${t}</a></li>`;
-  const naslov = s.naslov ? `${s.naslov} | Савез` : `Савез | ${LIST.slogan}`;
+  const naslov = s.naslov ? `${s.naslov} | Савез` : `Савез | ${LIST.vrsta}`;
   const put = s.glavna || s.put, adresa = `${LIST.adresa}/${put ? put + '/' : ''}`;
   return `<!DOCTYPE html>
 <html lang="sr-Cyrl">
@@ -248,11 +248,11 @@ const omotStrane = (s, koren, { glava = '', kraj = '' } = {}) => {
 <meta property="og:type" content="${s.clanak ? 'article' : 'website'}">
 ${s === NEMA ? '<meta name="robots" content="noindex">' : `<meta property="og:url" content="${adresa}">
 <link rel="canonical" href="${adresa}">`}
-<meta property="og:image" content="${LIST.adresa}/slike/deljenje.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Савез. ${e(LIST.slogan)}">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="${LIST.adresa}/slike/logo-kvadrat.png">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="400">
+<meta property="og:image:alt" content="Лого листа Савез">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="${koren}slike/ikona.png">
 <script>document.documentElement.classList.add('js'); try { const m = localStorage.getItem('savez-tema'); if (m === 'light' || m === 'dark') document.documentElement.dataset.mode = m; } catch {}</script>
 <link rel="stylesheet" href="${koren}savez.css?v=${VERZIJA}">
