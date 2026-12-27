@@ -68,7 +68,12 @@ const TERMINI = [
 const cistaAdresa = (a) => { try { const x = new URL(a); return x.protocol === 'https:' && !/[?&](utm_|fbclid|gclid|mc_)/.test(a); } catch { return false; } };
 const bezNavoda = (t) => t.replace(/„[^“”]*[“”]/g, '„“').replace(/[Тт]акозван[а-яђјљњћџ]*(?: [А-Яа-яЂ-џ]+){1,4}/g, ''); // без навода и без облика који већ имају „такозвани“
 const sviTekstovi = (x) => (typeof x === 'string' ? [x] : Array.isArray(x) ? x.flatMap(sviTekstovi) : x && typeof x === 'object' ? Object.entries(x).filter(([k]) => !/^(id|adres|izvorVeza|licenca|autor)/.test(k)).flatMap(([, v]) => sviTekstovi(v)) : []);
+/* Функције и звања иду у општем облику. „Председници“ је и множина, а „посланица“ и писмо цркве, па то двоје провера не хвата */
+const ZVANJA = /(?<![а-яђјљњћџ])(?:(?:пот)?председниц[аеуо]|(?:градо)?начелниц[аеуо]|уредниц[аеуо]|наставниц[аеуо]|саветниц[аеуо]|заступниц[аеуо]|повереница|научниц[аеуо]|учитељиц|судиниц|адвокатиц|(?:премијер|министар|директор|професор|лекар|доктор|гувернер|новинар|аутор|секретар|портпарол|судиј|амбасадор|канцелар|тренер|координатор|менаџер|инспектор|редитељ|инжењер)к(?:а|е|у|ом|ама)(?![а-яђјљњћџ])|посланикињ|првакињ|војникињ|[а-яђјљњћџ]*(?:лошк|тк)ињ)[а-яђјљњћџ]*/i;
+const proveriZvanja = (gde, x) => { for (const t of sviTekstovi(x)) { const n = t.replace(/„[^“”]*[“”]/g, '„“').match(ZVANJA); if (n && !/^[А-ЯЂЈЉЊЋЏ].*тк?ињ/.test(n[0])) throw new Error(`${gde}пише „${n[0]}“, а функције и звања иду у општем облику: ${t.slice(0, 90)}`); } };
 const proveriTermine = (gde, x) => { for (const t of sviTekstovi(x)) for (const [oblik, treba] of TERMINI) { const n = bezNavoda(t).match(oblik); if (n) throw new Error(`${gde}пише „${n[0]}“, а треба „${treba}“ (терминологија из Уређивачке политике): ${t.slice(0, 90)}`); } };
+
+proveriZvanja('Стране: ', [STRANICE, LIST]);
 
 /* Ток догађаја (блок tok): за вест која траје. Уноси иду најновији горе, по дану и сату; без datum важи дан издања. */
 const tokVesti = (b, v) => { const t = v.telo.find((d) => d?.t === 'tok'); return t ? t.redovi.map((r) => ({ ...r, datum: r.datum || b.datum })).sort((x, y) => (y.datum + y.sat.padStart(5, '0')).localeCompare(x.datum + x.sat.padStart(5, '0'))) : []; };
@@ -76,6 +81,7 @@ const tokVesti = (b, v) => { const t = v.telo.find((d) => d?.t === 'tok'); retur
 for (const b of IZDANJA) {
   const ids = b.vesti.map((v) => v.id), gde = `Издање ${b.broj}: `;
   proveriTermine(gde, [b.vesti, b.naslovna]);
+  proveriZvanja(gde, b);
   if (new Set(ids).size !== ids.length) throw new Error(gde + 'две вести имају исти id');
   for (const v of b.vesti) {
     if (!R[v.rubrika]) throw new Error(gde + v.id + ' има непознату рубрику ' + v.rubrika);
