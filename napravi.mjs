@@ -184,6 +184,18 @@ const e = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<'
 const saPostom = (s) => { const m = LIST.elektronskaAdresa, t = e(s).replaceAll('{posta}', m); return m ? t.replaceAll(m, `<a href="mailto:${m}">${m}</a>`) : t; };
 const MESECI = 'јануар фебруар март април мај јун јул август септембар октобар новембар децембар'.split(' ');
 const DANI = 'недеља понедељак уторак среда четвртак петак субота'.split(' ');
+/* Вест са више саговорника: пре првог разговора стоји списак ко је дао изјаве, свако са везом ка свом разговору. Прави се сам, из поља govori и potpis */
+for (const b of IZDANJA) for (const v of b.vesti) {
+  const i = v.telo.findIndex((d) => d?.t === 'intervju'), svi = v.telo.filter((d) => d?.t === 'intervju');
+  if (svi.length < 2) continue;
+  const redovi = svi.map((d, k) => {
+    const m = v.telo[v.telo.indexOf(d) - 1], sidro = `${v.id}-izjava-${k + 1}`;
+    if (m?.t !== 'medjunaslov' || !d.govori || !d.potpis.startsWith(d.govori + ', ')) throw new Error(`Издање ${b.broj}: ${v.id}: разговор мора да има међунаслов испред, а potpis да почиње именом из govori и зарезом`);
+    m.sidro = sidro;
+    return { ime: d.govori, uloga: d.potpis.slice(d.govori.length + 2), sidro };
+  });
+  v.telo.splice(i - 1, 0, { t: 'govornici', uvod: 'Изјаве за САВЕЗ дали су:', redovi });
+}
 for (const b of IZDANJA) for (const v of b.vesti) { const p = portretIshoda(v); if (p) v.slika = { ...p, portret: true }; }
 for (const b of IZDANJA) b.vesti.sort((x, y) => RUBRIKE.indexOf(R[x.rubrika]) - RUBRIKE.indexOf(R[y.rubrika])); // редослед рубрика, унутра како је у подацима
 
@@ -261,7 +273,8 @@ const deo = (b, n = 2) => {
   if (b.t === 'impresum') return deo(impresum());
   if (b.t === 'kontakt') return deo(kontakt());
   if (b.t === 'pasus') return `<p>${b.veze.reduce((t, [ime, a]) => { if (b.tekst.split(ime).length !== 2 || !cistaAdresa(a)) throw new Error('Пасус: „' + ime + '“ мора да стоји тачно једном, уз чисту адресу'); return t.replace(e(ime), () => `<a href="${e(a)}">${e(ime)}</a>`); }, e(b.tekst))}</p>`;
-  if (b.t === 'medjunaslov') return `<h${n}>${e(b.tekst)}</h${n}>`;
+  if (b.t === 'medjunaslov') return `<h${n}${b.sidro ? ` id="${b.sidro}"` : ''}>${e(b.tekst)}</h${n}>`;
+  if (b.t === 'govornici') return `<p>${e(b.uvod)}</p><ul class="lista govornici">${b.redovi.map((r) => `<li><a href="#${r.sidro}"><b>${e(r.ime)}</b></a>, ${e(r.uloga)}</li>`).join('')}</ul>`;
   if (b.t === 'lista') return `<ul class="lista">${b.stavke.map((x) => `<li>${e(x)}</li>`).join('')}</ul>`;
   if (b.t === 'tok') return `<section class="tok-dana"${n === 2 ? ' id="tok"' : ''}><h${n}>${e(b.naslov || 'Ток догађаја')}</h${n}>${tokHtml(b.uneseno, n + 1)}</section>`;
   if (b.t === 'stavovi') return `<section class="stavovi"><h${n + 1}>${e(b.naslov)}</h${n + 1}><dl>${b.redovi.map((r) => `<div><dt>${e(r.tema)}</dt><dd>${e(r.tekst)}${r.izvor.length ? ` <span class="sitno">${r.izvor.map(([ime, a]) => `<a href="${e(a)}">${e(ime)}</a>`).join(', ')}</span>` : ''}</dd></div>`).join('')}</dl>${b.napomena ? `<p class="sitno">${e(b.napomena)}</p>` : ''}</section>`;
@@ -413,7 +426,7 @@ ${liga(sPrv)}<section class="container"${r.id === 'sport' ? ' id="liga-vesti"' :
 }
 
 /* Претрага: подаци су по месецима, да се у прегледач не вуче цела архива. Тражи savez.js, у самом прегледачу читаоца */
-const tekstVesti = (v) => v.telo.flatMap((d) => { if (typeof d === 'string') return [d]; if (d.t === 'stubici') return []; if (d.t === 'gradovi') return svaMesta(d).map((m) => m.ime); if (d.t === 'ispravke') return d.redovi.map((r) => r.tekst); if (d.t === 'ispravljena') return []; if (d.t === 'intervju') return [...d.redovi.flatMap((r) => [r.pitanje, ...r.odgovor]), d.potpis]; if (d.t === 'stavovi') return d.redovi.flatMap((x) => [x.tema, x.tekst]); if (d.t === 'tok') return (d.uneseno || d.redovi).map((x) => x.tekst); return [d.naslov, ...[d.redovi || []].flat(3).filter((x) => typeof x === 'string'), d.ishod]; }).filter(Boolean).join(' ');
+const tekstVesti = (v) => v.telo.flatMap((d) => { if (typeof d === 'string') return [d]; if (d.t === 'stubici') return []; if (d.t === 'gradovi') return svaMesta(d).map((m) => m.ime); if (d.t === 'ispravke') return d.redovi.map((r) => r.tekst); if (d.t === 'ispravljena' || d.t === 'govornici') return []; if (d.t === 'intervju') return [...d.redovi.flatMap((r) => [r.pitanje, ...r.odgovor]), d.potpis]; if (d.t === 'stavovi') return d.redovi.flatMap((x) => [x.tema, x.tekst]); if (d.t === 'tok') return (d.uneseno || d.redovi).map((x) => x.tekst); return [d.naslov, ...[d.redovi || []].flat(3).filter((x) => typeof x === 'string'), d.ishod]; }).filter(Boolean).join(' ');
 const PRETRAGA = {};
 for (const b of IZDANJA) (PRETRAGA[b.datum.slice(0, 7)] ??= []).push(...b.vesti.map((v) => ({ p: vestPut(b, v), n: v.naslov, j: najava(v), t: [v.podnaslov !== najava(v) && v.podnaslov, tekstVesti(v)].filter(Boolean).join(' '), o: [R[v.rubrika], odeljak(v), ...(v.kraj || []).map((id) => SVE_STRANE_ODELJAKA[id])].filter(Boolean).map((x) => x.ime), d: b.datum, s: v.objavljeno })));
 const MESECI_PRETRAGE = Object.keys(PRETRAGA).sort().reverse();

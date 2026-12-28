@@ -253,6 +253,7 @@ main > section.traka-vreme { padding-top: var(--space-2xl); }
 
 /* Разговор: питање словом за наслове, одговор обично, са бордо цртицом испред. Ко говори виде читачи екрана, а при копирању се не преноси */
 .tekst > .pitanje { margin-top: var(--space-xl); font-family: var(--font-display); font-weight: var(--display-weight); line-height: 1.35; letter-spacing: -0.008em; } .tekst > h2 + .pitanje { margin-top: var(--space-md); } .tekst > .odgovor { margin-top: var(--space-xs); }
+.govornici b { font-weight: 500; } .tekst > [id*="-izjava-"] { scroll-margin-top: var(--space-2xl); }
 .odgovor::before { content: ""; display: inline-block; width: 1.1em; height: 3px; margin-right: 0.45em; vertical-align: 0.24em; background: var(--color-mark); }
 .za-citac { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; user-select: none; -webkit-user-select: none; }
 
