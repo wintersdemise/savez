@@ -1,0 +1,577 @@
+{
+ "broj": 2,
+ "datum": "2026-12-28",
+ "mesto": "Београд и Косовска Митровица",
+ "naslovna": {
+  "glavna": "izbori",
+  "istaknute": [
+   "kuba",
+   "baric",
+   "cipovi"
+  ],
+  "prikaz": {
+   "t": "rezultati",
+   "ciji": "РИК-а",
+   "obradjeno": 98.65,
+   "jedinica": "бирачких места, 8.195 од 8.307",
+   "presek": "8.16",
+   "redovi": [
+    ["Радомир Саичић", 84.75],
+    ["Ивица Дачић", 8.51],
+    ["Богољуб Карић", 4.19]
+   ],
+   "najvise": 100,
+   "izvor": "РИК",
+   "ishod": "Радомир Саичић победио је у првом кругу.",
+   "potvrda": "РИК још није прогласио коначне резултате.",
+   "pobednici": [
+    {
+     "ime": "Радомир Саичић",
+     "procenat": 84.75,
+     "slika": {
+      "adresa": "slike/saicic-novi-sad.jpg",
+      "mala": true,
+      "opis": "Саичић са портретом који је добио на поклон, Нови Сад",
+      "snimljeno": "11. децембар 2026",
+      "autor": "Портал Машина, кадар са снимка",
+      "licenca": "CC BY 4.0",
+      "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
+      "izvorVeza": "https://www.youtube.com/shorts/Rojze_1CAeE"
+     }
+    }
+   ]
+  }
+ },
+ "misao": {
+  "citat": "Карактер је човеку судбина.",
+  "autor": "Хераклит",
+  "delo": "фрагмент 119",
+  "prevod": "Савез"
+ },
+ "kurs": {
+  "broj": 248,
+  "od": "2026-12-28",
+  "valute": {
+   "EUR": [1, 117.6486],
+   "USD": [1, 110.1269],
+   "CHF": [1, 127.2702],
+   "GBP": [1, 140.5599],
+   "BAM": [1, 60.1528],
+   "RUB": [1, 1.3385],
+   "CNY": [1, 16.4742],
+   "JPY": [100, 67.7777]
+  },
+  "izvor": "Народна банка Србије"
+ },
+ "izvori": [
+  "РИК",
+  "АТВ",
+  "Танјуг",
+  "Б92",
+  "Директно",
+  "Н1",
+  "„Дневник“",
+  "„Политика“",
+  "РТ Балкан",
+  "КоССев",
+  "„Глас Српске“",
+  "Еј-Би-Си Аустралија",
+  "„Грик рипортер“",
+  "ИОЛ",
+  "Асошијетед прес",
+  "Ал Џазира",
+  "Синхуа",
+  "„Брит бриф“",
+  "РТС",
+  "Ројтерс",
+  "СРН њуз",
+  "„Тенис мејџорс“",
+  "„ХотСпорт“",
+  "„ЧесБејс Индија“",
+  "Чес.ком",
+  "„Ноутбукчек“",
+  "„Ток еспорт“",
+  "Норвешки метеоролошки институт",
+  "Црта",
+  "РХМЗ",
+  "РИА Новости",
+  "Народна банка Србије"
+ ],
+ "vesti": [
+  {
+   "id": "izbori",
+   "rubrika": "srbija",
+   "naslov": "РИК: Саичић победио са 84,75 одсто гласова",
+   "podnaslov": "Обрађено је 98,65 одсто бирачких места. Коначне резултате РИК још није прогласио.",
+   "telo": [
+    "По подацима РИК-а са 8.195 од 8.307 бирачких места, за Саичића је гласало 1.787.711 бирача. Ивица Дачић добио је 179.426 гласова, а Богољуб Карић 88.344. За победу у првом кругу потребно је више од половине гласова изашлих.",
+    {
+     "t": "rezultati",
+     "ciji": "РИК-а",
+     "obradjeno": 98.65,
+     "jedinica": "бирачких места, 8.195 од 8.307",
+     "presek": "8.16",
+     "redovi": [
+      ["Радомир Саичић", 84.75],
+      ["Ивица Дачић", 8.51],
+      ["Богољуб Карић", 4.19]
+     ],
+     "najvise": 100,
+     "izvor": "РИК",
+     "ishod": "Радомир Саичић победио је у првом кругу.",
+     "potvrda": "РИК још није прогласио коначне резултате.",
+     "pobednici": [
+      {
+       "ime": "Радомир Саичић",
+       "procenat": 84.75,
+       "slika": {
+        "adresa": "slike/saicic-novi-sad.jpg",
+        "mala": true,
+        "opis": "Саичић са портретом који је добио на поклон, Нови Сад",
+        "snimljeno": "11. децембар 2026",
+        "autor": "Портал Машина, кадар са снимка",
+        "licenca": "CC BY 4.0",
+        "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
+        "izvorVeza": "https://www.youtube.com/shorts/Rojze_1CAeE"
+       }
+      }
+     ]
+    },
+    "На тим местима гласало је 2.109.770 бирача, а излазност је 33 одсто. Неважећих листића је 2,56 одсто. Црта је синоћ објавила 83,7 одсто за Саичића и излазност од 33,2 одсто.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта следи"
+    },
+    "Међународни посматрачи, међу њима ОДИХР, износе прве оцене данас у 15 часова у Београду. РИК треба да обради још 112 бирачких места и прогласи коначне резултате.",
+    "Мандат од пет година почиње кад Саичић положи заклетву пред Народном скупштином. Дотле дужност врши председник Скупштине Александар Чупић. Рок за избор владе је 15. фебруар.",
+    {
+     "t": "tok",
+     "redovi": [
+      {
+       "sat": "21.04",
+       "tekst": "Црта: Радомир Саичић победио је у првом кругу са 83,7 одсто гласова. Ивица Дачић има 9,2, а Богољуб Карић 4,1 одсто. Излазност је 33,2 одсто.",
+       "izvor": [["Н1", "https://n1info.rs/vesti/crta-radomir-saicic-pobednik-na-predsednickim-izborima-osvojio-837-odsto-glasova"], ["Б92", "https://www.b92.net/info/politika/297218/crta-objavila-prve-preliminarne-rezultate-saicic-osvojio-837-odsto-glasova/vest"]],
+       "datum": "2026-12-27"
+      },
+      {
+       "sat": "21.04",
+       "tekst": "РИК: на 570 од 8.307 бирачких места Саичић има 77,11 одсто гласова, Дачић 12,95, а Карић 6,1. Подаци су непотпуни.",
+       "izvor": [["„Аваз“", "https://avaz.ba/vijesti/region/1098555/objavljeni-prvi-nepotpuni-rezultati-izbora-u-srbiji-saicic-na-77-11-posto-glasova-dacic-ima-12-95"], ["021", "https://www.021.rs/info/srbija/466030/uzivo-blog-radomir-saicic-je-novi-predsednik-srbije"]],
+       "datum": "2026-12-27"
+      },
+      {
+       "sat": "21.10",
+       "tekst": "Саичић у првом обраћању: „Желимо да Србија буде земља на коју ће се други угледати.“",
+       "izvor": [["РТС", "https://www.rts.rs/vesti/predsednicki-izbori-2026/6116047/predsednicki-izbori---crta-u-prvom-krugu-pobedio-saicic-sa-837-odsto-glasova.html"], ["„Курир“", "https://www.kurir.rs/vesti/politika/10204448/prvi-rezultati-predsednickih-izbora-obracanje-saicica"], ["Пинк", "https://pink.rs/politika/838707/prvo-obracanje-radomira-saicica-kao-predsednika-srbije-zelimo-da-srbija-bude-zemlja-na-koju-ce-se-drugi-ugledati"]],
+       "datum": "2026-12-27"
+      },
+      {
+       "sat": "21.20",
+       "tekst": "Саичић: „Своје одлуке доносићемо самостално, водећи рачуна о интересима грађана Србије.“",
+       "izvor": [["Н1", "https://n1info.rs/vesti/blog-uzivo-predsednicki-izbori-2026-srbija/"], ["Б92", "https://www.b92.net/info/politika/297220/ovo-je-prvi-govor-radomira-saicica-nakon-proglasenja-pobede/vest"]],
+       "datum": "2026-12-27"
+      },
+      {
+       "sat": "21.24",
+       "tekst": "Саичић: треба расветлити све аспекте несреће у Баричу и утврдити одговорност.",
+       "izvor": [["Б92", "https://www.b92.net/info/politika/297220/ovo-je-prvi-govor-radomira-saicica-nakon-proglasenja-pobede/vest"], ["Н1", "https://n1info.rs/vesti/blog-uzivo-predsednicki-izbori-2026-srbija/"], ["Инсајдер", "https://insajder.net/prenosimo/obracanje-radoira-saicica-nakon-proglasenja-pobede-od-mandatara-i-ministara-ocekujem-da-jasno-kazu-sta-ce-raditi-za-svoje-odluke-odgovaracu-javno"]],
+       "datum": "2026-12-27"
+      },
+      {
+       "sat": "21.30",
+       "tekst": "РИК: на 1.545 од 8.307 бирачких места Саичић има 80,9 одсто гласова, Дачић 10,78, а Карић 5,1. Подаци су прелиминарни.",
+       "izvor": [["РИК", "https://www.rik.parlament.gov.rs/542645/rezultati/824732/"]],
+       "datum": "2026-12-27"
+      },
+      {
+       "sat": "21.44",
+       "tekst": "Ивица Дачић честитао је Саичићу и рекао да је освојио око 200.000 гласова.",
+       "izvor": [["Мондо", "https://mondo.rs/Info/Politika/a2332739/ivica-dacic-o-rezultatima-predsednickih-izbora.html"], ["Б92", "https://www.b92.net/info/politika/297226/dacic-ja-sam-se-zrtvovao-ovo-je-vaskrsenje-sps/vest"]],
+       "datum": "2026-12-27"
+      },
+      {
+       "sat": "22.00",
+       "tekst": "РИК: на 2.456 од 8.307 бирачких места Саичић има 81,81 одсто гласова, Дачић 10,24, а Карић 4,87.",
+       "izvor": [["Влада Србије", "https://www.srbija.gov.rs/vest/1015590"]],
+       "datum": "2026-12-27"
+      },
+      {
+       "sat": "22.02",
+       "datum": "2026-12-27",
+       "tekst": "Председник СНС-а Александар Вучић честитао је Саичићу и рекао да излазност никад није била нижа.",
+       "izvor": [["Директно", "https://direktno.rs/politika/763053/aleksandar-vucic-radomir-saicic-pobeda-izbori.html"], ["Б92", "https://www.b92.net/info/politika/297236/saicicu-stizu-cestitke-na-pobedi-iz-celog-sveta/vest"]]
+      },
+      {
+       "sat": "22.15",
+       "tekst": "Богољуб Карић честитао је Саичићу: „Избори пролазе, Србија остаје.“",
+       "izvor": [["Бета", "https://beta.rs/content/258410-karic-cestitao-saicicu-zelim-mu-uspeh-u-obavljanju-odgovorne-duznosti-postujem-volju-gradana"], ["Б92", "https://www.b92.net/info/politika/297230/karic-se-oglasio-nakon-izbora-cestitao-saicicu-pa-porucio-izbori-prolaze-srbija-ostaje/vest"]],
+       "datum": "2026-12-27"
+      },
+      {
+       "sat": "22.44",
+       "tekst": "РИК: на 4.366 од 8.307 бирачких места Саичић има 82,77 одсто гласова, Дачић 9,67, а Карић 4,65. Подаци су прелиминарни.",
+       "izvor": [["РИК", "https://www.rik.parlament.gov.rs/542645/rezultati/824732/"]],
+       "datum": "2026-12-27"
+      },
+      {
+       "sat": "23.12",
+       "datum": "2026-12-27",
+       "tekst": "Председник Европске комисије Урсула фон дер Лајен и европски комесар за проширење Марта Кос честитали су Саичићу.",
+       "izvor": [["Танјуг", "https://www.tanjug.rs/eu/vesti/309970/ursula-fon-der-lajen-i-marta-kos-cestitale-radomiru-saicicu-pobedu-na-izborima/vest"], ["Б92", "https://www.b92.net/info/politika/297236/saicicu-stizu-cestitke-na-pobedi-iz-celog-sveta/vest"]]
+      },
+      {
+       "sat": "4.25",
+       "tekst": "РИК: на 8.194 од 8.307 бирачких места Саичић има 84,75 одсто гласова, Дачић 8,51, а Карић 4,19. Излазност је 33 одсто. Подаци су прелиминарни.",
+       "izvor": [["РИК", "https://www.rik.parlament.gov.rs/542645/rezultati/824732/"], ["АТВ", "https://atvbl.rs/vijesti/srbija/rik-na-osnovu-8194-obradjena-biracka-mjesta-saicic-osvojio-8475-odsto-glasova/2394343"]]
+      },
+      {
+       "sat": "8.16",
+       "tekst": "РИК: обрађено је још једно бирачко место, укупно 8.195. Проценти су исти: Саичић 84,75, Дачић 8,51, Карић 4,19.",
+       "izvor": [["РИК", "https://www.rik.parlament.gov.rs/542645/rezultati/824732/"]]
+      }
+     ]
+    }
+   ],
+   "izvor": "РИК, АТВ, Танјуг, Б92",
+   "adrese": [["РИК", "https://www.rik.parlament.gov.rs/542645/rezultati/824732/"], ["АТВ", "https://atvbl.rs/vijesti/srbija/rik-na-osnovu-8194-obradjena-biracka-mjesta-saicic-osvojio-8475-odsto-glasova/2394343"], ["Танјуг", "https://www.tanjug.rs/srbija/politika/309662/predsednicke-izbore-u-srbiji-prate-misije-odihr-psse-evropskog-parlamenta/vest"], ["Б92", "https://www.b92.net/info/politika/297236/saicicu-stizu-cestitke-na-pobedi-iz-celog-sveta/vest"]],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg/960px-House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg",
+    "opis": "Дом Народне скупштине у Београду",
+    "snimljeno": "2023",
+    "autor": "kallerna",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_2.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "cestitke",
+   "rubrika": "srbija",
+   "naslov": "Саичићу честитали Вучић, Додик, Милатовић и Фон дер Лајен",
+   "najava": "Радомиру Саичићу су после победе на председничким изборима честитали противкандидати, домаће странке, суседи и Брисел.",
+   "telo": [
+    "Радомиру Саичићу су после победе на председничким изборима честитали противкандидати, домаће странке, суседи и Брисел.",
+    "Председник СНС-а Александар Вучић изразио је наду да ће Саичић ујединити Србију. „Никада нижу излазност нисмо имали“, рекао је, али је додао да избори имају легалитет.",
+    "Милорад Додик поручио је: „Србија и Република Српска повезане су припадањем истом народу.“ Честитао је и председник Црне Горе Јаков Милатовић.",
+    "Председник Европске комисије Урсула фон дер Лајен написала је да је српски народ потврдио снажан мандат Студентске листе. Честитке су послали и европски комесар за проширење Марта Кос и амбасада САД у Београду."
+   ],
+   "izvor": "Б92, Танјуг, Директно, Н1",
+   "adrese": [["Б92", "https://www.b92.net/info/politika/297236/saicicu-stizu-cestitke-na-pobedi-iz-celog-sveta/vest"], ["Танјуг", "https://www.tanjug.rs/eu/vesti/309970/ursula-fon-der-lajen-i-marta-kos-cestitale-radomiru-saicicu-pobedu-na-izborima/vest"], ["Директно", "https://direktno.rs/politika/763053/aleksandar-vucic-radomir-saicic-pobeda-izbori.html"], ["Н1", "https://n1info.rs/vesti/ko-je-sve-cestitao-saicicu/"]],
+   "kraj": ["republika-srpska", "crna-gora"],
+   "grafika": "Честитке",
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "baric",
+   "rubrika": "srbija",
+   "odeljak": "beograd",
+   "naslov": "Барич: очекује се сужавање црвене зоне, пункт на Сајму се затвара",
+   "podnaslov": "Четрнаест држављана Индонезије сели се у Бујановац и Прешево. Прва домаћинства данас би могла да добију воду.",
+   "telo": [
+    "Градски секретар за одбрану Дарко Главаш очекује да тужилаштво данас потврди сужавање црвене зоне у Баричу, до Железничке улице. Тако би људи могли да приђу својим кућама, а екипе да почну поправке. Ванредна ситуација у Обреновцу и Чукарици остаје на снази.",
+    {
+     "t": "brojke",
+     "redovi": [
+      ["1.811", "објеката опет има струју, од 2.464 искључена"],
+      ["9", "трафостаница у црвеној зони потпуно је уништено"],
+      ["2.730", "пријава штете"]
+     ]
+    },
+    "Пункт за стране држављане на Београдском сајму од сутра не ради. Четрнаест држављана Индонезије, међу њима три породице, данас се сели у прихватне центре у Бујановцу и Прешеву. Синоћ је 261 страни држављанин одлетео у Индију.",
+    "Воду би данас требало да добије првих 100 до 150 домаћинстава у Баричу. То је техничка вода, јер се мрежа још испира. У Малу Моштаницу вода би требало да стигне сутра.",
+    "Прегледана су 3.774 објекта. За 45 одсто довољни су мањи радови, 31 одсто тражи веће захвате на конструкцији, а 23 одсто мора потпуно да се обнови.",
+    "Код предузећа „Еко-Дунав“, где је ускладиштено око 5,5 милиона литара сировине, на воду је постављена завеса од 120 метара да загађење не би стигло до Саве."
+   ],
+   "izvor": "Б92, „Дневник“, „Политика“, РТ Балкан",
+   "adrese": [["Б92", "https://www.b92.net/lokal/beograd/drustvo/297289/zatvara-se-punkt-na-sajmu-14-stranaca-seli-se-u-centre-u-bujanovcu-i-presevu/vest"], ["„Дневник“", "https://www.dnevnik.rs/vesti/drustvo/sajam-vise-nece-biti-operativan-od-sutra-baricu-voda-stize-do-prvih-150-domacinstava-fabrika-potpuno-unistena-2026-12-28"], ["„Политика“", "https://www.politika.rs/scc/clanak/814906/glavas-uskoro-zatvaranje-prihvatnog-centra-na-beogradskom-sajmu"], ["РТ Балкан", "https://rt.rs/srbija-i-balkan/209549-glavas-o-izmenama-u-crvenoj-zoni-baric/"]],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg/960px-Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg",
+    "opis": "Барич и Сава из ваздуха",
+    "snimljeno": "2015",
+    "autor": "Bjoertvedt",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "kim-izlaznost",
+   "rubrika": "srbija",
+   "odeljak": "kim",
+   "naslov": "Са Косова и Метохије гласало 3,52 одсто бирача",
+   "najava": "Гласао је 3.301 бирач од 93.654 уписана, показују подаци РИК-а. У октобру је гласало око 35,5 одсто.",
+   "telo": [
+    "На председничким изборима гласао је 3.301 бирач са Косова и Метохије, од 93.654 уписана, показују подаци РИК-а. То је 3,52 одсто. У октобру је, према Црти, гласало око 35,5 одсто.",
+    {
+     "t": "tabela",
+     "naslov": "Како су гласали",
+     "redovi": [
+      ["", "Гласова", "Одсто"],
+      ["Радомир Саичић", "2.574", "77,98"],
+      ["Ивица Дачић", "584", "17,69"],
+      ["Богољуб Карић", "86", "2,61"]
+     ],
+     "izvor": "Извор: РИК, обрађено свих 55 бирачких места, пресек од 27. децембра у 23.38."
+    },
+    "Гласало се у Рашкој, Тутину, Куршумлији и Врању. У Рачи код Куршумлије изашло је 760 бирача, а у октобру 10.572, јавља КоССев. Организован превоз овог пута није био потврђен."
+   ],
+   "izvor": "РИК, КоССев о резултатима, КоССев о Рачи",
+   "adrese": [["РИК", "https://www.rik.parlament.gov.rs/542645/rezultati/824732/"], ["КоССев о резултатима", "https://kossev.info/radomir-saicic-pobedio-u-prvom-krugu-predsednickih-izbora-izuzetno-slab-odziv-biraca-sa-kosova/"], ["КоССев о Рачи", "https://kossev.info/slaba-izlaznost-biraca-sa-kosova-u-raci-glasanje-protice-mirno/"]],
+   "grafika": "3,52%",
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "banjaluka-budzet",
+   "rubrika": "srpske-zemlje",
+   "odeljak": "republika-srpska",
+   "naslov": "Бањалука сутра одлучује о буџету од 353,7 милиона марака",
+   "najava": "Скупштина града Бањалуке сутра од 9 часова на ванредној седници расправља о буџету за 2027. годину, планираном на 353,7 милиона конвертибилних марака. На дневном реду је и ребаланс овогодишњег буџета, на 333,13 милиона.",
+   "telo": [
+    "Скупштина града Бањалуке сутра од 9 часова на ванредној седници расправља о буџету за 2027. годину, планираном на 353,7 милиона конвертибилних марака. На дневном реду је и ребаланс овогодишњег буџета, на 333,13 милиона.",
+    "Председник градске скупштине Љубо Нинковић каже да је седница ванредна зато што је градоначелник Драшко Станивуковић предложио близу 60 тачака, превише за једну редовну седницу до краја године. Очекује да оба буџета прођу, уз амандмане."
+   ],
+   "izvor": "„Глас Српске“",
+   "adrese": [["„Глас Српске“", "https://www.glassrpske.com/cir/novosti/banjaluka/banjaluka-u-utorak-odlucuje-o-budzetu-od-353-miliona-km/668679"]],
+   "grafika": "353,7",
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "kuba",
+   "rubrika": "svet",
+   "naslov": "САД напале Кубу, удар на луку у Хавани",
+   "najava": "Трамп тврди да су уништени војни објекат и бродоградилиште. О жртвама нема података.",
+   "telo": [
+    "Америчка војска јутрос је извела удар на Кубу, објавио је амерички председник Доналд Трамп. Он тврди да су уништени војни објекат и бродоградилиште у луци у Хавани и да је циљ био кубански програм дронова и ракета.",
+    "Амерички министар одбране Пит Хегсет каже да су удар извели ловци Ф-35. Дописник агенције АФП на Куби чуо је шест експлозија. О погинулим и рањеним нема података, а размере штете нису независно потврђене.",
+    "„Ако Куба предузме било какве нападачке акције против САД, суочиће се са много снажнијим и жешћим нападом“, поручио је Трамп. Си-Би-Ес јавља да нови удари нису планирани.",
+    "Председник Кубе Мигел Дијаз-Канел рекао је уочи напада да његова земља не жели рат, али да га се не плаши. Куба одбацује тврдње да угрожава САД. Иран је напад назвао злочином и кршењем Повеље УН.",
+    "Дан раније Карипска заједница (Кариком) понудила је да посредује између Вашингтона и Хаване."
+   ],
+   "izvor": "Еј-Би-Си Аустралија, „Грик рипортер“, Б92, „Дневник“, ИОЛ",
+   "adrese": [["Еј-Би-Си Аустралија", "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"], ["„Грик рипортер“", "https://greekreporter.com/2026/12/28/us-strikes-cuba-trump-havana/"], ["Б92", "https://www.b92.net/info/svet/297284/iran-osudio-americki-napad-na-kubu/vest"], ["„Дневник“", "https://www.dnevnik.rs/vesti/svet/amerika-napala-kubu-tramp-potvrdio-vojni-udar-naoruzani-smo-spremni-za-akciju-2026-12-28"], ["ИОЛ", "https://iol.co.za/news/world/2026-12-27-caricom-offers-to-mediate-uscuba-talks-amid-fears-of-military-action/"]],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/AvMalecon-LaHabanaCuba-04735.jpg/960px-AvMalecon-LaHabanaCuba-04735.jpg",
+    "opis": "Малекон, обалски булевар у Хавани",
+    "snimljeno": "24. јануара 2017",
+    "autor": "Ezarate",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "kijev",
+   "rubrika": "svet",
+   "naslov": "Најмање 12 погинулих у руским нападима широм Украјине",
+   "najava": "У руским нападима на Украјину јуче је погинуло најмање 12 људи, јавља Асошијетед прес. Ал Џазира наводи најмање 13.",
+   "telo": [
+    "У руским нападима на Украјину јуче је погинуло најмање 12 људи, јавља Асошијетед прес. Ал Џазира наводи најмање 13.",
+    "По четворо људи погинуло је у Доњецкој и Харковској области. По једна жртва је у Кијеву, Николајеву, Запорожју и Ивано-Франкивску. Ал Џазира наводи и једног погинулог и најмање 26 рањених у Кременчуку.",
+    "Украјина је гађала руску фабрику која прави делове за ракете „искандер“ и „кинжал“. Володимир Зеленски каже да је први пут погођен циљ у Русији само украјинским ракетама.",
+    "Бројеве дају украјинске власти и нису независно потврђени. Друго празнично примирје требало би да почне 31. децембра."
+   ],
+   "izvor": "Асошијетед прес, преко ПБС-а, Ал Џазира",
+   "adrese": [["Асошијетед прес, преко ПБС-а", "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"], ["Ал Џазира", "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"]],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_%289644947002%29.jpg/960px-%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_%289644947002%29.jpg",
+    "opis": "Дњепар у Кијеву",
+    "snimljeno": "2013",
+    "autor": "spoilt.exile",
+    "licenca": "CC BY-SA 2.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_(9644947002).jpg",
+    "arhivska": true
+   },
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "kremlj",
+   "rubrika": "svet",
+   "naslov": "Кремљ прети тужбама због замрзнуте руске имовине",
+   "najava": "Русија ће судски гонити све који учествују у покушајима да јој се одузме замрзнута имовина, рекао је портпарол Кремља Дмитриј Песков. Најавио је да ће користити све могућности привредног и међународног права.",
+   "telo": [
+    "Русија ће судски гонити све који учествују у покушајима да јој се одузме замрзнута имовина, рекао је портпарол Кремља Дмитриј Песков. Најавио је да ће користити све могућности привредног и међународног права.",
+    "Одговорио је британском премијеру Ендију Бернаму, који тражи да Европа Украјини омогући приступ том новцу. „Русија треба да плати штету коју наноси“, написао је Бернам у „Сандеј тајмсу“.",
+    "Украјина је до новембра добила 49,42 милијарде долара из зајма који се враћа приходима од те имовине, израчунала је руска агенција РИА Новости, а преноси РТС."
+   ],
+   "izvor": "Синхуа, „Брит бриф“, РТС",
+   "adrese": [["Синхуа", "https://english.news.cn/20261228/dba4e75dfdd443fca0f354df1dea78fc/c.html"], ["„Брит бриф“", "https://britbrief.co.uk/politics/diplomacy/russia-threatens-to-prosecute-uk-pm-burnham-over-assets.html"], ["РТС", "https://www.rts.rs/vesti/ratu-u-ukrajini/6116124/rat-u-ukrajini--1769-dan-28-decembar-2026-rusija-putin-zelenski.html"]],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Moscow_Kremlin_Wall_-_2010-6_10.jpg/960px-Moscow_Kremlin_Wall_-_2010-6_10.jpg",
+    "opis": "Зид московског Кремља",
+    "snimljeno": "3. јуна 2010",
+    "autor": "xiquinhosilva",
+    "licenca": "CC BY 2.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/2.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_Wall_-_2010-6_10.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "dronovi",
+   "rubrika": "bezbednost",
+   "naslov": "Дронови пали у Пољској и Молдавији",
+   "najava": "У југоисточној Пољској пао је дрон који је, по речима пољског министра одбране Владислава Косињака-Камиша, вероватно руски, а скренуле су га украјинске снаге. У пољском ваздушном простору био је око два и по минута и све време је праћен.",
+   "telo": [
+    "У југоисточној Пољској пао је дрон који је, по речима пољског министра одбране Владислава Косињака-Камиша, вероватно руски, а скренуле су га украјинске снаге. У пољском ваздушном простору био је око два и по минута и све време је праћен.",
+    "Полиција Молдавије саопштила је да је код Михаиленија, на северу земље, пао дрон сличан руском „герању“. Молдавско министарство одбране каже да су три дрона повредила ваздушни простор. Ко их је послао, није наведено."
+   ],
+   "izvor": "Асошијетед прес, преко ПБС-а, Ал Џазира",
+   "adrese": [["Асошијетед прес, преко ПБС-а", "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"], ["Ал Џазира", "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"]],
+   "grafika": "2,5 мин",
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "cipovi",
+   "rubrika": "tehnologija",
+   "naslov": "Трамп неће потписати закон о извозу чипова у НР Кину, али ће га пустити да важи",
+   "najava": "Три дана раније рекао је да хоће. Закон може да ступи на снагу и без његовог потписа.",
+   "telo": [
+    "Амерички председник Доналд Трамп објавио је да неће потписати закон који ограничава извоз напредних чипова за вештачку интелигенцију у Народну Републику Кину (НР Кину). Три дана раније рекао је да хоће. Закон ступа на снагу и без потписа, десет дана пошто му је предат, не рачунајући недеље.",
+    "Каже да би закон озбиљно наштетио односима са НР Кином. У истој објави је написао да се скоро сви чипови праве „у Кини (Тајвану!)“, што су агенције пренеле као да је Тајван назвао делом Кине.",
+    "Министарство спољних послова Републике Кине (Тајвана) одговорило је да је „Тајван Тајван“ и да две стране нису потчињене једна другој. НР Кина је раније најавила „одлучне противмере“ ако закон ступи на снагу."
+   ],
+   "izvor": "Ројтерс, преко КЕЛО-а, СРН њуз, „Глас Српске“",
+   "adrese": [["Ројтерс, преко КЕЛО-а", "https://kelo.com/2026/12/27/trump-calls-taiwan-part-of-china-in-social-media-post/"], ["СРН њуз", "https://srnnews.com/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/"], ["„Глас Српске“", "https://www.glassrpske.com/cir/novosti/svijet/tramp-oznacio-tajvan-kao-dio-kine-kritikovao-zakon-o-cipovima/668753"]],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Turing_Chips_TU104_TU106_TU116_DSC09169-DSC09169_%2850914923407%29.jpg/960px-Turing_Chips_TU104_TU106_TU116_DSC09169-DSC09169_%2850914923407%29.jpg",
+    "opis": "Графички чипови компаније Енвидија, старија серија",
+    "snimljeno": "5. фебруара 2021",
+    "autor": "Fritzchens Fritz",
+    "licenca": "CC0",
+    "licencaVeza": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Turing_Chips_TU104_TU106_TU116_DSC09169-DSC09169_(50914923407).jpg",
+    "arhivska": true
+   },
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "djokovic",
+   "rubrika": "sport",
+   "naslov": "Ђоковић вечерас против Зверева у Ријаду",
+   "najava": "Новак Ђоковић игра вечерас полуфинале егзибиције „Шест краљева“ у Ријаду против Александра Зверева, не пре 19 часова по нашем времену. Немац је синоћ победио Каспера Руда са 7:6, 6:3.",
+   "telo": [
+    "Новак Ђоковић игра вечерас полуфинале егзибиције „Шест краљева“ у Ријаду против Александра Зверева, не пре 19 часова по нашем времену. Немац је синоћ победио Каспера Руда са 7:6, 6:3.",
+    "Пре њих, од 17.30, играју Карлос Алкараз и Лоренцо Музети, који је избацио Данила Медведева са 7:5, 6:3. Финале је у среду, а мечеве преноси Нетфликс."
+   ],
+   "izvor": "„Глас Српске“, „Тенис мејџорс“, „ХотСпорт“",
+   "adrese": [["„Глас Српске“", "https://www.glassrpske.com/cir/sport/tenis/zverev-savladao-ruda-i-zakazao-polufinale-sa-djokovicem/668754"], ["„Тенис мејџорс“", "https://www.tennismajors.com/atp/late-call-up-musetti-saves-a-set-point-beats-medvedev-and-sets-up-six-kings-slam-semi-final-with-alcaraz-868530.html"], ["„ХотСпорт“", "https://hotsport.rs/2026/12/27/novak-djokovic-rijad/"]],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Novak_Djokovic_in_action_against_Jan-Lennard_Struff_DSC05719.jpg/960px-Novak_Djokovic_in_action_against_Jan-Lennard_Struff_DSC05719.jpg",
+    "opis": "Новак Ђоковић у мечу против Јана Ленарда Штруфа",
+    "snimljeno": "29. октобра 2026",
+    "autor": "Skyscraper2010",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "arhivska": true,
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_in_action_against_Jan-Lennard_Struff_DSC05719.jpg"
+   },
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "sarana",
+   "rubrika": "sport",
+   "naslov": "Сарана на пола поена од врха пред последњи дан рапида",
+   "najava": "Алексеј Сарана има 6,5 поена после девет кола Светског првенства у убрзаном шаху у Истанбулу и седми је. На врху је шесторица играча са по седам поена, међу њима Магнус Карлсен и Фабијано Каруана.",
+   "telo": [
+    "Алексеј Сарана има 6,5 поена после девет кола Светског првенства у убрзаном шаху у Истанбулу и седми је. На врху је шесторица играча са по седам поена, међу њима Магнус Карлсен и Фабијано Каруана.",
+    "Српски велемајстор је у недељу изгубио од Хрвата Леона Ливаића, а ремизирао са Карлсеном, Каганом Ахмадом и Џефријем Сјунгом.",
+    "Последња четири кола играју се данас од 12 часова по нашем времену."
+   ],
+   "izvor": "„ЧесБејс Индија“, Чес.ком",
+   "adrese": [["„ЧесБејс Индија“", "https://chessbase.in/news/fide-world-rapid-championship-2026-day-2-report"], ["Чес.ком", "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-2"]],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Alexey_Sarana_WTRBCC2026_R9.jpg/960px-Alexey_Sarana_WTRBCC2026_R9.jpg",
+    "opis": "Алексеј Сарана на Светском екипном првенству у убрзаном и брзопотезном шаху",
+    "snimljeno": "19. јуна 2026",
+    "autor": "Yunfan Zhao / Lichess",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "arhivska": true,
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Alexey_Sarana_WTRBCC2026_R9.jpg"
+   },
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "topic",
+   "rubrika": "sport",
+   "naslov": "Никола Топић убацио 20 поена Хјустону",
+   "najava": "Никола Топић постигао је 20 поена, највише откад игра у НБА лиги, у победи Оклахоме у гостима над Хјустоном, 119:102. Погодио је свих пет шутева за три поена, за 22 минута игре.",
+   "telo": [
+    "Никола Топић постигао је 20 поена, највише откад игра у НБА лиги, у победи Оклахоме у гостима над Хјустоном, 119:102. Погодио је свих пет шутева за три поена, за 22 минута игре.",
+    "Богдан Богдановић је за Хјустон играо пет минута и није постигао поен."
+   ],
+   "izvor": "„Глас Српске“, Б92",
+   "adrese": [["„Глас Српске“", "https://www.glassrpske.com/cir/sport/kosarka/topic-briljirao-protiv-hjustona-ubacio-rekordnih-20-poena/668756"], ["Б92", "https://www.b92.net/info/razno/297227/novine-do-16-casova-glasalo-2498-odsto-upisanih-biraca-pocinje-sanacija-i-u-crvenoj-zoni-foto/vest"]],
+   "grafika": "20",
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "epik",
+   "rubrika": "igrice",
+   "naslov": "Епик поклања Monument Valley 3 до 17 часова",
+   "najava": "У Епиковој продавници данас до 17 часова може бесплатно да се преузме Monument Valley 3, мирна игра загонетки. Ко је дода у библиотеку до тада, остаје му заувек. Иначе кошта 14,99 долара.",
+   "telo": [
+    "У Епиковој продавници данас до 17 часова може бесплатно да се преузме Monument Valley 3, мирна игра загонетки. Ко је дода у библиотеку до тада, остаје му заувек. Иначе кошта 14,99 долара.",
+    "У 17 часова Епик открива следећу игру из празничне акције."
+   ],
+   "izvor": "„Ноутбукчек“, „Ток еспорт“",
+   "adrese": [["„Ноутбукчек“", "https://www.notebookcheck.net/Cozy-atmospheric-puzzler-stars-as-post-Christmas-Epic-Games-Store-mystery-free-game.1489465.0.html"], ["„Ток еспорт“", "https://www.talkesport.com/news/gaming/epic-games-mystery-games/"]],
+   "grafika": "0 $",
+   "objavljeno": "9.55"
+  },
+  {
+   "id": "vreme",
+   "rubrika": "vreme",
+   "naslov": "Данас облачно, од сутра сунчаније и топлије",
+   "najava": "Од четвртка до 4. јануара биће претежно облачно, повремено са кишом.",
+   "telo": [
+    {
+     "t": "tabela",
+     "redovi": [
+      ["", "Јутро, °C", "Дан, °C", "Какво ће бити"],
+      ["Понедељак", "−3 до 3", "5 до 10", "облачно, углавном суво, на истоку јак ветар"],
+      ["Уторак", "−1 до 6", "8 до 13", "хладно јутро, па претежно сунчано"],
+      ["Среда", "−2 до 5", "10 до 14", "пре подне сунчано, после облачније"],
+      ["Четвртак", "0 до 7", "8 до 14", "облачније, на северу и западу после подне понегде киша"]
+     ]
+    },
+    "Данас понегде има слабих падавина, у нижим крајевима кише, а у вишим снега. У Београду ће бити око 8 степени. Од четвртка до 4. јануара биће претежно облачно, повремено са кишом.",
+    {
+     "t": "tabela",
+     "mesta": "Косово и Метохија",
+     "naslov": "Косово и Метохија, °C",
+     "redovi": [
+      ["", "Данас", "Уто", "Сре", "Чет"],
+      ["Косовска Митровица", "−1 до 5", "1 до 8", "2 до 9", "3 до 9"],
+      ["Звечан", "−1 до 6", "0 до 8", "1 до 9", "3 до 8"],
+      ["Зубин Поток", "0 до 6", "1 до 8", "2 до 10", "2 до 7"],
+      ["Зупче", "−1 до 6", "0 до 8", "0 до 9", "2 до 8"],
+      ["Приштина", "0 до 4", "1 до 7", "1 до 9", "3 до 9"]
+     ],
+     "izvor": "Извор: Норвешки метеоролошки институт (Yr), прогноза за координате сваког места, стање у 6.21. За данас од 7 часова до поноћи."
+    }
+   ],
+   "izvor": "РХМЗ, преко РТС-а, Норвешки метеоролошки институт",
+   "adrese": [["РТС-а", "https://www.rts.rs/vesti/vreme/6115991/vremenska-prognoza-28-decembar-2026.html"], ["Норвешки метеоролошки институт", "https://www.yr.no/en/forecast/daily-table/2-789224/Kosovo/Mitrovica%20District/Komuna%20e%20Mitrovic%C3%ABs/Kosovska%20Mitrovica"]],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Beograd_u_magli.JPG/960px-Beograd_u_magli.JPG",
+    "opis": "Мост на Ади у магли",
+    "snimljeno": "19. октобра 2015",
+    "autor": "Jovan Smiljković",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Beograd_u_magli.JPG",
+    "arhivska": true
+   },
+   "objavljeno": "9.55"
+  }
+ ]
+}
