@@ -254,6 +254,7 @@ const deo = (b, n = 2) => {
   if (typeof b === 'string') return `<p>${saPostom(b)}</p>`;
   if (b.t === 'impresum') return deo(impresum());
   if (b.t === 'kontakt') return deo(kontakt());
+  if (b.t === 'pasus') return `<p>${b.veze.reduce((t, [ime, a]) => { if (b.tekst.split(ime).length !== 2 || !cistaAdresa(a)) throw new Error('Пасус: „' + ime + '“ мора да стоји тачно једном, уз чисту адресу'); return t.replace(e(ime), () => `<a href="${e(a)}">${e(ime)}</a>`); }, e(b.tekst))}</p>`;
   if (b.t === 'medjunaslov') return `<h${n}>${e(b.tekst)}</h${n}>`;
   if (b.t === 'lista') return `<ul class="lista">${b.stavke.map((x) => `<li>${e(x)}</li>`).join('')}</ul>`;
   if (b.t === 'tok') return `<section class="tok-dana"${n === 2 ? ' id="tok"' : ''}><h${n}>${e(b.naslov || 'Ток догађаја')}</h${n}>${tokHtml(b.uneseno, n + 1)}</section>`;
