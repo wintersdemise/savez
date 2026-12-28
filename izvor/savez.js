@@ -188,6 +188,10 @@
     if (q) { polje.value = q; trazi(q); } else if (matchMedia('(hover: hover)').matches) polje.focus({ preventScroll: true });
   };
 
-  window.savezStrana = () => { gdeSam(); kalendar(); strelica(); pretraga(); };
+  /* Прогноза: веза ка месту (#mesto-…) отвара баш то место */
+  const mesto = () => { const x = /^#mesto-/.test(location.hash) && document.getElementById(location.hash.slice(1)); if (x) { x.open = true; x.scrollIntoView(); } };
+  addEventListener('hashchange', mesto);
+
+  window.savezStrana = () => { gdeSam(); mesto(); kalendar(); strelica(); pretraga(); };
   window.savezStrana();
 }
