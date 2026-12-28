@@ -190,7 +190,7 @@ for (const b of IZDANJA) for (const v of b.vesti) {
   if (svi.length < 2) continue;
   const redovi = svi.map((d, k) => {
     const m = v.telo[v.telo.indexOf(d) - 1], sidro = `${v.id}-izjava-${k + 1}`;
-    if (m?.t !== 'medjunaslov' || !d.govori || !d.potpis.startsWith(d.govori + ', ')) throw new Error(`Издање ${b.broj}: ${v.id}: разговор мора да има међунаслов испред, а potpis да почиње именом из govori и зарезом`);
+    if (m?.t !== 'medjunaslov' || !d.govori || !(d.potpis === d.govori || d.potpis.startsWith(d.govori + ', '))) throw new Error(`Издање ${b.broj}: ${v.id}: разговор мора да има међунаслов испред, а potpis да буде име из govori, само или са зарезом и улогом`);
     m.sidro = sidro;
     return { ime: d.govori, uloga: d.potpis.slice(d.govori.length + 2), sidro };
   });
@@ -274,7 +274,7 @@ const deo = (b, n = 2) => {
   if (b.t === 'kontakt') return deo(kontakt());
   if (b.t === 'pasus') return `<p>${b.veze.reduce((t, [ime, a]) => { if (b.tekst.split(ime).length !== 2 || !cistaAdresa(a)) throw new Error('Пасус: „' + ime + '“ мора да стоји тачно једном, уз чисту адресу'); return t.replace(e(ime), () => `<a href="${e(a)}">${e(ime)}</a>`); }, e(b.tekst))}</p>`;
   if (b.t === 'medjunaslov') return `<h${n}${b.sidro ? ` id="${b.sidro}"` : ''}>${e(b.tekst)}</h${n}>`;
-  if (b.t === 'govornici') return `<p>${e(b.uvod)}</p><ul class="lista govornici">${b.redovi.map((r) => `<li><a href="#${r.sidro}"><b>${e(r.ime)}</b></a>, ${e(r.uloga)}</li>`).join('')}</ul>`;
+  if (b.t === 'govornici') return `<p>${e(b.uvod)}</p><ul class="lista govornici">${b.redovi.map((r) => `<li><a href="#${r.sidro}"><b>${e(r.ime)}</b></a>${r.uloga ? `, ${e(r.uloga)}` : ''}</li>`).join('')}</ul>`;
   if (b.t === 'lista') return `<ul class="lista">${b.stavke.map((x) => `<li>${e(x)}</li>`).join('')}</ul>`;
   if (b.t === 'tok') return `<section class="tok-dana"${n === 2 ? ' id="tok"' : ''}><h${n}>${e(b.naslov || 'Ток догађаја')}</h${n}>${tokHtml(b.uneseno, n + 1)}</section>`;
   if (b.t === 'stavovi') return `<section class="stavovi"><h${n + 1}>${e(b.naslov)}</h${n + 1}><dl>${b.redovi.map((r) => `<div><dt>${e(r.tema)}</dt><dd>${e(r.tekst)}${r.izvor.length ? ` <span class="sitno">${r.izvor.map(([ime, a]) => `<a href="${e(a)}">${e(ime)}</a>`).join(', ')}</span>` : ''}</dd></div>`).join('')}</dl>${b.napomena ? `<p class="sitno">${e(b.napomena)}</p>` : ''}</section>`;

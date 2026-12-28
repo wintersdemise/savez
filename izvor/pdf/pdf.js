@@ -60,7 +60,7 @@
       }
       if (d.t === 'medjunaslov') { treba(42); y += 3; return pasus(d.tekst, { f: 'naslov', v: 10.6, k: 1.2, posle: 2 }); }
       if (d.t === 'stavovi') { naslov(24); d.redovi.forEach((r) => { treba(36); pasus(r.tema, { f: 'srednje', v: 8.6, boja: BORDO, posle: 1 }); pasus(r.tekst, { posle: r.izvor.length ? 1 : 5 }); if (r.izvor.length) pasus(r.izvor.map((x) => x[0]).join(', '), { v: 7.6, boja: SIVO, posle: 5 }); }); if (d.napomena) pasus(d.napomena, { v: 7.6, boja: SIVO, posle: 7 }); return; }
-      if (d.t === 'govornici') { treba(48); pasus(d.uvod, { posle: 3 }); d.redovi.forEach((r) => { treba(28); crta(X(), y + 6.5, 6, BORDO, 1.2); pasus(r.ime, { f: 'srednje', dx: 12, posle: 0 }); pasus(r.uloga, { dx: 12, posle: 4 }); }); y += 3; return; }
+      if (d.t === 'govornici') { treba(48); pasus(d.uvod, { posle: 3 }); d.redovi.forEach((r) => { treba(28); crta(X(), y + 6.5, 6, BORDO, 1.2); pasus(r.ime, { f: 'srednje', dx: 12, posle: r.uloga ? 0 : 4 }); if (r.uloga) pasus(r.uloga, { dx: 12, posle: 4 }); }); y += 3; return; }
       if (d.t === 'lista') return d.stavke.forEach((x) => { treba(14); crta(X(), y + 6.5, 6, BORDO, 1.2); pasus(x, { dx: 12, posle: 2 }); });
       if (d.t === 'stubici') {
         naslov(d.redovi.length * 14);
