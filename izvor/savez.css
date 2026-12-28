@@ -217,6 +217,65 @@ main > .kal-vrh { padding-bottom: 0; } .kal-vrh + section { padding-top: var(--s
 .traka-vreme { background: var(--color-paper-2); padding-block: var(--space-2xl); margin-top: var(--section-gap-s); }
 main > section.traka-vreme { padding-top: var(--space-2xl); }
 .traka-vreme .red { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-lg); flex-wrap: wrap; }
+.dani { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: var(--space-xl); }
+.dani li { padding-inline: var(--space-lg); border-left: var(--rule-hair) solid var(--color-rule); }
+.dani li:first-child { padding-left: 0; border-left: 0; }
+.dani b { display: block; font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-section); line-height: 1.1; letter-spacing: var(--tracking-display); white-space: nowrap; }
+.dani .sitno { margin-top: var(--space-xs); }
+.dani-mesta { font-size: var(--text-sm); line-height: 1.35; }
+.dani-mesta :is(th, td) { padding: var(--space-xs) var(--space-sm) var(--space-xs) 0; }
+.dani-mesta thead :is(th, td) { border-top: 0; padding-top: 0; font-weight: 400; font-size: 0.8125rem; color: var(--color-muted); }
+.dani-mesta tbody th { width: 6.75rem; font-weight: 400; white-space: nowrap; }
+.dani-mesta :is(th, td):is(:nth-child(2), :nth-child(3)) { width: 4.5rem; white-space: nowrap; }
+.dani-mesta tbody td:is(:nth-child(2), :nth-child(3)) { font-weight: 500; }
+.dva-mesta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); margin-top: var(--space-xl); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.dva-mesta h3 { margin-bottom: var(--space-sm); }
+.sva-mesta { margin-top: var(--space-md); }
+.traka-vreme .sva-mesta + .uz-dan { margin-top: var(--space-xl); }
+.gradovi { margin-top: var(--space-2xl); }
+.gradovi > :is(h3, h4, h5, h6) { font-family: var(--font-display); font-weight: var(--display-weight); line-height: 1.2; letter-spacing: -0.012em; }
+.gradovi > h2 { font-size: var(--text-title); line-height: 1.2; } .grupa .gradovi > h4 { font-size: 1.375rem; }
+.gradovi > h3, .gradovi > h5 { font-size: 1.375rem; } .gradovi > h4, .gradovi > h6 { font-size: 1.1875rem; } .grupa .gradovi > h5 { font-size: 1.1875rem; } .grupa .gradovi > h6 { font-size: 1.0625rem; }
+.gradovi > :is(h3, h4, h5, h6) { margin-top: var(--space-xl); margin-bottom: var(--space-sm); scroll-margin-top: var(--space-xl); }
+.gradovi > p { margin-top: var(--space-xs); }
+.gradovi > p.sitno { margin-top: var(--space-lg); }
+.gradovi details { border-top: var(--rule-hair) solid var(--color-rule); scroll-margin-top: var(--space-xl); }
+.gradovi summary { display: grid; grid-template-columns: 11rem minmax(0, 1fr) 1rem; align-items: baseline; gap: 0 var(--space-sm); min-height: 44px; padding-block: var(--space-sm); cursor: pointer; list-style: none; line-height: 1.35; }
+.gradovi summary::-webkit-details-marker { display: none; }
+.gradovi summary::after { content: ""; justify-self: end; align-self: center; width: 0.5rem; height: 0.5rem; border: solid var(--color-accent); border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
+.gradovi details[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.gradovi details[open] summary .sitno { visibility: hidden; }
+.gradovi summary:hover .ime { color: var(--color-accent); }
+.gradovi .ime { font-weight: 500; }
+.gradovi .dani-mesta { margin-bottom: var(--space-md); }
+
+/* Разговор: питање словом за наслове, одговор обично, са бордо цртицом испред. Ко говори виде читачи екрана, а при копирању се не преноси */
+.tekst > .pitanje { margin-top: var(--space-xl); font-family: var(--font-display); font-weight: var(--display-weight); line-height: 1.35; letter-spacing: -0.008em; } .tekst > h2 + .pitanje { margin-top: var(--space-md); } .tekst > .odgovor { margin-top: var(--space-xs); }
+.odgovor::before { content: ""; display: inline-block; width: 1.1em; height: 3px; margin-right: 0.45em; vertical-align: 0.24em; background: var(--color-mark); }
+.za-citac { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; user-select: none; -webkit-user-select: none; }
+
+/* Напомена о исправци на врху вести */
+.ispravke-vesti { max-width: 62ch; margin-bottom: var(--space-lg); padding-block: var(--space-md); border-block: 2px solid var(--color-accent); font-size: var(--text-md); line-height: 1.5; }
+.ispravke-vesti p + p { margin-top: var(--space-sm); } .ispravke-vesti b { font-weight: 500; color: var(--color-accent); }
+
+/* Курсна листа и православни календар */
+.uz-dan { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); margin-top: var(--space-xl); }
+.traka-vreme .uz-dan { padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.traka-vreme .uz-dan h2, .grupa .uz-dan h3 { font-family: var(--font-body); font-size: var(--text-md); font-weight: 500; letter-spacing: 0; line-height: 1.4; }
+.uz-dan p { margin-top: var(--space-xs); max-width: 46ch; }
+.uz-dan .vece { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-section); line-height: 1.1; letter-spacing: var(--tracking-display); }
+.uz-dan.sam .vece { font-size: var(--text-display-s); }
+.kursevi { margin-block: var(--space-md); } .uz-dan.sam .kursevi { margin-block: 0; font-size: var(--text-read); }
+.kursevi :is(th, td) { padding: 7px 0; white-space: normal; } .uz-dan.sam .kursevi :is(th, td) { padding-block: var(--space-sm); }
+.kursevi thead th { border-top: 0; font-weight: 400; font-size: var(--text-sm); color: var(--color-muted); }
+.kursevi span { font-weight: 400; font-size: var(--text-sm); color: var(--color-muted); }
+.kursevi :is(th, td):nth-child(n + 2) { width: 1%; padding-left: var(--space-md); text-align: right; white-space: nowrap; }
+.kursevi td:last-child { font-weight: 500; }
+.uz-dan .vece span { font-size: 0.5em; letter-spacing: 0; } .uz-dan .crveno { width: fit-content; color: var(--color-accent); box-shadow: 0 3px 0 var(--color-hover); }
+
+/* Врх стране */
+.vrh-strane { padding-top: var(--space-2xl); display: grid; gap: var(--space-md); }
+.vrh-strane h1 { font-size: var(--text-display); line-height: 1; }
 .brojevi-veze { display: flex; gap: var(--space-xs) var(--space-lg); flex-wrap: wrap; align-items: center; }
 
 /* Дневна депеша: садржај остаје при руци, текст иде поред њега */
@@ -318,12 +377,12 @@ main > section.dalje { padding-top: 0; }
 .dalje a { display: block; padding-block: var(--space-lg) 0; text-decoration: none; }
 .dalje strong { display: block; margin-top: var(--space-xs); font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-section); line-height: 1.08; letter-spacing: var(--tracking-display); text-wrap: balance; max-width: 28ch; }
 .dalje a:hover strong { color: var(--color-accent); text-decoration: underline 2px var(--color-hover); text-underline-offset: 0.14em; }
-.dani { margin-top: var(--section-gap-s); }
-.dani ul { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-lg); padding: var(--space-lg) 0 0; margin: 0; list-style: none; }
-.dani a { display: block; text-decoration: none; }
-.dani strong { display: block; margin-top: var(--space-xs); font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-read); line-height: 1.25; }
-.dani a:hover strong { color: var(--color-accent); text-decoration: underline 2px var(--color-hover); text-underline-offset: 0.14em; }
-.dani .noviji { grid-column: 2; text-align: right; }
+.drugi-dani { margin-top: var(--section-gap-s); }
+.drugi-dani ul { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-lg); padding: var(--space-lg) 0 0; margin: 0; list-style: none; }
+.drugi-dani a { display: block; text-decoration: none; }
+.drugi-dani strong { display: block; margin-top: var(--space-xs); font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-read); line-height: 1.25; }
+.drugi-dani a:hover strong { color: var(--color-accent); text-decoration: underline 2px var(--color-hover); text-underline-offset: 0.14em; }
+.drugi-dani .noviji { grid-column: 2; text-align: right; }
 
 /* Табеле, стубићи, бројке */
 figcaption { font-family: var(--font-body); }

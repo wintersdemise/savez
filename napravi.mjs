@@ -395,7 +395,7 @@ for (const r of STRANE_RUBRIKA) {
   const liga = (b) => (r.id === 'sport' && b ? `<section class="container dan">${linija}<div class="dan-vrh"><h2>Три првенства</h2><p class="skok">${b.prvenstva.map((l) => `<a class="veza" href="#liga-${l.id}">${e(l.kratko)}</a>`).join('')}<a class="veza" href="#liga-vesti">Вести</a></p></div>${prvenstva(b, { n: 3, sidro: 'liga-' })}</section>` : '');
   const danPut = (i) => (i ? `${r.put}/${dani[i].b.datum}` : r.put); // најновији дан живи на главној адреси, па веза ка њему никад не застарева
   const strana = (i, glavna) => { const { b, v } = dani[i], star = dani[i + 1], nov = dani[i - 1];
-    const veze = star || nov ? `<nav class="container dani" aria-label="${r.ime}, други дани">${linija}<ul>${star ? `<li><a href="${u(danPut(i + 1))}" rel="prev"><span class="sitno">Старији дан</span><strong>${veliko(datum(star.b.datum))}</strong></a></li>` : ''}${nov ? `<li class="noviji"><a href="${u(danPut(i - 1))}" rel="next"><span class="sitno">Новији дан</span><strong>${veliko(datum(nov.b.datum))}</strong></a></li>` : ''}</ul></nav>` : '';
+    const veze = star || nov ? `<nav class="container drugi-dani" aria-label="${r.ime}, други дани">${linija}<ul>${star ? `<li><a href="${u(danPut(i + 1))}" rel="prev"><span class="sitno">Старији дан</span><strong>${veliko(datum(star.b.datum))}</strong></a></li>` : ''}${nov ? `<li class="noviji"><a href="${u(danPut(i - 1))}" rel="next"><span class="sitno">Новији дан</span><strong>${veliko(datum(nov.b.datum))}</strong></a></li>` : ''}</ul></nav>` : '';
     return `
 <section class="container vrh-strane">${vrh}</section>
 ${liga(glavna ? sPrv : imaPrvenstva(b) && b)}
