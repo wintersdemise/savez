@@ -125,6 +125,7 @@ for (const b of IZDANJA) {
   proveriTermine(gde, [b.vesti, b.naslovna]);
   proveriZvanja(gde, b);
   if (new Set(ids).size !== ids.length) throw new Error(gde + 'две вести имају исти id');
+  if (/re[-_]?kaze[\w.-]*[./]/i.test(JSON.stringify(b))) throw new Error(gde + 'о платформи RE:Казе пише се без икакве адресе или везе');
   for (const v of b.vesti) {
     if (!R[v.rubrika]) throw new Error(gde + v.id + ' има непознату рубрику ' + v.rubrika);
     if (v.odeljak && !odeljak(v)) throw new Error(gde + v.id + `: рубрика ${v.rubrika} нема одељак ${v.odeljak}`);
@@ -272,7 +273,7 @@ const deo = (b, n = 2) => {
   if (typeof b === 'string') return `<p>${saPostom(b)}</p>`;
   if (b.t === 'impresum') return deo(impresum());
   if (b.t === 'kontakt') return deo(kontakt());
-  if (b.t === 'pasus') return `<p>${b.veze.reduce((t, [ime, a]) => { if (b.tekst.split(ime).length !== 2 || !cistaAdresa(a)) throw new Error('Пасус: „' + ime + '“ мора да стоји тачно једном, уз чисту адресу'); return t.replace(e(ime), () => `<a href="${e(a)}">${e(ime)}</a>`); }, e(b.tekst))}</p>`;
+  if (b.t === 'pasus') return `<p>${b.veze.reduce((t, [ime, a]) => { const nasa = /^\d{3}\/[a-z0-9-]+$/.test(a); if (b.tekst.split(ime).length !== 2 || !(nasa ? IZDANJA.some((x) => x.vesti.some((v) => `${br(x)}/${v.id}` === a)) : cistaAdresa(a))) throw new Error('Пасус: „' + ime + '“ мора да стоји тачно једном, уз чисту адресу или ознаку наше вести (002/kijev)'); return t.replace(e(ime), () => `<a href="${nasa ? u(a) : e(a)}">${e(ime)}</a>`); }, e(b.tekst))}</p>`;
   if (b.t === 'medjunaslov') return `<h${n}${b.sidro ? ` id="${b.sidro}"` : ''}>${e(b.tekst)}</h${n}>`;
   if (b.t === 'govornici') return `<p>${e(b.uvod)}</p><ul class="lista govornici">${b.redovi.map((r) => `<li><a href="#${r.sidro}"><b>${e(r.ime)}</b></a>${r.uloga ? `, ${e(r.uloga)}` : ''}</li>`).join('')}</ul>`;
   if (b.t === 'lista') return `<ul class="lista">${b.stavke.map((x) => `<li>${e(x)}</li>`).join('')}</ul>`;
@@ -426,7 +427,7 @@ ${liga(sPrv)}<section class="container"${r.id === 'sport' ? ' id="liga-vesti"' :
 }
 
 /* Претрага: подаци су по месецима, да се у прегледач не вуче цела архива. Тражи savez.js, у самом прегледачу читаоца */
-const tekstVesti = (v) => v.telo.flatMap((d) => { if (typeof d === 'string') return [d]; if (d.t === 'stubici') return []; if (d.t === 'gradovi') return svaMesta(d).map((m) => m.ime); if (d.t === 'ispravke') return d.redovi.map((r) => r.tekst); if (d.t === 'ispravljena' || d.t === 'govornici') return []; if (d.t === 'intervju') return [...d.redovi.flatMap((r) => [r.pitanje, ...r.odgovor]), d.potpis]; if (d.t === 'stavovi') return d.redovi.flatMap((x) => [x.tema, x.tekst]); if (d.t === 'tok') return (d.uneseno || d.redovi).map((x) => x.tekst); return [d.naslov, ...[d.redovi || []].flat(3).filter((x) => typeof x === 'string'), d.ishod]; }).filter(Boolean).join(' ');
+const tekstVesti = (v) => v.telo.flatMap((d) => { if (typeof d === 'string') return [d]; if (d.t === 'pasus') return [d.tekst]; if (d.t === 'stubici') return []; if (d.t === 'gradovi') return svaMesta(d).map((m) => m.ime); if (d.t === 'ispravke') return d.redovi.map((r) => r.tekst); if (d.t === 'ispravljena' || d.t === 'govornici') return []; if (d.t === 'intervju') return [...d.redovi.flatMap((r) => [r.pitanje, ...r.odgovor]), d.potpis]; if (d.t === 'stavovi') return d.redovi.flatMap((x) => [x.tema, x.tekst]); if (d.t === 'tok') return (d.uneseno || d.redovi).map((x) => x.tekst); return [d.naslov, ...[d.redovi || []].flat(3).filter((x) => typeof x === 'string'), d.ishod]; }).filter(Boolean).join(' ');
 const PRETRAGA = {};
 for (const b of IZDANJA) (PRETRAGA[b.datum.slice(0, 7)] ??= []).push(...b.vesti.map((v) => ({ p: vestPut(b, v), n: v.naslov, j: najava(v), t: [v.podnaslov !== najava(v) && v.podnaslov, tekstVesti(v)].filter(Boolean).join(' '), o: [R[v.rubrika], odeljak(v), ...(v.kraj || []).map((id) => SVE_STRANE_ODELJAKA[id])].filter(Boolean).map((x) => x.ime), d: b.datum, s: v.objavljeno })));
 const MESECI_PRETRAGE = Object.keys(PRETRAGA).sort().reverse();

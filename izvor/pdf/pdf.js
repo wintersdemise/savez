@@ -49,7 +49,7 @@
     const visina = (t, f, v, k, w = SIR) => prelomi(t, f, v, w).length * v * k;
 
     const deo = (d, i, svi) => {
-      if (typeof d === 'string') return pasus(d, { uz: i === svi.length - 1 ? 24 : 0 });
+      if (typeof d === 'string' || d.t === 'pasus') return pasus(d.tekst || d, { uz: i === svi.length - 1 ? 24 : 0 });
       const naslov = (rezerva) => { if (d.naslov) { treba(18 + rezerva); y += 3; pasus(d.naslov, { f: 'srednje', v: 9.4, posle: 3 }); } };
       const izvor = () => { if (d.izvor) pasus(d.izvor, { v: 7.6, boja: SIVO, posle: 7 }); else y += 5; };
       if (d.t === 'tok') {
