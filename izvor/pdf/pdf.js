@@ -90,7 +90,7 @@
         });
         const naslovGrupe = (t, vel, mesta = 80) => { treba(mesta); y += 4; pasus(t, { f: 'naslov', v: vel, k: 1.2, posle: 4 }); };
         naslovGrupe(d.naslov, 12, 120);
-        d.grupe.forEach((g) => { naslovGrupe(g.ime, 10.6); spisak(g.mesta); g.odeljci.forEach((o) => { naslovGrupe(o.ime, 9.6); spisak(o.mesta); }); });
+        d.grupe.forEach((g) => { naslovGrupe(g.ime, 10.6); spisak(g.mesta); });
         return pasus(d.napomena, { v: 7.6, boja: SIVO, posle: 7 });
       }
       if (d.t === 'tabela') {
