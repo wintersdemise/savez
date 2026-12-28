@@ -34,13 +34,15 @@
     const dalje = () => { if (stubac === 0) { stubac = 1; y = vrh; } else nova(); };
     const treba = (h) => { if (y + h > DNO) dalje(); };
     const naVrhu = () => y <= vrh + 0.1;
-    const pasus = (t, { f = 'obicno', v = 9.4, k = 1.36, boja = MASTILO, w = SIR, dx = 0, posle = 5, uz = 0 } = {}) => {
+    const pasus = (t, { f = 'obicno', v = 9.4, k = 1.36, boja = MASTILO, w = SIR, dx = 0, posle = 5, uz = 0, crtica = false } = {}) => {
+      if (crtica) t = `— ${t}`; // одговор у разговору: бордо цртица
       const r = f === 'naslov' ? uravnotezi(t, f, v, w - dx) : prelomi(t, f, v, w - dx), h = v * k;
       r.forEach((x, i) => {
         // без усамљеног првог или последњег реда
         const zajedno = (i === 0 && r.length > 1) || (i === r.length - 2 && i > 0) ? 2 : 1;
         treba(h * zajedno + (i >= r.length - 2 ? uz : 0)); // uz: простор за ред са изворима
-        red(x, X() + dx, y + v * 0.98, f, v, boja); y += h;
+        if (crtica && !i) { crta(X() + dx, y + v * 0.72, sirina('—', f, v), BORDO, 1.5); red(x.slice(2), X() + dx + sirina('— ', f, v), y + v * 0.98, f, v, boja); } else red(x, X() + dx, y + v * 0.98, f, v, boja);
+        y += h;
       });
       y += posle;
     };
@@ -81,7 +83,7 @@
       }
       if (d.t === 'ispravke') { d.redovi.forEach((r) => pasus(`Исправка, ${r.kada}. ${r.tekst}`, { f: 'srednje', v: 8.6, boja: BORDO, posle: 5 })); return; }
       if (d.t === 'ispravljena') return pasus(`Исправљена вест: ${d.naslov}, издање бр. ${d.broj}.`, { uz: i === svi.length - 1 ? 24 : 0 });
-      if (d.t === 'intervju') { d.redovi.forEach((r) => { treba(48); pasus(`САВЕЗ: ${r.pitanje}`, { f: 'srednje', boja: BORDO, posle: 2 }); r.odgovor.forEach((x, i) => pasus(i ? x : `${d.govori}: ${x}`, i === r.odgovor.length - 1 ? { posle: 10 } : {})); }); return pasus(d.potpis, { v: 8.2, boja: SIVO, posle: 7 }); }
+      if (d.t === 'intervju') { d.redovi.forEach((r) => { treba(48); pasus(r.pitanje, { f: 'naslov', posle: 2 }); r.odgovor.forEach((x, i) => pasus(x, { crtica: !i, posle: i === r.odgovor.length - 1 ? 10 : 5 })); }); return pasus(d.potpis, { v: 8.2, boja: SIVO, posle: 7 }); }
       if (d.t === 'gradovi') {
         const v = 8.2, h = 10.8, spisak = (l) => l.forEach((m) => {
           const redovi = m.dani.map((x) => [x, prelomi(x.opis, 'obicno', v, SIR - 116)]);
