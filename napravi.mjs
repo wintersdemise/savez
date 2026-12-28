@@ -12,7 +12,7 @@ const LIST = citaj('list.json'), STRANICE = citaj('stranice.json');
 const IZDANJA = fs.readdirSync(path.join(K, 'podaci/izdanja')).filter((f) => /^\d+\.json$/.test(f)).map((f) => citaj('izdanja/' + f)).sort((a, b) => b.broj - a.broj);
 const MESTA = citaj('mesta.json'); // места за прогнозу: групе и координате
 const PUTANJA = process.env.PUTANJA || LIST.putanja;
-const NAJNOVIJE = IZDANJA[0], IZDANJA_U_RUBRICI = 7;
+const NAJNOVIJE = IZDANJA[0];
 
 const SAT = /^([01]?\d|2[0-3])\.[0-5]\d$/, STIM = /^https:\/\/shared\.akamai\.steamstatic\.com\/store_item_assets\/steam\/apps\/\d+\//;
 const RUBRIKE = [
@@ -148,6 +148,8 @@ for (const b of IZDANJA) {
     if (!s.opis || !s.autor || !s.licenca || !s.izvorVeza || !s.licencaVeza) throw new Error(gde + id + ': слика мора да има опис, аутора, лиценцу и везе');
     if (!/^https:\/\/(thumb|upload)\.wikimedia\.org\/wikipedia\/commons\//.test(s.adresa) || !s.izvorVeza.startsWith('https://commons.wikimedia.org/wiki/File:')) throw new Error(gde + id + ': слика сме да буде само са Викимедијине оставе');
   }
+  // Наставак вести не понавља слику из ранијих бројева. Изузетак је портрет победника избора, који није у пољу slika
+  for (const { id, slika: s } of b.vesti) if (s) for (const x of IZDANJA) if (x.broj < b.broj) for (const v of x.vesti) if (v.slika?.adresa === s.adresa) throw new Error(gde + `${id} има исту слику као ${x.broj}/${v.id}. Нађи другу или стави графику`);
   for (const l of b.prvenstva || []) {
     if (!l.id || !l.naziv || !l.stanje || !l.izvor || !l.presek) throw new Error(gde + 'првенство мора да има id, назив, стање, извор и пресек');
     if (l.tabela.some((r, i) => r.length !== 3 || (i && r[2] > l.tabela[i - 1][2]))) throw new Error(gde + l.naziv + ': табела није поређана по бодовима');
@@ -383,14 +385,26 @@ const sPrv = IZDANJA.find(imaPrvenstva);
 const STRANE_RUBRIKA = MENI.flatMap((r) => [r, ...r.odeljci.map((o) => ({ ...o, uRubrici: r, odeljci: [], opis: '' }))]);
 /* Ред са везама: рубрика и сви њени одељци, исти на свакој од тих страна */
 const redOdeljaka = (r, ovde) => `<nav class="odeljci-red" aria-label="Одељци рубрике ${r.ime}"><ul>${[{ ...r, ime: 'Све' }, ...r.odeljci].map((o) => `<li><a href="${u(o.put)}"${o.put === ovde ? ' aria-current="page"' : ''}>${o.ime}</a></li>`).join('')}</ul></nav>`;
-for (const r of STRANE_RUBRIKA) { // Рубрике и одељци, последњих седам издања која имају такве вести
+/* Рубрике и одељци по данима. Главна адреса увек показује последњи дан који у тој рубрици има вести, а сваки дан има и своју сталну страну (/igrice/2026-12-27/).
+   Дани без вести се прескачу, па празних страна нема. Једино одељак који још нема ниједну вест има главну страну са напоменом */
+for (const r of STRANE_RUBRIKA) {
   const matica = r.uRubrici || r, jeste = (x) => (r.uRubrici ? uOdeljku(x, r.id) : x.rubrika === r.id || r.odeljci.some((o) => uOdeljku(x, o.id)));
-  const dani = IZDANJA.map((b) => ({ b, v: b.vesti.filter(jeste) })).filter((x) => x.v.length || (matica.odeljci.length && x.b === NAJNOVIJE)).slice(0, IZDANJA_U_RUBRICI);
-  dodaj(r.put, r.ime, `${r.ime} у листу Савез: ${r.opis ? r.opis.replace(/^.(?=[а-яђјљњћџ])/, (x) => x.toLowerCase()) : 'најважније вести дана.'}`, `
-<section class="container vrh-strane"><h1>${r.ime}</h1>${r.opis ? `<p class="podnaslov">${r.opis}</p>` : ''}${matica.odeljci.length ? redOdeljaka(matica, r.put) : ''}</section>
-${r.id === 'sport' && sPrv ? `<section class="container dan">${linija}<div class="dan-vrh"><h2>Три првенства</h2><p class="skok">${sPrv.prvenstva.map((l) => `<a class="veza" href="#liga-${l.id}">${e(l.kratko)}</a>`).join('')}<a class="veza" href="#liga-vesti">Вести</a></p></div>${prvenstva(sPrv, { n: 3, sidro: 'liga-' })}</section>` : ''}
-${dani.length ? dani.map(({ b, v }, i) => `<section class="container dan"${r.id === 'sport' && !i ? ' id="liga-vesti"' : ''}>${linija}<div class="dan-vrh"><h2><a href="${u('depesa/' + br(b))}">${veliko(datum(b.datum))}</a></h2><a class="veza" href="${u('depesa/' + br(b))}">Отвори цео дневни лист</a></div>${v.length ? redVesti(b, v, r.id) : `<p class="nema-vesti">Данас нема вести из ${r.uRubrici ? 'овог одељка' : 'ове рубрике'}.</p>`}</section>`).join('') : `<section class="container">${linija}<div class="prazno"><p class="podnaslov">${r.id === 'analize' ? `У издању бр. ${br(NAJNOVIJE)} нема анализа. Тумачења ће стајати овде, јасно означена и одвојена од вести.` : 'У последњим издањима нема вести из ове рубрике.'}</p><a class="veza" href="${u('depesa')}">Отвори Дневну депешу</a></div></section>`}
-${IZDANJA.length > IZDANJA_U_RUBRICI ? `<section class="container"><a class="veza" href="${u('arhiva')}">Старија издања су у Архиви</a></section>` : ''}`, matica.put);
+  const dani = IZDANJA.map((b) => ({ b, v: b.vesti.filter(jeste) })).filter((x) => x.v.length);
+  const vrh = `<h1>${r.ime}</h1>${r.opis ? `<p class="podnaslov">${r.opis}</p>` : ''}${matica.odeljci.length ? redOdeljaka(matica, r.put) : ''}`;
+  const uvod = r.opis ? r.opis.replace(/^.(?=[а-яђјљњћџ])/, (x) => x.toLowerCase()) : 'најважније вести дана.';
+  const liga = (b) => (r.id === 'sport' && b ? `<section class="container dan">${linija}<div class="dan-vrh"><h2>Три првенства</h2><p class="skok">${b.prvenstva.map((l) => `<a class="veza" href="#liga-${l.id}">${e(l.kratko)}</a>`).join('')}<a class="veza" href="#liga-vesti">Вести</a></p></div>${prvenstva(b, { n: 3, sidro: 'liga-' })}</section>` : '');
+  const danPut = (i) => (i ? `${r.put}/${dani[i].b.datum}` : r.put); // најновији дан живи на главној адреси, па веза ка њему никад не застарева
+  const strana = (i, glavna) => { const { b, v } = dani[i], star = dani[i + 1], nov = dani[i - 1];
+    const veze = star || nov ? `<nav class="container dani" aria-label="${r.ime}, други дани">${linija}<ul>${star ? `<li><a href="${u(danPut(i + 1))}" rel="prev"><span class="sitno">Старији дан</span><strong>${veliko(datum(star.b.datum))}</strong></a></li>` : ''}${nov ? `<li class="noviji"><a href="${u(danPut(i - 1))}" rel="next"><span class="sitno">Новији дан</span><strong>${veliko(datum(nov.b.datum))}</strong></a></li>` : ''}</ul></nav>` : '';
+    return `
+<section class="container vrh-strane">${vrh}</section>
+${liga(glavna ? sPrv : imaPrvenstva(b) && b)}
+<section class="container dan"${r.id === 'sport' ? ' id="liga-vesti"' : ''}>${linija}<div class="dan-vrh"><h2>${veliko(datum(b.datum))}</h2><a class="veza" href="${u('depesa/' + br(b))}">Отвори цео дневни лист</a></div>${redVesti(b, v, r.id)}</section>
+${veze}`; };
+  dodaj(r.put, r.ime, `${r.ime} у листу Савез: ${uvod}`, dani.length ? strana(0, true) : `
+<section class="container vrh-strane">${vrh}</section>
+${liga(sPrv)}<section class="container"${r.id === 'sport' ? ' id="liga-vesti"' : ''}>${linija}<div class="prazno"><p class="podnaslov">${r.id === 'analize' ? 'Анализа још нема. Тумачења ће стајати овде, јасно означена и одвојена од вести.' : `Данас нема вести из ${r.uRubrici ? 'овог одељка' : 'ове рубрике'}.`}</p><a class="veza" href="${u('depesa')}">Отвори Дневну депешу</a></div></section>`, matica.put);
+  dani.forEach(({ b }, i) => dodaj(`${r.put}/${b.datum}`, `${r.ime}, ${datum(b.datum, false)}`, `${r.ime} у листу Савез, ${datum(b.datum)}: ${uvod}`, strana(i), matica.put));
 }
 
 /* Претрага: подаци су по месецима, да се у прегледач не вуче цела архива. Тражи savez.js, у самом прегледачу читаоца */
