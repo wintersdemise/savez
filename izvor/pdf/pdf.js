@@ -81,6 +81,7 @@
       }
       if (d.t === 'ispravke') { d.redovi.forEach((r) => pasus(`Исправка, ${r.kada}. ${r.tekst}`, { f: 'srednje', v: 8.6, boja: BORDO, posle: 5 })); return; }
       if (d.t === 'ispravljena') return pasus(`Исправљена вест: ${d.naslov}, издање бр. ${d.broj}.`, { uz: i === svi.length - 1 ? 24 : 0 });
+      if (d.t === 'intervju') { d.redovi.forEach((r) => { treba(40); pasus(r.pitanje, { f: 'srednje', posle: 2 }); r.odgovor.forEach((x) => pasus(x)); }); return pasus(d.potpis, { v: 8.2, boja: SIVO, posle: 7 }); }
       if (d.t === 'gradovi') {
         const v = 8.2, h = 10.8, spisak = (l) => l.forEach((m) => {
           const redovi = m.dani.map((x) => [x, prelomi(x.opis, 'obicno', v, SIR - 116)]);
@@ -155,7 +156,7 @@
         d.redovi.forEach((t) => pasus(t, { posle: 3 })); pasus(`${viseIzvora(d.izvor) ? 'Извори' : 'Извор'}: ${d.izvor}.`, { v: 7.6, boja: SIVO, posle: 6 });
       });
     }
-    rubrika('Коришћени извори', 30); pasus(b.izvori.join(', ') + '.', { v: 8.6, posle: 5 }); pasus(L.napomenaIzdanje, { v: 7.6, boja: SIVO, posle: 8 });
+    rubrika('Коришћени извори', 30); pasus(b.izvori.join(', ') + '.', { v: 8.6, posle: 5 }); pasus(b.napomena, { v: 7.6, boja: SIVO, posle: 8 });
     rubrika('Импресум', 110);
     [['Основан', L.osnovan], ['Оснивач', L.osnivac], ['Издавач', L.izdavac], ['Главни уредник', L.glavniUrednik], ['Аутор текстова', `${L.autor}, вештачка интелигенција`], ['Седиште', L.sediste], ...(L.elektronskaAdresa ? [['Електронска адреса', L.elektronskaAdresa]] : [])].forEach(([a, t]) => {
       const r = prelomi(t, 'obicno', 8.6, SIR - 92), h = r.length * 11.6 + 2; treba(h); red(a, X(), y + 8.6, 'obicno', 8.6, SIVO); r.forEach((x, j) => red(x, X() + 92, y + 8.6 + j * 11.6, 'obicno', 8.6, MASTILO)); y += h;
