@@ -317,7 +317,7 @@ const imaPrvenstva = (b) => !!b.prvenstva?.length;
 /* Странице: svaka враћа { put, naslov, opis, tek, html } */
 const strane = [];
 /* Свака веза ван Савеза отвара се у новој картици, а читачу екрана се то каже. Унутрашње везе остају у истој */
-const spoljne = (html) => html.replace(/<a ([^>]*?)href="(https?:\/\/[^"]+)"([^>]*)>([\s\S]*?)<\/a>/g, (cela, pre, adresa, posle, tekst) => (adresa.startsWith(LIST.adresa + '/') || adresa === LIST.adresa ? cela : `<a ${pre}href="${adresa}"${posle} target="_blank" rel="noopener">${tekst}<span class="visually-hidden"> (нова картица)</span></a>`));
+const spoljne = (html) => html.replace(/<a ([^>]*?)href="(https?:\/\/[^"]+)"([^>]*)>([\s\S]*?)<\/a>/g, (cela, pre, adresa, posle, tekst) => (adresa.startsWith(LIST.adresa + '/') || adresa === LIST.adresa ? cela : `<a ${pre}href="${adresa}"${posle} target="_blank" rel="noopener" aria-describedby="nova-kartica">${tekst}</a>`));
 const dodaj = (put, naslov, opis, html, tek = put, jos = {}) => strane.push({ put, naslov, opis, html: spoljne(html), tek, ...jos });
 
 { // Насловна
@@ -506,6 +506,7 @@ ${s === NEMA ? '<meta name="robots" content="noindex">' : `<meta property="og:ur
   </div>
 </div></footer>
 <script src="${koren}savez.js?v=${VERZIJA}"></script>${kraj}
+<span id="nova-kartica" hidden>отвара се у новој картици</span>
 </body>
 </html>
 `;
