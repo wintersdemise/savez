@@ -271,7 +271,7 @@
    "izvor": "Б92, Танјуг, Директно, Н1",
    "adrese": [["Б92", "https://www.b92.net/info/politika/297236/saicicu-stizu-cestitke-na-pobedi-iz-celog-sveta/vest"], ["Танјуг", "https://www.tanjug.rs/eu/vesti/309970/ursula-fon-der-lajen-i-marta-kos-cestitale-radomiru-saicicu-pobedu-na-izborima/vest"], ["Директно", "https://direktno.rs/politika/763053/aleksandar-vucic-radomir-saicic-pobeda-izbori.html"], ["Н1", "https://n1info.rs/vesti/ko-je-sve-cestitao-saicicu/"]],
    "kraj": ["republika-srpska", "crna-gora"],
-   "grafika": "Честитке",
+   "portretPobednika": true,
    "objavljeno": "9.55"
   },
   {
@@ -332,7 +332,16 @@
    ],
    "izvor": "РИК, КоССев о резултатима, КоССев о Рачи",
    "adrese": [["РИК", "https://www.rik.parlament.gov.rs/542645/rezultati/824732/"], ["КоССев о резултатима", "https://kossev.info/radomir-saicic-pobedio-u-prvom-krugu-predsednickih-izbora-izuzetno-slab-odziv-biraca-sa-kosova/"], ["КоССев о Рачи", "https://kossev.info/slaba-izlaznost-biraca-sa-kosova-u-raci-glasanje-protice-mirno/"]],
-   "grafika": "3,52%",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Centar_Ra%C5%A1ke_sa_crkvom1.jpg/960px-Centar_Ra%C5%A1ke_sa_crkvom1.jpg",
+    "opis": "Центар Рашке, једног од места где су гласали бирачи са Косова и Метохије",
+    "snimljeno": "јул 2011",
+    "autor": "CrniBombarder!!!",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Centar_Ra%C5%A1ke_sa_crkvom1.jpg",
+    "arhivska": true
+   },
    "objavljeno": "9.55"
   },
   {
@@ -347,7 +356,16 @@
    ],
    "izvor": "„Глас Српске“",
    "adrese": [["„Глас Српске“", "https://www.glassrpske.com/cir/novosti/banjaluka/banjaluka-u-utorak-odlucuje-o-budzetu-od-353-miliona-km/668679"]],
-   "grafika": "353,7",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Gradska_uprava_Banja_Luka.jpg/960px-Gradska_uprava_Banja_Luka.jpg",
+    "opis": "Зграда Градске управе и Скупштине града у Бањалуци",
+    "snimljeno": "август 2025",
+    "autor": "ArhistefoBL",
+    "licenca": "CC0",
+    "licencaVeza": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Gradska_uprava_Banja_Luka.jpg",
+    "arhivska": true
+   },
    "objavljeno": "9.55"
   },
   {
@@ -373,7 +391,16 @@
     ["„Стандард“", "https://standard.co.me/politika/sjednica-skupstine-pocinje-u-14-casova-bez-rasprave-o-budzetu"],
     ["„Борба“", "https://borba.me/kriza-pred-novu-godinu-budzet-na-cekanju-euro-model-i-vece-plate-pod-znakom-pitanja/"],
     ["„Кодекс“", "https://kodex.me/mandic-za-srijedu-zakazao-novu-sjednicu-nije-otkrio-sto-ce-biti-na-dnevnom-redu/"]],
-   "grafika": "47 : 34",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Skup%C5%A1tina.JPG/960px-Skup%C5%A1tina.JPG",
+    "opis": "Зграда Скупштине Црне Горе у Подгорици",
+    "snimljeno": "октобар 2012",
+    "autor": "Rasho992",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Skup%C5%A1tina.JPG",
+    "arhivska": true
+   },
    "objavljeno": "11.43",
    "izmenjeno": "14.38",
    "izvor": "Радио-телевизија Никшић, Радио Титоград, Портал Аналитика, „Дан“, ПВ портал, „Стандард“, „Борба“, „Кодекс“"
@@ -391,7 +418,16 @@
    "izvor": "Ал Џазира Балканс, „Глас Српске“, „Фокус“",
    "adrese": [["Ал Џазира Балканс", "https://balkans.aljazeera.net/news/balkan/2026/12/27/mup-ks-uhapsio-32-godisnjaka-osumnjicenog-za-podmetanje-pozara-na-bentbasi-u-kojem-su-poginule-tri-osobe"], ["„Глас Српске“", "https://www.glassrpske.com/cir/hronika/hronika_vijesti/sta-se-desavalo-prije-pozara-na-bentbasi-sumnjivi-muskarac-privukao-paznju-colpe/668681"], ["„Фокус“", "https://www.fokus.ba/vijesti/crna-hronika/zavrsen-uvidjaj-na-zgaristu-restorana-bazeni-evo-sta-je-saopceno-iz-tuzilastva-ks/3606990/"]],
    "ispravlja": "001/sarajevo-pozar",
-   "grafika": "Исправка",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bembasa%2C_Sarajevo_%2842457663171%29.jpg/960px-Bembasa%2C_Sarajevo_%2842457663171%29.jpg",
+    "opis": "Миљацка код Бентбаше у Сарајеву",
+    "snimljeno": "2018",
+    "autor": "Jocelyn Erskine-Kellie",
+    "licenca": "CC BY 2.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/2.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Bembasa,_Sarajevo_(42457663171).jpg",
+    "arhivska": true
+   },
    "objavljeno": "10.25"
   },
   {
@@ -485,7 +521,16 @@
    "izvor": "„Остров“, LB.ua",
    "adrese": [["„Остров“", "https://www.ostro.org/news/na-donechchyni-za-dobu-vnaslidok-obstriliv-zagynulo-chetvero-tsyvilnyh-i576955"], ["LB.ua", "https://en.lb.ua/news/2026/12/27/56434_four_killed_seven_injured_day.html"]],
    "ispravlja": "001/kijev",
-   "grafika": "Исправка",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_%289644947002%29.jpg/960px-%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_%289644947002%29.jpg",
+    "opis": "Дњепар у Кијеву",
+    "snimljeno": "2013",
+    "autor": "spoilt.exile",
+    "licenca": "CC BY-SA 2.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_(9644947002).jpg",
+    "arhivska": true
+   },
    "objavljeno": "10.25"
   },
   {
@@ -499,7 +544,16 @@
    ],
    "izvor": "Асошијетед прес, преко ПБС-а, Ал Џазира",
    "adrese": [["Асошијетед прес, преко ПБС-а", "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"], ["Ал Џазира", "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"]],
-   "grafika": "2,5 мин",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ministerstwo_Obrony_Narodowej_al._Niepodleg%C5%82o%C5%9Bci.jpg/960px-Ministerstwo_Obrony_Narodowej_al._Niepodleg%C5%82o%C5%9Bci.jpg",
+    "opis": "Зграда Министарства одбране Пољске у Варшави",
+    "snimljeno": "април 2017",
+    "autor": "Adrian Grycuk",
+    "licenca": "CC BY-SA 3.0 PL",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/pl/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Ministerstwo_Obrony_Narodowej_al._Niepodleg%C5%82o%C5%9Bci.jpg",
+    "arhivska": true
+   },
    "objavljeno": "9.55"
   },
   {
@@ -587,7 +641,16 @@
    ],
    "izvor": "„Глас Српске“, Б92",
    "adrese": [["„Глас Српске“", "https://www.glassrpske.com/cir/sport/kosarka/topic-briljirao-protiv-hjustona-ubacio-rekordnih-20-poena/668756"], ["Б92", "https://www.b92.net/info/razno/297227/novine-do-16-casova-glasalo-2498-odsto-upisanih-biraca-pocinje-sanacija-i-u-crvenoj-zoni-foto/vest"]],
-   "grafika": "20",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Toyota_Center_Game_7_2018_playoffs.jpg/960px-Toyota_Center_Game_7_2018_playoffs.jpg",
+    "opis": "Дворана „Тојота центар“ у Хјустону",
+    "snimljeno": "мај 2018",
+    "autor": "Hhk1989",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Toyota_Center_Game_7_2018_playoffs.jpg",
+    "arhivska": true
+   },
    "objavljeno": "9.55"
   },
   {

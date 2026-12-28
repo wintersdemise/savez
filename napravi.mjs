@@ -119,6 +119,8 @@ const svaMesta = (d) => d.grupe.flatMap((g) => g.mesta);
 const tokVesti = (b, v) => { const t = v.telo.find((d) => d?.t === 'tok'); return t ? t.redovi.map((r) => ({ ...r, datum: r.datum || b.datum })).sort((x, y) => (y.datum + y.sat.padStart(5, '0')).localeCompare(x.datum + x.sat.padStart(5, '0'))) : []; };
 /* Вест о победнику избора носи његов портрет на свакој страни: једна вест, једна слика */
 const portretIshoda = (v) => { const p = v.telo.find((d) => d?.t === 'rezultati' && d.pobednici)?.pobednici; return p?.length === 1 && p[0].slika ? p[0].slika : null; };
+/* Вест о његовој победи (честитке и слично) сме да понесе исти портрет: "portretPobednika": true */
+const portret = (b, v) => portretIshoda(v) || (v.portretPobednika ? b.vesti.map(portretIshoda).find(Boolean) : null);
 /* Провера издања: боље да градња стане него да изађе покварена страна */
 for (const b of IZDANJA) {
   const ids = b.vesti.map((v) => v.id), gde = `Издање ${b.broj}: `;
@@ -140,8 +142,9 @@ for (const b of IZDANJA) {
     if (!v.odeljak && OBAVEZAN_ODELJAK.includes(v.rubrika)) throw new Error(gde + v.id + `: вест у рубрици ${v.rubrika} мора да има одељак`);
     if (!v.naslov || !v.telo?.length || !v.izvor) throw new Error(gde + v.id + ' нема наслов, текст или извор');
     for (const p of ['objavljeno', 'izmenjeno']) if (p === 'objavljeno' ? !SAT.test(v[p]) : v[p] && !SAT.test(v[p])) throw new Error(gde + v.id + `: ${p} мора да буде сат по београдском времену, на пример 14.05`);
-    if (portretIshoda(v)) { if (v.slika || v.grafika) throw new Error(gde + v.id + ': вест о победнику нема поље slika, свуда иде портрет из блока rezultati'); }
-    else if (!v.slika && !v.grafika) throw new Error(gde + v.id + ' нема ни слику ни графику');
+    if (portret(b, v)) { if (v.slika || v.grafika) throw new Error(gde + v.id + ': вест о победнику нема поље slika, свуда иде портрет из блока rezultati'); }
+    else if (v.portretPobednika) throw new Error(gde + v.id + ': portretPobednika, а у издању нема портрета победника');
+    else if (v.slika ? v.grafika || v.bezSlike : !(v.grafika && v.bezSlike)) throw new Error(gde + v.id + ' нема праву слику. Ако слике догађаја нема, иде место, зграда или особа из вести. grafika сме само уз bezSlike: где је слика тражена и зашто је нема');
     if (!/^[a-z0-9-]+$/.test(v.id)) throw new Error(gde + v.id + ': id сме да има само мала латинична слова, цифре и цртицу');
   }
   for (const { id, rubrika, slika: s } of b.vesti) if (s) {
@@ -152,8 +155,8 @@ for (const b of IZDANJA) {
     if (!s.opis || !s.autor || !s.licenca || !s.izvorVeza || !s.licencaVeza) throw new Error(gde + id + ': слика мора да има опис, аутора, лиценцу и везе');
     if (!/^https:\/\/(thumb|upload)\.wikimedia\.org\/wikipedia\/commons\//.test(s.adresa) || !s.izvorVeza.startsWith('https://commons.wikimedia.org/wiki/File:')) throw new Error(gde + id + ': слика сме да буде само са Викимедијине оставе');
   }
-  // Наставак вести не понавља слику из ранијих бројева. Портрет победника је изузетак, њега поставља portretIshoda
-  for (const { id, slika: s } of b.vesti) if (s) for (const x of IZDANJA) if (x.broj < b.broj) for (const v of x.vesti) if (v.slika?.adresa === s.adresa) throw new Error(gde + `${id} има исту слику као ${x.broj}/${v.id}. Нађи другу или стави графику`);
+  // Наставак вести не понавља слику из ранијих бројева. Изузеци: портрет победника и исправка, која носи слику вести коју исправља
+  for (const { id, slika: s, ispravlja } of b.vesti) if (s) for (const x of IZDANJA) if (x.broj < b.broj) for (const v of x.vesti) if (v.slika?.adresa === s.adresa && ispravlja !== `${String(x.broj).padStart(3, '0')}/${v.id}`) throw new Error(gde + `${id} има исту слику као ${x.broj}/${v.id}. Нађи другу`);
   for (const l of b.prvenstva || []) {
     if (!l.id || !l.naziv || !l.stanje || !l.izvor || !l.presek) throw new Error(gde + 'првенство мора да има id, назив, стање, извор и пресек');
     if (l.tabela.some((r, i) => r.length !== 3 || (i && r[2] > l.tabela[i - 1][2]))) throw new Error(gde + l.naziv + ': табела није поређана по бодовима');
@@ -197,7 +200,7 @@ for (const b of IZDANJA) for (const v of b.vesti) {
   });
   v.telo.splice(i - 1, 0, { t: 'govornici', uvod: 'Изјаве за САВЕЗ дали су:', redovi });
 }
-for (const b of IZDANJA) for (const v of b.vesti) { const p = portretIshoda(v); if (p) v.slika = { ...p, portret: true }; }
+for (const b of IZDANJA) for (const v of b.vesti) { const p = portret(b, v); if (p) v.slika = { ...p, portret: true }; }
 for (const b of IZDANJA) b.vesti.sort((x, y) => RUBRIKE.indexOf(R[x.rubrika]) - RUBRIKE.indexOf(R[y.rubrika])); // редослед рубрика, унутра како је у подацима
 
 for (const b of IZDANJA) for (const v of b.vesti) for (const d of v.telo) if (d?.t === 'tok') d.uneseno = tokVesti(b, v);

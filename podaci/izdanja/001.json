@@ -781,7 +781,16 @@
    ],
    "izvor": "Нова, Недељник",
    "adrese": [["Нова", "https://nova.rs/vesti/politika/zbog-eksplozije-u-prvoj-iskri-promenjena-biracka-mesta-u-baricu-i-umci-evo-gde-ce-gradjani-glasati-27-decembra"], ["Недељник", "https://www.nedeljnik.rs/gde-glasaju-gradjani-barica-ovo-su-nove-lokacije-11-birackih-mesta-u-obrenovcu-i-na-cukarici/"]],
-   "grafika": "11",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Raskrsnica_ulica_Hajduk_Veljkova_%28Obrenovac%29_i_Vuka_Karad%C5%BEi%C4%87a_%28Obrenovac%29.jpg/960px-Raskrsnica_ulica_Hajduk_Veljkova_%28Obrenovac%29_i_Vuka_Karad%C5%BEi%C4%87a_%28Obrenovac%29.jpg",
+    "opis": "Раскрсница Хајдук Вељкове и Вука Караџића у Обреновцу",
+    "snimljeno": "октобар 2020",
+    "autor": "AlMaPo",
+    "licenca": "CC0",
+    "licencaVeza": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Raskrsnica_ulica_Hajduk_Veljkova_(Obrenovac)_i_Vuka_Karad%C5%BEi%C4%87a_(Obrenovac).jpg",
+    "arhivska": true
+   },
    "objavljeno": "13.20",
    "izmenjeno": "20.14"
   },
@@ -798,7 +807,16 @@
    ],
    "izvor": "Н1, Телеграф, Б92",
    "adrese": [["Н1", "https://n1info.rs/vesti/vlasnici-milenijum-tima-pusteni-da-se-brane-sa-slobode/"], ["Телеграф", "https://www.telegraf.rs/vesti/hronika/4458996-sud-odbio-da-odredi-pritvor-vlasnici-milenijum-tima-i-denjub-riversajda-pusteni-da-se-brane-sa-slobode"], ["Б92", "https://www.b92.net/info/hronika/296744/saslusani-vlasnici-milenijum-tima/vest"]],
-   "grafika": "„Југославија“",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Hotel_Jugoslavija_%282020%29_01.jpg/960px-Hotel_Jugoslavija_%282020%29_01.jpg",
+    "opis": "Некадашњи хотел „Југославија“ на Новом Београду",
+    "snimljeno": "јун 2020",
+    "autor": "Milica Buha",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Hotel_Jugoslavija_(2020)_01.jpg",
+    "arhivska": true
+   },
    "objavljeno": "20.18"
   },
   {
@@ -814,7 +832,16 @@
    ],
    "izvor": "РТС, 27. децембар",
    "adrese": [["РТС", "https://www.rts.rs/vesti/drustvo/6115595/ustavni-sud-prosveta-jubilarne-nagrade-otpremnina.html"]],
-   "grafika": "Уставни суд",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%D0%A4%D0%B0%D1%81%D0%B4%D0%B3%D1%84%D0%B4%D0%B3%D1%84%D0%B4%D0%B3.JPG/960px-%D0%A4%D0%B0%D1%81%D0%B4%D0%B3%D1%84%D0%B4%D0%B3%D1%84%D0%B4%D0%B3.JPG",
+    "opis": "Школа „Никола Тесла“ у Београду",
+    "snimljeno": "септембар 2012",
+    "autor": "Sinobador",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B0%D1%81%D0%B4%D0%B3%D1%84%D0%B4%D0%B3%D1%84%D0%B4%D0%B3.JPG",
+    "arhivska": true
+   },
    "objavljeno": "13.20"
   },
   {
@@ -1166,7 +1193,16 @@
    ],
    "izvor": "Еуроњуз, „Дифенс пост“",
    "adrese": [["Еуроњуз", "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon"], ["„Дифенс пост“", "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/"]],
-   "grafika": "Либан",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Beirut_skyline%2C_Beirut%2C_Lebanon.jpg/960px-Beirut_skyline%2C_Beirut%2C_Lebanon.jpg",
+    "opis": "Поглед на Бејрут из правца луке",
+    "snimljeno": "септембар 2008",
+    "autor": "Vyacheslav Argenberg",
+    "licenca": "CC BY 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Beirut_skyline,_Beirut,_Lebanon.jpg",
+    "arhivska": true
+   },
    "objavljeno": "15.45"
   },
   {
@@ -1181,7 +1217,16 @@
    ],
    "izvor": "Јаху њуз, „Пинк њуз“",
    "adrese": [["Јаху њуз", "https://uk.news.yahoo.com/least-nine-killed-stadium-crush-100835880.html"], ["„Пинк њуз“", "https://www.thepinknews.com/2026/12/27/tiakola-concert-crush-cameroon-2026/"]],
-   "grafika": "9",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Rond-poind_du_20_mai%2C_Yaound%C3%A9_2014.JPG/960px-Rond-poind_du_20_mai%2C_Yaound%C3%A9_2014.JPG",
+    "opis": "Центар Јаундеа, главног града Камеруна",
+    "snimljeno": "новембар 2014",
+    "autor": "Bdx",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Rond-poind_du_20_mai,_Yaound%C3%A9_2014.JPG",
+    "arhivska": true
+   },
    "objavljeno": "15.45"
   },
   {
@@ -1476,7 +1521,16 @@
    ],
    "izvor": "Пинк, „Новости“, Танјуг",
    "adrese": [["„Новости“", "https://www.novosti.rs/drustvo/vesti/1684530/vojska-srbije-dron-obaranje-baric-prva-iskra-eksplozija"], ["Пинк", "https://pink.rs/drustvo/838479/pripadnici-vojske-srbije-oborili-dron-oko-fabrike-prva-iskra-baric-policija-izasla-na-teren"], ["Танјуг", "https://www.tanjug.rs/srbija/politika/309695/pripadnici-vojske-srbije-oborili-dron-u-crvenoj-zoni-oko-fabrike-prva-iskra-baric/vest"]],
-   "grafika": "Непотврђено",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Explosives_factory_Prva_Iskra_in_Bari%C4%8D_2015.jpg/960px-Explosives_factory_Prva_Iskra_in_Bari%C4%8D_2015.jpg",
+    "opis": "Фабрика „Прва искра“ у Баричу из ваздуха",
+    "snimljeno": "септембар 2015",
+    "autor": "Bjoertvedt",
+    "licenca": "CC BY 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Explosives_factory_Prva_Iskra_in_Bari%C4%8D_2015.jpg",
+    "arhivska": true
+   },
    "objavljeno": "13.20",
    "izmenjeno": "14.16"
   },
@@ -1542,7 +1596,16 @@
    ],
    "izvor": "Бета, РТС",
    "adrese": [["Бета", "https://beta.rs/content/258372-spijunski-softver-na-telefonima-studenti-podneli-krivicne-prijave"], ["РТС", "https://www.rts.rs/vesti/politika/6115432/studenti-podneli-krivicne-prijave-zbog-navodno-instaliranih-spijunskih-softvera-u-njihove-telefone.html"]],
-   "grafika": "„Пегаз“",
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Palais_de_Serbie.jpg/960px-Palais_de_Serbie.jpg",
+    "opis": "Палата „Србија“ на Новом Београду, у којој је седиште МУП-а",
+    "snimljeno": "август 2024",
+    "autor": "Yoann.gonthier",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Palais_de_Serbie.jpg",
+    "arhivska": true
+   },
    "objavljeno": "13.20",
    "izmenjeno": "14.16"
   },
