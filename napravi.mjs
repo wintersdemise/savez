@@ -260,7 +260,8 @@ const deo = (b, n = 2) => {
   if (b.t === 'tok') return `<section class="tok-dana"${n === 2 ? ' id="tok"' : ''}><h${n}>${e(b.naslov || 'Ток догађаја')}</h${n}>${tokHtml(b.uneseno, n + 1)}</section>`;
   if (b.t === 'stavovi') return `<section class="stavovi"><h${n + 1}>${e(b.naslov)}</h${n + 1}><dl>${b.redovi.map((r) => `<div><dt>${e(r.tema)}</dt><dd>${e(r.tekst)}${r.izvor.length ? ` <span class="sitno">${r.izvor.map(([ime, a]) => `<a href="${e(a)}">${e(ime)}</a>`).join(', ')}</span>` : ''}</dd></div>`).join('')}</dl>${b.napomena ? `<p class="sitno">${e(b.napomena)}</p>` : ''}</section>`;
   if (b.t === 'gradovi') return gradovi(b, n);
-  if (b.t === 'intervju') return b.redovi.map((r) => `<p class="pitanje">${e(r.pitanje)}</p>${r.odgovor.map((x) => `<p>${e(x)}</p>`).join('')}`).join('') + `<p class="sitno">${e(b.potpis)}</p>`;
+  if (b.t === 'intervju' && !b.govori) throw new Error('intervju: недостаје govori, ко одговара');
+  if (b.t === 'intervju') return b.redovi.map((r) => `<p class="pitanje"><b>САВЕЗ:</b> ${e(r.pitanje)}</p>${r.odgovor.map((x, i) => `<p${i ? '' : ' class="odgovor"'}>${i ? '' : `<b>${e(b.govori)}:</b> `}${e(x)}</p>`).join('')}`).join('') + `<p class="sitno">${e(b.potpis)}</p>`;
   if (b.t === 'ispravke') return `<aside class="ispravke-vesti" aria-label="Исправка">${b.redovi.map((r) => `<p><b>Исправка, ${r.kada}.</b> ${e(r.tekst)}${r.vest ? ` <a href="${u(r.vest)}">Више о исправци</a>` : ''}</p>`).join('')}</aside>`;
   if (b.t === 'ispravljena') return `<p>Исправљена вест: <a href="${u(b.put)}">${e(b.naslov)}</a>, издање бр. ${b.broj}.</p>`;
   if (b.t === 'tabela') return omot(b, tabela(b), b.siroko ? 'pojmovi' : '');

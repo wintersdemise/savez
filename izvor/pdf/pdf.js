@@ -81,7 +81,7 @@
       }
       if (d.t === 'ispravke') { d.redovi.forEach((r) => pasus(`Исправка, ${r.kada}. ${r.tekst}`, { f: 'srednje', v: 8.6, boja: BORDO, posle: 5 })); return; }
       if (d.t === 'ispravljena') return pasus(`Исправљена вест: ${d.naslov}, издање бр. ${d.broj}.`, { uz: i === svi.length - 1 ? 24 : 0 });
-      if (d.t === 'intervju') { d.redovi.forEach((r) => { treba(40); pasus(r.pitanje, { f: 'srednje', posle: 2 }); r.odgovor.forEach((x) => pasus(x)); }); return pasus(d.potpis, { v: 8.2, boja: SIVO, posle: 7 }); }
+      if (d.t === 'intervju') { d.redovi.forEach((r) => { treba(48); pasus(`САВЕЗ: ${r.pitanje}`, { f: 'srednje', boja: BORDO, posle: 2 }); r.odgovor.forEach((x, i) => pasus(i ? x : `${d.govori}: ${x}`, i === r.odgovor.length - 1 ? { posle: 10 } : {})); }); return pasus(d.potpis, { v: 8.2, boja: SIVO, posle: 7 }); }
       if (d.t === 'gradovi') {
         const v = 8.2, h = 10.8, spisak = (l) => l.forEach((m) => {
           const redovi = m.dani.map((x) => [x, prelomi(x.opis, 'obicno', v, SIR - 116)]);

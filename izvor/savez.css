@@ -249,8 +249,9 @@ main > section.traka-vreme { padding-top: var(--space-2xl); }
 .gradovi .ime { font-weight: 500; }
 .gradovi .dani-mesta { margin-bottom: var(--space-md); }
 
-/* Разговор: питање, па одговор */
-.tekst > .pitanje { margin-top: var(--space-lg); font-weight: 500; } .tekst > .pitanje + p { margin-top: var(--space-2xs); }
+/* Разговор: питање је крупније, црно слово за наслове, одговор обично. Између парова је већи размак него унутар њих */
+.tekst > .pitanje { margin-top: var(--space-xl); font-family: var(--font-display); font-weight: var(--display-weight); font-size: 1.125em; line-height: 1.3; letter-spacing: -0.01em; } .tekst > h2 + .pitanje { margin-top: var(--space-md); }
+.pitanje b { font-weight: inherit; color: var(--color-accent); } .odgovor b { font-weight: 500; } .tekst > .odgovor { margin-top: var(--space-xs); }
 
 /* Напомена о исправци на врху вести */
 .ispravke-vesti { max-width: 62ch; margin-bottom: var(--space-lg); padding-block: var(--space-md); border-block: 2px solid var(--color-accent); font-size: var(--text-md); line-height: 1.5; }
