@@ -148,8 +148,8 @@ for (const b of IZDANJA) {
     if (!s.opis || !s.autor || !s.licenca || !s.izvorVeza || !s.licencaVeza) throw new Error(gde + id + ': слика мора да има опис, аутора, лиценцу и везе');
     if (!/^https:\/\/(thumb|upload)\.wikimedia\.org\/wikipedia\/commons\//.test(s.adresa) || !s.izvorVeza.startsWith('https://commons.wikimedia.org/wiki/File:')) throw new Error(gde + id + ': слика сме да буде само са Викимедијине оставе');
   }
-  // Наставак вести не понавља слику из ранијих бројева. Изузетак је портрет победника избора, који није у пољу slika
-  for (const { id, slika: s } of b.vesti) if (s) for (const x of IZDANJA) if (x.broj < b.broj) for (const v of x.vesti) if (v.slika?.adresa === s.adresa) throw new Error(gde + `${id} има исту слику као ${x.broj}/${v.id}. Нађи другу или стави графику`);
+  // Наставак вести не понавља слику из ранијих бројева. Изузетак је слика са `ponovljena: true`, само кад је то изричито одлучено
+  for (const { id, slika: s } of b.vesti) if (s && !s.ponovljena) for (const x of IZDANJA) if (x.broj < b.broj) for (const v of x.vesti) if (v.slika?.adresa === s.adresa) throw new Error(gde + `${id} има исту слику као ${x.broj}/${v.id}. Нађи другу или стави графику`);
   for (const l of b.prvenstva || []) {
     if (!l.id || !l.naziv || !l.stanje || !l.izvor || !l.presek) throw new Error(gde + 'првенство мора да има id, назив, стање, извор и пресек');
     if (l.tabela.some((r, i) => r.length !== 3 || (i && r[2] > l.tabela[i - 1][2]))) throw new Error(gde + l.naziv + ': табела није поређана по бодовима');
