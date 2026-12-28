@@ -362,6 +362,7 @@ main > section.traka-vreme { padding-top: var(--space-2xl); }
 .tekst > figure { margin: var(--space-xl) 0; }
 .tekst > .brojke:first-child, .tekst > figure:first-child { margin-top: 0; }
 .izvor { margin-top: var(--space-xl); }
+.bez-terena { max-width: 62ch; margin-top: var(--space-xs); } .izvori + .bez-terena { margin-top: var(--space-md); }
 .uz { padding-left: var(--space-xl); border-left: var(--rule-hair) solid var(--color-rule); }
 .uz h2 { font-size: var(--text-title); }
 .uz li { margin-top: var(--space-md); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); }
