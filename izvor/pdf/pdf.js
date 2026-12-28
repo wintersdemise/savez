@@ -79,6 +79,8 @@
         if (d.ishod) pasus(`${d.ishod} ${d.potvrda}`, { f: 'srednje', posle: 3 });
         return pasus(d.opis ? `${d.opis} Извор: ${d.izvor}.` : `Обрађено је ${d.obradjeno.toLocaleString('de-DE')} одсто ${d.jedinica || 'гласова'}, пресек у ${d.presek}. Извор: ${d.izvor}.`, { v: 7.6, boja: SIVO, posle: 7 });
       }
+      if (d.t === 'ispravke') { d.redovi.forEach((r) => pasus(`Исправка, ${r.kada}. ${r.tekst}`, { f: 'srednje', v: 8.6, boja: BORDO, posle: 5 })); return; }
+      if (d.t === 'ispravljena') return pasus(`Исправљена вест: ${d.naslov}, издање бр. ${d.broj}.`, { uz: i === svi.length - 1 ? 24 : 0 });
       if (d.t === 'gradovi') {
         const v = 8.2, h = 10.8, spisak = (l) => l.forEach((m) => {
           const redovi = m.dani.map((x) => [x, prelomi(x.opis, 'obicno', v, SIR - 116)]);

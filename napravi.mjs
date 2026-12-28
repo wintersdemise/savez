@@ -206,6 +206,23 @@ const kursevi = (d, bezEvra) => `<table class="kursevi"><caption class="visually
 const uzDanHtml = (b, n) => `<div class="uz-dan">${uzDan(b).map((d) => `<div><h${n}>${d.ime}</h${n}><p class="vece${d.crveno ? ' crveno' : ''}">${e(d.veliko)}${d.jedinica ? ` <span>${d.jedinica}</span>` : ''}</p>${d.valute ? kursevi(d, true) : ''}${d.redovi.map((r) => `<p>${e(r)}</p>`).join('')}<p class="sitno">${viseIzvora(d.izvor) ? 'Извори' : 'Извор'}: ${e(d.izvor)}.</p></div>`).join('')}</div>`;
 const veliko = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const br = (b) => String(b.broj ?? b).padStart(3, '0');
+
+/* Битна исправка је посебна вест (наслов „Исправка: …“, поље ispravlja), а исправљена вест има ispravke: напомену на врху, са везом ка њој */
+const nadjiVest = (put) => { const [n, id] = String(put).split('/'), b = IZDANJA.find((x) => br(x) === n), v = b?.vesti.find((x) => x.id === id); return v ? { b, v } : null; };
+for (const b of IZDANJA) for (const v of b.vesti) {
+  const gde = `Издање ${b.broj}: ${v.id}: `, ja = `${br(b)}/${v.id}`;
+  if (/^Исправка:/.test(v.naslov) !== !!v.ispravlja) throw new Error(gde + 'вест чији наслов почиње са „Исправка:“ мора да има ispravlja (број/ознака исправљене вести), и обрнуто');
+  if (v.ispravlja) {
+    const x = nadjiVest(v.ispravlja);
+    if (!x?.v.ispravke?.some((r) => r.vest === ja)) throw new Error(gde + 'исправљена вест не постоји или нема напомену у ispravke');
+    v.telo.push({ t: 'ispravljena', put: v.ispravlja, naslov: x.v.naslov, broj: br(x.b), datum: x.b.datum });
+  }
+  if (v.ispravke) {
+    for (const r of v.ispravke) if (!SAT.test(r.sat) || !/^\d{4}-\d\d-\d\d$/.test(r.datum) || !r.tekst || (r.vest && nadjiVest(r.vest)?.v.ispravlja !== ja)) throw new Error(gde + 'свака исправка мора да има datum, sat, tekst и vest (број/ознака вести о исправци)');
+    v.telo.unshift({ t: 'ispravke', redovi: v.ispravke.map((r) => ({ ...r, kada: `${Number(r.datum.slice(8))}. ${MESECI[r.datum.slice(5, 7) - 1]} у ${r.sat}` })) });
+  }
+}
+
 const u = (put) => { const [a, sidro] = put.split('#'); return `@@${a}@@${sidro ? '#' + sidro : ''}`; }; // адреса странице, замењује се при писању
 const vestPut = (b, v) => `${br(b)}/${v.id}`;
 /* Ко је писао: поље autor уз вест, а без њега аутор из list.json, са везом ка импресуму где пише да је вештачка интелигенција */
@@ -242,6 +259,8 @@ const deo = (b, n = 2) => {
   if (b.t === 'tok') return `<section class="tok-dana"${n === 2 ? ' id="tok"' : ''}><h${n}>${e(b.naslov || 'Ток догађаја')}</h${n}>${tokHtml(b.uneseno, n + 1)}</section>`;
   if (b.t === 'stavovi') return `<section class="stavovi"><h${n + 1}>${e(b.naslov)}</h${n + 1}><dl>${b.redovi.map((r) => `<div><dt>${e(r.tema)}</dt><dd>${e(r.tekst)}${r.izvor.length ? ` <span class="sitno">${r.izvor.map(([ime, a]) => `<a href="${e(a)}">${e(ime)}</a>`).join(', ')}</span>` : ''}</dd></div>`).join('')}</dl>${b.napomena ? `<p class="sitno">${e(b.napomena)}</p>` : ''}</section>`;
   if (b.t === 'gradovi') return gradovi(b, n);
+  if (b.t === 'ispravke') return `<aside class="ispravke-vesti" aria-label="Исправка">${b.redovi.map((r) => `<p><b>Исправка, ${r.kada}.</b> ${e(r.tekst)}${r.vest ? ` <a href="${u(r.vest)}">Више о исправци</a>` : ''}</p>`).join('')}</aside>`;
+  if (b.t === 'ispravljena') return `<p>Исправљена вест: <a href="${u(b.put)}">${e(b.naslov)}</a>, издање бр. ${b.broj}.</p>`;
   if (b.t === 'tabela') return omot(b, tabela(b), b.siroko ? 'pojmovi' : '');
   if (b.t === 'stubici') return omot(b, stubici(b));
   if (b.t === 'rezultati') return `<figure class="rezultati"><figcaption class="naslov-prikaza"><b>${rezNaslov(b)}</b>, у процентима</figcaption>${stubici({ ...b, istakni: -1 })}${rezIshod(b)}<p class="sitno">${e(rezOpis(b))} Извор: ${e(b.izvor)}.</p></figure>`;
@@ -371,7 +390,7 @@ ${IZDANJA.length > IZDANJA_U_RUBRICI ? `<section class="container"><a class="vez
 }
 
 /* Претрага: подаци су по месецима, да се у прегледач не вуче цела архива. Тражи savez.js, у самом прегледачу читаоца */
-const tekstVesti = (v) => v.telo.flatMap((d) => { if (typeof d === 'string') return [d]; if (d.t === 'stubici') return []; if (d.t === 'gradovi') return svaMesta(d).map((m) => m.ime); if (d.t === 'stavovi') return d.redovi.flatMap((x) => [x.tema, x.tekst]); if (d.t === 'tok') return (d.uneseno || d.redovi).map((x) => x.tekst); return [d.naslov, ...[d.redovi || []].flat(3).filter((x) => typeof x === 'string'), d.ishod]; }).filter(Boolean).join(' ');
+const tekstVesti = (v) => v.telo.flatMap((d) => { if (typeof d === 'string') return [d]; if (d.t === 'stubici') return []; if (d.t === 'gradovi') return svaMesta(d).map((m) => m.ime); if (d.t === 'ispravke') return d.redovi.map((r) => r.tekst); if (d.t === 'ispravljena') return []; if (d.t === 'stavovi') return d.redovi.flatMap((x) => [x.tema, x.tekst]); if (d.t === 'tok') return (d.uneseno || d.redovi).map((x) => x.tekst); return [d.naslov, ...[d.redovi || []].flat(3).filter((x) => typeof x === 'string'), d.ishod]; }).filter(Boolean).join(' ');
 const PRETRAGA = {};
 for (const b of IZDANJA) (PRETRAGA[b.datum.slice(0, 7)] ??= []).push(...b.vesti.map((v) => ({ p: vestPut(b, v), n: v.naslov, j: najava(v), t: [v.podnaslov !== najava(v) && v.podnaslov, tekstVesti(v)].filter(Boolean).join(' '), o: [R[v.rubrika], odeljak(v), ...(v.kraj || []).map((id) => SVE_STRANE_ODELJAKA[id])].filter(Boolean).map((x) => x.ime), d: b.datum, s: v.objavljeno })));
 const MESECI_PRETRAGE = Object.keys(PRETRAGA).sort().reverse();

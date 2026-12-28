@@ -159,7 +159,10 @@
   "РСЕ",
   "Портал Машина",
   "Република",
-  "„Аваз“"
+  "„Аваз“",
+  "„Остров“",
+  "LB.ua",
+  "Ал Џазира Балканс"
  ],
  "prvenstva": [
   {
@@ -1113,10 +1116,10 @@
    "telo": [
     "Три особе погинуле су у пожару који је у петак, 25. децембра, нешто после два сата ујутру избио у ресторану „Базени“ на Бентбаши у Сарајеву. Број погинулих потврдило је Тужилаштво Кантона Сарајево.",
     "Полиција је ухапсила мушкарца осумњиченог да је подметнуо пожар, рекла је портпарол МУП-а Кантона Сарајево Мерсиха Новалић. Истрагу води кантонално тужилаштво, а кривица није доказана.",
-    "Ватру је гасило 45 до 50 ватрогасаца са 13 возила. Објекат је готово потпуно изгорео, а кров се урушио. Незванично, погинули су власник ресторана и брачни пар из Турске."
+    "Ватру је гасило 45 до 50 ватрогасаца са 13 возила. Објекат је готово потпуно изгорео, а кров се урушио. Погинули су власник ресторана Фуад Чолпа и брачни пар. Ал Џазира Балканс наводи да је пар турског порекла, са немачким држављанством, а други медији да су то држављани Турске. Званичну потврду нисмо нашли."
    ],
-   "izvor": "РТС, Н1 Србија, Н1 БиХ, „Глас Српске“",
-   "adrese": [["РТС", "https://www.rts.rs/vesti/region/6115354/poceo-uvidjaj-u-restoranu-bazeni-u-sarajevu-potvrdjena-smrt-tri-osobe.html"], ["Н1 Србија", "https://n1info.rs/region/uhapsen-osumnjiceni-za-podmetanje-pozara-u-sarajevskom-restoranu-u-kojem-su-stradale-tri-osobe"], ["Н1 БиХ", "https://n1info.ba/vijesti/na-bentbasi-bilo-13-vozila-i-do-50-vatrogasaca-komandir-voda-ekipe-ostaju-jos-dan-dva-jer-se-vatra-ponovo-javlja"], ["„Глас Српске“", "https://www.glassrpske.com/lat/hronika/hronika_vijesti/uhapsen-osumnjiceni-za-podmetanje-pozara-u-restoranu-na-bentbasi-u-kojem-su-poginule-tri-osobe/668648"]],
+   "izvor": "РТС, Н1 Србија, Н1 БиХ, „Глас Српске“, Ал Џазира Балканс",
+   "adrese": [["РТС", "https://www.rts.rs/vesti/region/6115354/poceo-uvidjaj-u-restoranu-bazeni-u-sarajevu-potvrdjena-smrt-tri-osobe.html"], ["Н1 Србија", "https://n1info.rs/region/uhapsen-osumnjiceni-za-podmetanje-pozara-u-sarajevskom-restoranu-u-kojem-su-stradale-tri-osobe"], ["Н1 БиХ", "https://n1info.ba/vijesti/na-bentbasi-bilo-13-vozila-i-do-50-vatrogasaca-komandir-voda-ekipe-ostaju-jos-dan-dva-jer-se-vatra-ponovo-javlja"], ["„Глас Српске“", "https://www.glassrpske.com/lat/hronika/hronika_vijesti/uhapsen-osumnjiceni-za-podmetanje-pozara-u-restoranu-na-bentbasi-u-kojem-su-poginule-tri-osobe/668648"], ["Ал Џазира Балканс", "https://balkans.aljazeera.net/news/balkan/2026/12/27/mup-ks-uhapsio-32-godisnjaka-osumnjicenog-za-podmetanje-pozara-na-bentbasi-u-kojem-su-poginule-tri-osobe"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bembasa%2C_Sarajevo_%2842457663171%29.jpg/960px-Bembasa%2C_Sarajevo_%2842457663171%29.jpg",
     "opis": "Миљацка код Бентбаше у Сарајеву",
@@ -1128,7 +1131,15 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "16.05"
+   "izmenjeno": "16.05",
+   "ispravke": [
+    {
+     "datum": "2026-12-28",
+     "sat": "10.25",
+     "tekst": "Погинули су власник ресторана и брачни пар. Прво је писало само да су међу погинулима двојица држављана Турске, а потом да је пар из Турске. Његово држављанство није званично потврђено.",
+     "vest": "002/ispravka-sarajevo"
+    }
+   ]
   },
   {
    "id": "pruga",
@@ -1189,13 +1200,13 @@
    "naslov": "Кијев опет под ракетама чим је истекло божићно примирје",
    "najava": "Прво од три договорена празнична примирја између Русије и Украјине истекло је, а напади су настављени са обе стране.",
    "telo": [
-    "Прво од три договорена празнична примирја између Русије и Украјине истекло је, а напади су настављени са обе стране. У Кијеву је од балистичких ракета погинула једна особа, а најмање 14 је рањено. Једна особа погинула је и у нападу на стамбену зграду у Запорожју, преноси Б92.",
+    "Прво од три договорена празнична примирја између Русије и Украјине истекло је, а напади су настављени са обе стране. У Кијеву је од балистичких ракета погинула једна особа, а најмање 14 је рањено. Једна особа погинула је и у нападу на стамбену зграду у Запорожју, преноси Б92. У Славјанску су 26. децембра погинуле три особе, а шест је рањено, јављају „Остров“ и LB.ua.",
     "Володимир Зеленски тврди да је Русија од петка испалила 11 балистичких ракета и да, према обавештајним подацима, спрема велики удар неколико дана пред Нову годину.",
     "Руско министарство одбране саопштило је да гађа војну индустрију и енергетику. Руска страна оптужује Украјину за напад на аутобус на линији од Мелитопоља до Москве, у којем је погинуло троје људи. Украјински медији јављају о погоцима на фабрику у Карачеву и барутану у Перму.",
     "Друго примирје од 48 сати требало би да траје од 31. децембра до 2. јануара. Већину података дају саме зараћене стране и нису независно потврђени."
    ],
-   "izvor": "Еуроњуз, Б92, РТВ",
-   "adrese": [["Б92", "https://www.b92.net/info/svet/296847/rat-u-ukrajini-1766-dan/vest"], ["Еуроњуз", "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"], ["РТВ", "https://www.rtv.rs/sr_ci/evropa/ukrajinska-kriza-eskalacija-nakon-primirja-napadi-na-kijev-i-ruski-autobus-u-zaporoskoj-oblasti_1769749.html"]],
+   "izvor": "Еуроњуз, Б92, РТВ, „Остров“, LB.ua",
+   "adrese": [["Б92", "https://www.b92.net/info/svet/296847/rat-u-ukrajini-1766-dan/vest"], ["Еуроњуз", "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"], ["РТВ", "https://www.rtv.rs/sr_ci/evropa/ukrajinska-kriza-eskalacija-nakon-primirja-napadi-na-kijev-i-ruski-autobus-u-zaporoskoj-oblasti_1769749.html"], ["„Остров“", "https://www.ostro.org/news/na-donechchyni-za-dobu-vnaslidok-obstriliv-zagynulo-chetvero-tsyvilnyh-i576955"], ["LB.ua", "https://en.lb.ua/news/2026/12/27/56434_four_killed_seven_injured_day.html"]],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_%289644947002%29.jpg/960px-%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%94%D0%BD%D0%B5%D0%BF%D1%80_%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB_-_Panorama_of_the_Dnieper_and_Podol_%289644947002%29.jpg",
     "opis": "Дњепар у Кијеву",
@@ -1207,7 +1218,15 @@
     "arhivska": true
    },
    "objavljeno": "13.20",
-   "izmenjeno": "15.50"
+   "izmenjeno": "15.50",
+   "ispravke": [
+    {
+     "datum": "2026-12-28",
+     "sat": "10.25",
+     "tekst": "У Славјанску су 26. децембра погинуле три особе. У првој верзији вести писало је да је жртва једна, а потом је податак био уклоњен.",
+     "vest": "002/ispravka-slavjansk"
+    }
+   ]
   },
   {
    "id": "izrael",

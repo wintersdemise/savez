@@ -249,6 +249,10 @@ main > section.traka-vreme { padding-top: var(--space-2xl); }
 .gradovi .ime { font-weight: 500; }
 .gradovi .dani-mesta { margin-bottom: var(--space-md); }
 
+/* Напомена о исправци на врху вести */
+.ispravke-vesti { max-width: 62ch; margin-bottom: var(--space-lg); padding-block: var(--space-md); border-block: 2px solid var(--color-accent); font-size: var(--text-md); line-height: 1.5; }
+.ispravke-vesti p + p { margin-top: var(--space-sm); } .ispravke-vesti b { font-weight: 500; color: var(--color-accent); }
+
 /* Курсна листа и православни календар */
 .uz-dan { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); margin-top: var(--space-xl); }
 .traka-vreme .uz-dan { padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
