@@ -79,6 +79,18 @@
         if (d.ishod) pasus(`${d.ishod} ${d.potvrda}`, { f: 'srednje', posle: 3 });
         return pasus(d.opis ? `${d.opis} Извор: ${d.izvor}.` : `Обрађено је ${d.obradjeno.toLocaleString('de-DE')} одсто ${d.jedinica || 'гласова'}, пресек у ${d.presek}. Извор: ${d.izvor}.`, { v: 7.6, boja: SIVO, posle: 7 });
       }
+      if (d.t === 'gradovi') {
+        const v = 8.2, h = 10.8, spisak = (l) => l.forEach((m) => {
+          const redovi = m.dani.map((x) => [x, prelomi(x.opis, 'obicno', v, SIR - 116)]);
+          treba(13 + redovi.reduce((z, [, r]) => z + r.length * h, 0)); red(m.ime, X(), y + 8.8, 'srednje', 8.8, MASTILO); y += 13;
+          redovi.forEach(([x, r]) => { red(x.dan, X(), y + 8, 'obicno', v, SIVO); red(`${x.min} до ${x.max} °C`, X() + 56, y + 8, 'srednje', v, MASTILO); r.forEach((t, j) => red(t, X() + 116, y + 8 + j * h, 'obicno', v, MASTILO)); y += r.length * h; });
+          y += 5;
+        });
+        const naslovGrupe = (t, vel, mesta = 80) => { treba(mesta); y += 4; pasus(t, { f: 'naslov', v: vel, k: 1.2, posle: 4 }); };
+        naslovGrupe(d.naslov, 12, 120);
+        d.grupe.forEach((g) => { naslovGrupe(g.ime, 10.6); spisak(g.mesta); g.odeljci.forEach((o) => { naslovGrupe(o.ime, 9.6); spisak(o.mesta); }); });
+        return pasus(d.napomena, { v: 7.6, boja: SIVO, posle: 7 });
+      }
       if (d.t === 'tabela') {
         naslov(26);
         const kol = d.redovi[0].length, zaglavlje = d.redovi[0][0] === '';

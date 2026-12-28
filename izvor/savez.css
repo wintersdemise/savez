@@ -222,6 +222,32 @@ main > section.traka-vreme { padding-top: var(--space-2xl); }
 .dani li:first-child { padding-left: 0; border-left: 0; }
 .dani b { display: block; font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--text-section); line-height: 1.1; letter-spacing: var(--tracking-display); white-space: nowrap; }
 .dani .sitno { margin-top: var(--space-xs); }
+.dani-mesta { font-size: var(--text-sm); line-height: 1.35; }
+.dani-mesta :is(th, td) { padding: var(--space-xs) var(--space-sm) var(--space-xs) 0; }
+.dani-mesta thead :is(th, td) { border-top: 0; padding-top: 0; font-weight: 400; font-size: 0.8125rem; color: var(--color-muted); }
+.dani-mesta tbody th { width: 6.75rem; font-weight: 400; white-space: nowrap; }
+.dani-mesta :is(th, td):is(:nth-child(2), :nth-child(3)) { width: 4.5rem; white-space: nowrap; }
+.dani-mesta tbody td:is(:nth-child(2), :nth-child(3)) { font-weight: 500; }
+.dva-mesta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); margin-top: var(--space-xl); padding-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.dva-mesta h3 { margin-bottom: var(--space-sm); }
+.sva-mesta { margin-top: var(--space-md); }
+.traka-vreme .sva-mesta + .uz-dan { margin-top: var(--space-xl); }
+.gradovi { margin-top: var(--space-2xl); }
+.gradovi > :is(h3, h4, h5, h6) { font-family: var(--font-display); font-weight: var(--display-weight); line-height: 1.2; letter-spacing: -0.012em; }
+.gradovi > h2 { font-size: var(--text-title); line-height: 1.2; } .grupa .gradovi > h4 { font-size: 1.375rem; }
+.gradovi > h3, .gradovi > h5 { font-size: 1.375rem; } .gradovi > h4, .gradovi > h6 { font-size: 1.1875rem; } .grupa .gradovi > h5 { font-size: 1.1875rem; } .grupa .gradovi > h6 { font-size: 1.0625rem; }
+.gradovi > :is(h3, h4, h5, h6) { margin-top: var(--space-xl); margin-bottom: var(--space-sm); scroll-margin-top: var(--space-xl); }
+.gradovi > p { margin-top: var(--space-xs); }
+.gradovi > p.sitno { margin-top: var(--space-lg); }
+.gradovi details { border-top: var(--rule-hair) solid var(--color-rule); scroll-margin-top: var(--space-xl); }
+.gradovi summary { display: grid; grid-template-columns: 11rem minmax(0, 1fr) 1rem; align-items: baseline; gap: 0 var(--space-sm); min-height: 44px; padding-block: var(--space-sm); cursor: pointer; list-style: none; line-height: 1.35; }
+.gradovi summary::-webkit-details-marker { display: none; }
+.gradovi summary::after { content: ""; justify-self: end; align-self: center; width: 0.5rem; height: 0.5rem; border: solid var(--color-accent); border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
+.gradovi details[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.gradovi details[open] summary .sitno { visibility: hidden; }
+.gradovi summary:hover .ime { color: var(--color-accent); }
+.gradovi .ime { font-weight: 500; }
+.gradovi .dani-mesta { margin-bottom: var(--space-md); }
 
 /* Курсна листа и православни календар */
 .uz-dan { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); margin-top: var(--space-xl); }
@@ -470,6 +496,8 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
 @media (max-width: 21rem) { .traka nav ul { column-gap: var(--space-xs); letter-spacing: -0.01em; } .traka nav a { font-size: 0.875rem; } }
 @media (max-width: 40rem) { .najnovije ul { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 40rem) { tbody th { white-space: normal; } .zbijena { font-size: clamp(0.8125rem, 3.7vw, 0.9375rem); } .tekst .zbijena :is(td, th) { padding-inline: 0 var(--space-xs); } .zbijena td { white-space: nowrap; } }
+@media (max-width: 60rem) { .dva-mesta { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 40rem) { .gradovi summary { grid-template-columns: minmax(0, 1fr) 1rem; } .gradovi summary .sitno { grid-row: 2; } .gradovi summary::after { grid-row: 1 / 3; grid-column: 2; } .gradovi details[open] summary .sitno { display: none; } .dani-mesta tbody th { width: 5.75rem; } .dani-mesta :is(th, td):is(:nth-child(2), :nth-child(3)) { width: 3.75rem; } .dani-mesta :is(th, td) { padding-right: var(--space-xs); } }
 @media (max-width: 22rem) { .dani { grid-template-columns: minmax(0, 1fr); } .dani li { padding-inline: 0; border-left: 0; } }
 @media (max-width: 40rem) { .uz-dan { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 60rem) { .podnozje .stubac { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-lg); } .podnozje .stubac > :nth-child(-n + 2) { grid-column: 1 / -1; } .podnozje li a { min-height: 40px; } .podnozje { padding-block: var(--space-xl); } }

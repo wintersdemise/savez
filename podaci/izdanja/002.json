@@ -543,20 +543,223 @@
       ["Четвртак", "0 до 7", "8 до 14", "облачније, на северу и западу после подне понегде киша"]
      ]
     },
-    "Данас понегде има слабих падавина, у нижим крајевима кише, а у вишим снега. У Београду ће бити око 8 степени. Од четвртка до 4. јануара биће претежно облачно, повремено са кишом.",
+    "Данас понегде има слабих падавина, у нижим крајевима кише, а у вишим снега. Од четвртка до 4. јануара биће претежно облачно, повремено са кишом.",
     {
-     "t": "tabela",
-     "mesta": "Косово и Метохија",
-     "naslov": "Косово и Метохија, °C",
-     "redovi": [
-      ["", "Данас", "Уто", "Сре", "Чет"],
-      ["Косовска Митровица", "−1 до 5", "1 до 8", "2 до 9", "3 до 9"],
-      ["Звечан", "−1 до 6", "0 до 8", "1 до 9", "3 до 8"],
-      ["Зубин Поток", "0 до 6", "1 до 8", "2 до 10", "2 до 7"],
-      ["Зупче", "−1 до 6", "0 до 8", "0 до 9", "2 до 8"],
-      ["Приштина", "0 до 4", "1 до 7", "1 до 9", "3 до 9"]
-     ],
-     "izvor": "Извор: Норвешки метеоролошки институт (Yr), прогноза за координате сваког места, стање у 6.21. За данас од 7 часова до поноћи."
+     "t": "gradovi",
+     "stanje": "између 9.43 и 10.18",
+     "od": 10,
+     "prognoza": {
+      "beograd": [
+       [3.7, 6.8, "", "cloudy", "cloudy", "cloudy"],
+       [3.7, 10.5, "fair", "clearsky", "clearsky", "clearsky"],
+       [2, 10.2, "partlycloudy", "partlycloudy", "cloudy", "cloudy"],
+       [6.9, 13.2, "cloudy", "cloudy", "cloudy", "partlycloudy"]
+      ],
+      "novi-sad": [
+       [4.1, 7.7, "", "cloudy", "cloudy", "partlycloudy"],
+       [3.1, 10.9, "clearsky", "fair", "clearsky", "fair"],
+       [0.9, 10, "partlycloudy", "partlycloudy", "cloudy", "cloudy"],
+       [4.4, 12.8, "cloudy", "cloudy", "cloudy", "partlycloudy"]
+      ],
+      "subotica": [
+       [3.5, 7, "", "cloudy", "cloudy", "partlycloudy"],
+       [2, 9.6, "clearsky", "fair", "partlycloudy", "partlycloudy"],
+       [0.1, 9.6, "partlycloudy", "partlycloudy", "partlycloudy", "cloudy"],
+       [4.9, 11.5, "cloudy", "cloudy", "cloudy", "rain"]
+      ],
+      "sremska-mitrovica": [
+       [5.1, 8.4, "", "cloudy", "cloudy", "partlycloudy"],
+       [3, 10.7, "fair", "partlycloudy", "clearsky", "fair"],
+       [0.3, 10.3, "partlycloudy", "partlycloudy", "partlycloudy", "cloudy"],
+       [2.5, 11.9, "cloudy", "cloudy", "cloudy", "partlycloudy"]
+      ],
+      "valjevo": [
+       [3.9, 8.5, "", "cloudy", "cloudy", "partlycloudy"],
+       [1.8, 10.9, "fair", "fair", "clearsky", "clearsky"],
+       [0.1, 11.3, "partlycloudy", "partlycloudy", "partlycloudy", "cloudy"],
+       [3.4, 13.8, "partlycloudy", "partlycloudy", "cloudy", "partlycloudy"]
+      ],
+      "uzice": [
+       [2.5, 7.1, "", "cloudy", "cloudy", "cloudy"],
+       [1, 9.5, "partlycloudy", "partlycloudy", "fair", "clearsky"],
+       [0, 11.6, "fair", "fair", "partlycloudy", "cloudy"],
+       [3, 12.1, "cloudy", "cloudy", "cloudy", "cloudy"]
+      ],
+      "kragujevac": [
+       [4.5, 7.6, "", "cloudy", "cloudy", "cloudy"],
+       [3.3, 11, "partlycloudy", "fair", "fair", "clearsky"],
+       [2.1, 13.1, "fair", "fair", "partlycloudy", "partlycloudy"],
+       [4.4, 13.9, "cloudy", "partlycloudy", "cloudy", "partlycloudy"]
+      ],
+      "kraljevo": [
+       [2.7, 8.5, "", "cloudy", "cloudy", "partlycloudy"],
+       [0.8, 11.8, "partlycloudy", "fair", "fair", "clearsky"],
+       [-0.1, 12, "fair", "fair", "partlycloudy", "partlycloudy"],
+       [1.3, 13.5, "cloudy", "partlycloudy", "cloudy", "partlycloudy"]
+      ],
+      "krusevac": [
+       [0.7, 6.6, "", "cloudy", "partlycloudy", "partlycloudy"],
+       [1.1, 11.5, "partlycloudy", "lightrainshowers", "fair", "clearsky"],
+       [-0.6, 10.4, "partlycloudy", "fair", "partlycloudy", "partlycloudy"],
+       [0.1, 14.3, "cloudy", "partlycloudy", "partlycloudy", "partlycloudy"]
+      ],
+      "nis": [
+       [1.2, 5.5, "", "cloudy", "cloudy", "partlycloudy"],
+       [0.5, 8.2, "partlycloudy", "partlycloudy", "fair", "clearsky"],
+       [0.2, 10.8, "fair", "fair", "partlycloudy", "partlycloudy"],
+       [1.7, 12.8, "partlycloudy", "partlycloudy", "partlycloudy", "partlycloudy"]
+      ],
+      "zajecar": [
+       [3.4, 6.6, "", "cloudy", "cloudy", "partlycloudy"],
+       [2, 9.3, "partlycloudy", "cloudy", "fair", "clearsky"],
+       [-0.1, 13.2, "partlycloudy", "partlycloudy", "partlycloudy", "partlycloudy"],
+       [-0.8, 12.4, "cloudy", "cloudy", "partlycloudy", "fair"]
+      ],
+      "vranje": [
+       [0.7, 7.1, "", "partlycloudy", "cloudy", "partlycloudy"],
+       [0.7, 6.7, "cloudy", "cloudy", "fair", "clearsky"],
+       [1, 9.8, "fair", "fair", "partlycloudy", "partlycloudy"],
+       [0.8, 9, "partlycloudy", "partlycloudy", "cloudy", "partlycloudy"]
+      ],
+      "kosovska-mitrovica": [
+       [0.8, 6.4, "", "cloudy", "partlycloudy", "partlycloudy"],
+       [1.6, 8.9, "partlycloudy", "partlycloudy", "fair", "clearsky"],
+       [1.7, 9, "fair", "fair", "partlycloudy", "partlycloudy"],
+       [3.3, 9, "partlycloudy", "partlycloudy", "cloudy", "partlycloudy"]
+      ],
+      "zvecan": [
+       [0.2, 6.8, "", "cloudy", "partlycloudy", "partlycloudy"],
+       [0.8, 9.1, "partlycloudy", "partlycloudy", "partlycloudy", "clearsky"],
+       [0.8, 9.1, "fair", "fair", "partlycloudy", "partlycloudy"],
+       [2.6, 8.3, "partlycloudy", "partlycloudy", "cloudy", "partlycloudy"]
+      ],
+      "zubin-potok": [
+       [0.6, 6.8, "", "cloudy", "partlycloudy", "partlycloudy"],
+       [1, 8.7, "partlycloudy", "partlycloudy", "partlycloudy", "clearsky"],
+       [1.6, 9.4, "fair", "fair", "partlycloudy", "partlycloudy"],
+       [2.2, 6.9, "partlycloudy", "cloudy", "cloudy", "lightrain"]
+      ],
+      "zupce": [
+       [0, 6.6, "", "cloudy", "partlycloudy", "partlycloudy"],
+       [0.6, 8.9, "partlycloudy", "partlycloudy", "partlycloudy", "clearsky"],
+       [0.6, 8.9, "fair", "fair", "partlycloudy", "partlycloudy"],
+       [2.4, 8.1, "partlycloudy", "partlycloudy", "cloudy", "partlycloudy"]
+      ],
+      "leposavic": [
+       [2.2, 6.1, "", "cloudy", "partlycloudy", "partlycloudy"],
+       [1.9, 8.7, "cloudy", "partlycloudy", "partlycloudy", "clearsky"],
+       [1.7, 10, "fair", "fair", "partlycloudy", "partlycloudy"],
+       [3.1, 8.5, "partlycloudy", "cloudy", "cloudy", "cloudy"]
+      ],
+      "pristina": [
+       [0.4, 4.9, "", "cloudy", "partlycloudy", "fair"],
+       [0.6, 7.7, "partlycloudy", "partlycloudy", "partlycloudy", "clearsky"],
+       [0.6, 9.1, "clearsky", "fair", "partlycloudy", "partlycloudy"],
+       [2.6, 9, "partlycloudy", "partlycloudy", "cloudy", "partlycloudy"]
+      ],
+      "gracanica": [
+       [0.8, 5.2, "", "partlycloudy", "partlycloudy", "fair"],
+       [0.8, 8, "partlycloudy", "partlycloudy", "partlycloudy", "clearsky"],
+       [0.9, 9.4, "fair", "fair", "partlycloudy", "partlycloudy"],
+       [2.1, 8.4, "partlycloudy", "partlycloudy", "cloudy", "partlycloudy"]
+      ],
+      "strpce": [
+       [0, 4.5, "", "partlycloudy", "partlycloudy", "fair"],
+       [0.6, 5.7, "partlycloudy", "partlycloudy", "fair", "clearsky"],
+       [1, 9.5, "clearsky", "clearsky", "partlycloudy", "partlycloudy"],
+       [3.7, 8.3, "partlycloudy", "partlycloudy", "cloudy", "partlycloudy"]
+      ],
+      "prizren": [
+       [2.6, 7.4, "", "partlycloudy", "partlycloudy", "fair"],
+       [1.3, 10.5, "partlycloudy", "fair", "partlycloudy", "clearsky"],
+       [2, 12.8, "clearsky", "clearsky", "fair", "partlycloudy"],
+       [3.9, 11.2, "partlycloudy", "partlycloudy", "cloudy", "cloudy"]
+      ],
+      "pec": [
+       [2.2, 6.4, "", "partlycloudy", "partlycloudy", "partlycloudy"],
+       [0.7, 8.6, "cloudy", "partlycloudy", "partlycloudy", "clearsky"],
+       [3.1, 10.1, "clearsky", "fair", "partlycloudy", "partlycloudy"],
+       [4.4, 8.7, "partlycloudy", "cloudy", "cloudy", "rain"]
+      ],
+      "banjaluka": [
+       [2.6, 10, "", "partlycloudy", "partlycloudy", "partlycloudy"],
+       [0.6, 13.3, "fair", "fair", "clearsky", "clearsky"],
+       [-0.8, 13.3, "fair", "partlycloudy", "partlycloudy", "cloudy"],
+       [8.4, 15.5, "cloudy", "cloudy", "partlycloudy", "lightrain"]
+      ],
+      "bijeljina": [
+       [6.5, 9, "", "cloudy", "cloudy", "partlycloudy"],
+       [2.7, 11.2, "partlycloudy", "partlycloudy", "clearsky", "clearsky"],
+       [0.3, 10.8, "partlycloudy", "fair", "partlycloudy", "cloudy"],
+       [3.1, 12, "cloudy", "cloudy", "cloudy", "partlycloudy"]
+      ],
+      "trebinje": [
+       [1.9, 11.6, "", "partlycloudy", "fair", "fair"],
+       [0, 13.5, "fog", "clearsky", "fair", "clearsky"],
+       [0.4, 12.2, "clearsky", "clearsky", "partlycloudy", "partlycloudy"],
+       [6.5, 11.7, "lightrain", "rain", "rain", "lightrain"]
+      ],
+      "prijedor": [
+       [2.4, 9.5, "", "partlycloudy", "partlycloudy", "fair"],
+       [0, 13, "fair", "fair", "clearsky", "clearsky"],
+       [-0.9, 11.1, "fair", "partlycloudy", "partlycloudy", "cloudy"],
+       [7.4, 15, "cloudy", "cloudy", "partlycloudy", "rain"]
+      ],
+      "doboj": [
+       [5.4, 8.9, "", "partlycloudy", "cloudy", "partlycloudy"],
+       [3.2, 13.3, "partlycloudy", "fair", "clearsky", "clearsky"],
+       [0.8, 13.4, "fair", "fair", "partlycloudy", "cloudy"],
+       [8.8, 15.6, "cloudy", "cloudy", "partlycloudy", "partlycloudy"]
+      ],
+      "istocno-sarajevo": [
+       [3.7, 6.8, "", "cloudy", "cloudy", "partlycloudy"],
+       [1.6, 9.9, "fair", "partlycloudy", "clearsky", "clearsky"],
+       [0.8, 11.5, "clearsky", "fair", "partlycloudy", "cloudy"],
+       [5.7, 11.1, "lightrain", "lightrain", "lightrain", "lightrain"]
+      ],
+      "podgorica": [
+       [3.5, 11, "", "fair", "fair", "fair"],
+       [2.4, 13.8, "fair", "fair", "fair", "clearsky"],
+       [2.6, 12.8, "clearsky", "clearsky", "partlycloudy", "partlycloudy"],
+       [8.3, 10.4, "rain", "rain", "heavyrain", "heavyrain"]
+      ],
+      "herceg-novi": [
+       [6.6, 11.8, "", "partlycloudy", "fair", "fair"],
+       [6, 13.4, "clearsky", "clearsky", "fair", "clearsky"],
+       [7.7, 12.5, "clearsky", "clearsky", "partlycloudy", "partlycloudy"],
+       [9.8, 12.2, "heavyrain", "heavyrain", "heavyrain", "heavyrain"]
+      ],
+      "budva": [
+       [8, 12.6, "", "fair", "fair", "fair"],
+       [7.6, 13.5, "clearsky", "clearsky", "fair", "clearsky"],
+       [9.1, 13.5, "clearsky", "clearsky", "partlycloudy", "partlycloudy"],
+       [9.8, 13.4, "rain", "heavyrain", "rain", "rain"]
+      ],
+      "niksic": [
+       [1.1, 9.6, "", "partlycloudy", "partlycloudy", "fair"],
+       [-0.5, 10.3, "fair", "fair", "fair", "clearsky"],
+       [-0.5, 10.6, "clearsky", "clearsky", "partlycloudy", "partlycloudy"],
+       [4.5, 7.3, "lightrain", "rain", "rain", "rain"]
+      ],
+      "berane": [
+       [1.3, 5.7, "", "cloudy", "partlycloudy", "partlycloudy"],
+       [-0.3, 7, "partlycloudy", "partlycloudy", "partlycloudy", "clearsky"],
+       [-0.7, 11.4, "clearsky", "fair", "partlycloudy", "partlycloudy"],
+       [4.7, 8.1, "cloudy", "cloudy", "lightrain", "lightrain"]
+      ],
+      "bijelo-polje": [
+       [-0.1, 6.1, "", "cloudy", "partlycloudy", "partlycloudy"],
+       [-1, 7.8, "partlycloudy", "partlycloudy", "fair", "clearsky"],
+       [-0.8, 11.3, "clearsky", "fair", "partlycloudy", "cloudy"],
+       [2.5, 7.8, "cloudy", "lightrain", "lightrain", "lightrain"]
+      ],
+      "pljevlja": [
+       [0.5, 4.9, "", "cloudy", "cloudy", "partlycloudy"],
+       [-2.3, 6.6, "partlycloudy", "partlycloudy", "fair", "clearsky"],
+       [-2.8, 10.3, "fair", "fair", "partlycloudy", "cloudy"],
+       [1.6, 8.3, "cloudy", "lightrain", "cloudy", "cloudy"]
+      ]
+     }
     }
    ],
    "izvor": "РХМЗ, преко РТС-а, Норвешки метеоролошки институт",
@@ -571,7 +774,8 @@
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Beograd_u_magli.JPG",
     "arhivska": true
    },
-   "objavljeno": "9.55"
+   "objavljeno": "9.55",
+   "izmenjeno": "10.21"
   }
  ]
 }

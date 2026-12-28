@@ -10,6 +10,7 @@ const K = path.dirname(fileURLToPath(import.meta.url));
 const citaj = (p) => JSON.parse(fs.readFileSync(path.join(K, 'podaci', p), 'utf8'));
 const LIST = citaj('list.json'), STRANICE = citaj('stranice.json');
 const IZDANJA = fs.readdirSync(path.join(K, 'podaci/izdanja')).filter((f) => /^\d+\.json$/.test(f)).map((f) => citaj('izdanja/' + f)).sort((a, b) => b.broj - a.broj);
+const MESTA = citaj('mesta.json'); // места за прогнозу: групе, одељци и координате
 const PUTANJA = process.env.PUTANJA || LIST.putanja;
 const NAJNOVIJE = IZDANJA[0], IZDANJA_U_RUBRICI = 7;
 
@@ -74,6 +75,45 @@ const proveriZvanja = (gde, x) => { for (const t of sviTekstovi(x)) { const n = 
 const proveriTermine = (gde, x) => { for (const t of sviTekstovi(x)) for (const [oblik, treba] of TERMINI) { const n = bezNavoda(t).match(oblik); if (n) throw new Error(`${gde}пише „${n[0]}“, а треба „${treba}“ (терминологија из Уређивачке политике): ${t.slice(0, 90)}`); } };
 
 proveriZvanja('Стране: ', [STRANICE, LIST]);
+
+/* Прогноза по местима (блок gradovi): у издању су само бројеви и ознаке неба са yr.no, [најниже, највише, ноћ, пре подне, после подне, вече], а речи се праве овде */
+const NEBO = { clearsky: 'сунчано', fair: 'претежно сунчано', partlycloudy: 'делимично облачно', cloudy: 'облачно', fog: 'магла' };
+const PADAVINE = { rain: ['слаба киша', 'киша', 'јака киша'], sleet: ['слаба суснежица', 'суснежица', 'јака суснежица'], snow: ['слаб снег', 'снег', 'јак снег'], rainshowers: ['слаби пљускови', 'пљускови', 'јаки пљускови'], sleetshowers: ['слаба суснежица', 'суснежица', 'јака суснежица'], snowshowers: ['слаб снег', 'снег', 'јак снег'] };
+const nebo = (x) => { // једна ознака у реч; w је врста падавина, j јачина
+  if (NEBO[x]) return { rec: NEBO[x] };
+  const [, j, w, grom] = /^(light|heavy)?(rainshowers|sleetshowers|snowshowers|rain|sleet|snow)(andthunder)?$/.exec(x) || [];
+  if (!w) throw new Error('Непозната ознака неба: ' + x);
+  const k = j === 'light' ? 0 : j === 'heavy' ? 2 : 1;
+  return { rec: PADAVINE[w][k] + (grom ? ' и грмљавина' : ''), w, j: k };
+};
+const opisDana = (oznake) => {
+  const [noc, pre, posle, vece] = oznake.map((x) => (x ? nebo(x) : null)), dan = [pre, posle, vece].filter(Boolean);
+  if (dan.length > 1 && dan.every((x) => x.w)) { // падавине цео дан
+    const vrste = new Set(dan.map((x) => PADAVINE[x.w][1])), j = Math.max(...dan.map((x) => x.j)), sve = dan.every((x) => x.j === j);
+    return vrste.size > 1 ? `${[...vrste].join(' и ')} цео дан` : j === 2 && !sve ? `${[...vrste][0]} цео дан, повремено јака` : `${PADAVINE[dan[0].w][sve ? j : 1]} цео дан`;
+  }
+  const vedro = (x) => x.rec === NEBO.clearsky || x.rec === NEBO.fair;
+  let t = !pre || !posle ? (posle || pre || vece).rec : pre.rec === posle.rec ? pre.rec : vedro(pre) && vedro(posle) ? NEBO.fair : `${pre.rec}, после подне ${posle.rec}`;
+  if (noc && (noc.w || noc.rec === NEBO.fog) && !pre?.w) t = `пред зору ${noc.rec}, затим ${t}`;
+  if (vece?.w && posle && !posle.w) t += `, увече ${vece.rec}`;
+  return t;
+};
+const stepen = (x) => String(Math.round(x) || 0).replace('-', '−');
+for (const b of IZDANJA) for (const v of b.vesti) for (const [i, d] of (v.telo || []).entries()) if (d?.t === 'gradovi') {
+  const gde = `Издање ${b.broj}: прогноза: `, [g, m, dan] = b.datum.split('-').map(Number), svi = MESTA.grupe.flatMap((x) => [...x.mesta, ...(x.odeljci || []).flatMap((o) => o.mesta)]).map((x) => x[0]);
+  const dani = [0, 1, 2, 3].map((k) => { const t = ['недеља', 'понедељак', 'уторак', 'среда', 'четвртак', 'петак', 'субота'][new Date(Date.UTC(g, m - 1, dan + k)).getUTCDay()]; return t[0].toUpperCase() + t.slice(1); });
+  if (!d.stanje) throw new Error(gde + 'мора да има stanje, сат прогнозе');
+  for (const id of Object.keys(d.prognoza)) if (!svi.includes(id)) throw new Error(gde + id + ' није у podaci/mesta.json');
+  if (b === NAJNOVIJE) for (const id of svi) if (!d.prognoza[id]) throw new Error(gde + 'фали место ' + id);
+  const mesta = (l) => l.filter(([id]) => d.prognoza[id]).map(([id, ime]) => {
+    const r = d.prognoza[id];
+    if (r.length !== 4 || r.some((x) => x.length !== 6 || !(x[0] <= x[1]) || x[0] < -40 || x[1] > 50) || r.slice(1).some((x) => x.includes(''))) throw new Error(gde + id + ' мора да има четири дана, сваки [најниже, највише, ноћ, пре подне, после подне, вече]');
+    return { id, ime, dani: r.map(([a, z, ...o], k) => ({ dan: dani[k], min: stepen(a), max: stepen(z), opis: opisDana(o) })) };
+  });
+  v.telo[i] = { t: 'gradovi', naslov: 'Прогноза по местима', naslovna: MESTA.naslovna, grupe: MESTA.grupe.map((x) => ({ id: x.id, ime: x.ime, mesta: mesta(x.mesta), odeljci: (x.odeljci || []).map((o) => ({ id: o.id, ime: o.ime, mesta: mesta(o.mesta) })) })),
+    napomena: `Прогноза је за координате сваког места, стање ${d.stanje}. ${d.od ? `За ${{ недеља: 'недељу', среда: 'среду', субота: 'суботу' }[dani[0].toLowerCase()] || dani[0].toLowerCase()} важи од ${d.od} часова до поноћи. ` : ''}Извор: Норвешки метеоролошки институт (Yr).` };
+}
+const svaMesta = (d) => d.grupe.flatMap((g) => [...g.mesta, ...g.odeljci.flatMap((o) => o.mesta)]);
 
 /* Ток догађаја (блок tok): за вест која траје. Уноси иду најновији горе, по дану и сату; без datum важи дан издања. */
 const tokVesti = (b, v) => { const t = v.telo.find((d) => d?.t === 'tok'); return t ? t.redovi.map((r) => ({ ...r, datum: r.datum || b.datum })).sort((x, y) => (y.datum + y.sat.padStart(5, '0')).localeCompare(x.datum + x.sat.padStart(5, '0'))) : []; };
@@ -188,6 +228,11 @@ const rezOpis = (b) => b.opis || `Обрађено је ${b.obradjeno.toLocaleSt
 const rezIshod = (b) => (b.ishod ? `<p class="ishod">${e(b.ishod)} ${e(b.potvrda)}</p>` : '');
 const tokSat = (r) => `<time datetime="${r.datum}T${r.sat.padStart(5, '0').replace('.', ':')}">${r.sat}</time>`;
 const tokHtml = (redovi, n) => { const dani = [...new Set(redovi.map((r) => r.datum))]; return dani.map((d) => `${dani.length > 1 ? `<h${n}>${veliko(datum(d, false))}</h${n}>` : ''}<ol class="tok">${redovi.filter((r) => r.datum === d).map((r) => `<li>${tokSat(r)}<div><p>${e(r.tekst)}</p>${r.ispravka ? `<p class="ispravka">Исправка: ${e(r.ispravka)}</p>` : ''}<p class="sitno">${r.izvor.map(([ime, a]) => `<a href="${e(a)}">${e(ime)}</a>`).join(', ')}</p></div></li>`).join('')}</ol>`).join(''); };
+const daniMesta = (m) => `<table class="dani-mesta"><thead><tr><td></td><th scope="col">Најниже</th><th scope="col">Највише</th><td></td></tr></thead><tbody>${m.dani.map((d) => `<tr><th scope="row">${d.dan}</th><td>${d.min} °C</td><td>${d.max} °C</td><td>${d.opis}</td></tr>`).join('')}</tbody></table>`;
+const gradovi = (b, n) => {
+  const spisak = (l) => l.map((m) => `<details id="mesto-${m.id}"${b.naslovna.includes(m.id) ? ' open' : ''}><summary><span class="ime">${m.ime}</span><span class="sitno">${m.dani[0].min} до ${m.dani[0].max} °C, ${m.dani[0].opis}</span></summary>${daniMesta(m)}</details>`).join('');
+  return `<section class="gradovi"><h${n}>${b.naslov}</h${n}><p>Уз свако место је прогноза за ${{ среда: 'среду', субота: 'суботу', недеља: 'недељу' }[svaMesta(b)[0].dani[0].dan.toLowerCase()] || svaMesta(b)[0].dani[0].dan.toLowerCase()}. Додирни место за сва четири дана.</p><p class="skok">${b.grupe.flatMap((g) => [g, ...g.odeljci]).map((g) => `<a href="#mesta-${g.id}">${g.ime}</a>`).join('')}</p>${b.grupe.map((g) => `<h${n + 1} id="mesta-${g.id}">${g.ime}</h${n + 1}>${spisak(g.mesta)}${g.odeljci.map((o) => `<h${n + 2} id="mesta-${o.id}">${o.ime}</h${n + 2}>${spisak(o.mesta)}`).join('')}`).join('')}<p class="sitno">${b.napomena}</p></section>`;
+};
 const deo = (b, n = 2) => {
   if (typeof b === 'string') return `<p>${saPostom(b)}</p>`;
   if (b.t === 'impresum') return deo(impresum());
@@ -196,6 +241,7 @@ const deo = (b, n = 2) => {
   if (b.t === 'lista') return `<ul class="lista">${b.stavke.map((x) => `<li>${e(x)}</li>`).join('')}</ul>`;
   if (b.t === 'tok') return `<section class="tok-dana"${n === 2 ? ' id="tok"' : ''}><h${n}>${e(b.naslov || 'Ток догађаја')}</h${n}>${tokHtml(b.uneseno, n + 1)}</section>`;
   if (b.t === 'stavovi') return `<section class="stavovi"><h${n + 1}>${e(b.naslov)}</h${n + 1}><dl>${b.redovi.map((r) => `<div><dt>${e(r.tema)}</dt><dd>${e(r.tekst)}${r.izvor.length ? ` <span class="sitno">${r.izvor.map(([ime, a]) => `<a href="${e(a)}">${e(ime)}</a>`).join(', ')}</span>` : ''}</dd></div>`).join('')}</dl>${b.napomena ? `<p class="sitno">${e(b.napomena)}</p>` : ''}</section>`;
+  if (b.t === 'gradovi') return gradovi(b, n);
   if (b.t === 'tabela') return omot(b, tabela(b), b.siroko ? 'pojmovi' : '');
   if (b.t === 'stubici') return omot(b, stubici(b));
   if (b.t === 'rezultati') return `<figure class="rezultati"><figcaption class="naslov-prikaza"><b>${rezNaslov(b)}</b>, у процентима</figcaption>${stubici({ ...b, istakni: -1 })}${rezIshod(b)}<p class="sitno">${e(rezOpis(b))} Извор: ${e(b.izvor)}.</p></figure>`;
@@ -257,7 +303,7 @@ const dodaj = (put, naslov, opis, html, tek = put, jos = {}) => strane.push({ pu
 { // Насловна
   const b = NAJNOVIJE, po = (id) => b.vesti.find((v) => v.id === id), g = po(b.naslovna.glavna), p = b.naslovna.prikaz;
   const tri = b.naslovna.istaknute.map(po), gore = new Set([g, ...tri]);
-  const vreme = b.vesti.find((v) => v.rubrika === 'vreme'), dani = vreme?.telo.find((x) => x.t === 'tabela'), mesta = vreme?.telo.find((x) => x.mesta);
+  const vreme = b.vesti.find((v) => v.rubrika === 'vreme'), dani = vreme?.telo.find((x) => x.t === 'tabela'), mesta = vreme?.telo.find((x) => x.mesta), grad = vreme?.telo.find((x) => x.t === 'gradovi');
   dodaj('', '', LIST.opis, `
 <section class="container glavna${g.slika ? '' : ' sama'}">
   <div class="glavna-tekst"><p class="tema-dana">Тема дана</p><h1><a href="${u(vestPut(b, g))}">${e(g.naslov)}</a></h1><p class="podnaslov">${e(najava(g))}</p>${tokVesti(b, g).length ? `<ol class="tok kratak">${tokVesti(b, g).slice(0, UZ_TEMU).map((r) => `<li>${tokSat(r)}<p>${e(r.tekst)}</p></li>`).join('')}</ol><a class="veza" href="${u(vestPut(b, g) + '#tok')}">Цео ток догађаја</a>` : `<a class="veza" href="${u(vestPut(b, g))}">Прочитај вест</a>`}</div>
@@ -272,7 +318,7 @@ ${p ? `<section class="container uz-liniju">${linija}<div class="prikaz">${p.t =
     for (const o of r.odeljci) { const x = v.find((y) => y.odeljak === o.id); if (x && !prve.some((y) => y.odeljak === o.id)) prve.push(x); } // сваки одељак са вестима бар једном
     return v.length || r.odeljci.length ? `<div class="rub"><h2><a href="${u(r.put)}">${r.ime}</a></h2><div>${prve.length ? `<ul>${prve.map((x) => `<li>${vremeTag(b, x, x.objavljeno)}<div>${veza(b, x, 3)}${oznake(x, r.id)}</div></li>`).join('')}</ul>` : ''}${r.odeljci.length ? `<p class="sitno jos-odeljci">Одељци: ${r.odeljci.map((o) => `<a href="${u(o.put)}">${o.ime}</a>`).join(', ')}</p>` : ''}</div></div>` : '';
   }).join('')}</section>
-${dani ? `<section class="traka-vreme"><div class="container"><h2><a href="${u(vestPut(b, vreme))}">${e(vreme.naslov)}</a></h2><ul class="dani">${dani.redovi.slice(1, 5).map((d) => `<li><p>${e(d[0])}</p><b>${e(d[2])} °C</b><p class="sitno">Јутро ${e(d[1])} °C. ${e(veliko(d[3]))}.</p></li>`).join('')}</ul>${mesta ? `<p class="mesta"><b>${e(mesta.mesta)}, највише данас:</b> ${mesta.redovi.slice(1).map((r) => `<span>${e(r[0])} ${e(r[1].split(' до ')[1])} °C</span>`).join(', ')}.</p>` : ''}${uzDanHtml(b, 2)}</div></section>` : `<section class="traka-vreme"><div class="container">${uzDanHtml(b, 2)}</div></section>`}`);
+${dani ? `<section class="traka-vreme"><div class="container"><h2><a href="${u(vestPut(b, vreme))}">${e(vreme.naslov)}</a></h2><ul class="dani">${dani.redovi.slice(1, 5).map((d) => `<li><p>${e(d[0])}</p><b>${e(d[2])} °C</b><p class="sitno">Јутро ${e(d[1])} °C. ${e(veliko(d[3]))}.</p></li>`).join('')}</ul>${mesta ? `<p class="mesta"><b>${e(mesta.mesta)}, највише данас:</b> ${mesta.redovi.slice(1).map((r) => `<span>${e(r[0])} ${e(r[1].split(' до ')[1])} °C</span>`).join(', ')}.</p>` : ''}${grad ? `<div class="dva-mesta">${grad.naslovna.map((id) => svaMesta(grad).find((m) => m.id === id)).map((m) => `<div><h3><a href="${u(vestPut(b, vreme) + '#mesto-' + m.id)}">${m.ime}</a></h3>${daniMesta(m)}</div>`).join('')}</div><p class="sva-mesta"><a class="veza" href="${u(vestPut(b, vreme) + '#mesta-srbija')}">Прогноза за свих ${svaMesta(grad).length} места</a></p>` : ''}${uzDanHtml(b, 2)}</div></section>` : `<section class="traka-vreme"><div class="container">${uzDanHtml(b, 2)}</div></section>`}`);
 }
 
 IZDANJA.forEach((b, i) => { // Дневна депеша: цело издање на једној страни, са садржајем
@@ -325,7 +371,7 @@ ${IZDANJA.length > IZDANJA_U_RUBRICI ? `<section class="container"><a class="vez
 }
 
 /* Претрага: подаци су по месецима, да се у прегледач не вуче цела архива. Тражи savez.js, у самом прегледачу читаоца */
-const tekstVesti = (v) => v.telo.flatMap((d) => { if (typeof d === 'string') return [d]; if (d.t === 'stubici') return []; if (d.t === 'stavovi') return d.redovi.flatMap((x) => [x.tema, x.tekst]); if (d.t === 'tok') return (d.uneseno || d.redovi).map((x) => x.tekst); return [d.naslov, ...[d.redovi || []].flat(3).filter((x) => typeof x === 'string'), d.ishod]; }).filter(Boolean).join(' ');
+const tekstVesti = (v) => v.telo.flatMap((d) => { if (typeof d === 'string') return [d]; if (d.t === 'stubici') return []; if (d.t === 'gradovi') return svaMesta(d).map((m) => m.ime); if (d.t === 'stavovi') return d.redovi.flatMap((x) => [x.tema, x.tekst]); if (d.t === 'tok') return (d.uneseno || d.redovi).map((x) => x.tekst); return [d.naslov, ...[d.redovi || []].flat(3).filter((x) => typeof x === 'string'), d.ishod]; }).filter(Boolean).join(' ');
 const PRETRAGA = {};
 for (const b of IZDANJA) (PRETRAGA[b.datum.slice(0, 7)] ??= []).push(...b.vesti.map((v) => ({ p: vestPut(b, v), n: v.naslov, j: najava(v), t: [v.podnaslov !== najava(v) && v.podnaslov, tekstVesti(v)].filter(Boolean).join(' '), o: [R[v.rubrika], odeljak(v), ...(v.kraj || []).map((id) => SVE_STRANE_ODELJAKA[id])].filter(Boolean).map((x) => x.ime), d: b.datum, s: v.objavljeno })));
 const MESECI_PRETRAGE = Object.keys(PRETRAGA).sort().reverse();
