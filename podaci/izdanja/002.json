@@ -85,8 +85,6 @@
   "РТС",
   "Ројтерс",
   "СРН њуз",
-  "„Тенис мејџорс“",
-  "„ХотСпорт“",
   "„ЧесБејс Индија“",
   "Чес.ком",
   "„Ноутбукчек“",
@@ -119,7 +117,9 @@
   "Србија данас",
   "ИнфоКГ",
   "Секретаријат за јавни превоз",
-  "„Актуелно“"
+  "„Актуелно“",
+  "„Инсајдер“",
+  "Телеграф"
  ],
  "vesti": [
   {
@@ -333,6 +333,49 @@
     "arhivska": true
    },
    "objavljeno": "9.55"
+  },
+  {
+   "id": "dimitrovgrad",
+   "rubrika": "srbija",
+   "odeljak": "centralna-srbija",
+   "naslov": "Председнику општине Димитровград притвор до 30 дана",
+   "podnaslov": "Сумња се да је општински буџет оштећен за више од 11,3 милиона динара.",
+   "telo": [
+    "Виши суд у Нишу одредио је притвор до 30 дана председнику општине и Општинског већа Димитровграда Владици Димитрову, због сумње на злоупотребу службеног положаја. Притвор је одређен да не би утицао на сведоке.",
+    "Димитров је ухапшен 24. децембра са још 27 особа, међу којима су и чланови Општинског већа. Хапшење је наложило Посебно одељење за сузбијање корупције Вишег јавног тужилаштва у Нишу. Већина осталих осумњичених пуштена је после саслушања да се брани са слободе.",
+    "Тужилаштво сумња да је од новембра 2023. до јула 2026. јавним новцем плаћано добровољно здравствено осигурање запослених у Општинској управи и Предшколској установи „8. септембар“, преко уговора са два осигуравајућа друштва, иако за то нису били испуњени законски услови. Износ је, по сумњи тужилаштва, 11.360.357 динара.",
+    "Одбрана се у овим вестима није огласила. Кривица није утврђена."
+   ],
+   "izvor": "Танјуг, РТС, „Политика“, „Данас“",
+   "adrese": [
+    [
+     "Танјуг",
+     "https://www.tanjug.rs/srbija/hronika/310182/odreden-pritvor-predsedniku-opstinskog-veca-opstine-dimitrovgrad/vest"
+    ],
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/hronika/6113616/dimitrovgrad-hapsenje-predsednik-opstine-20-saradnika.html"
+    ],
+    [
+     "„Политика“",
+     "https://www.politika.rs/scc/clanak/814336/uhapseno-celokupno-rukovodstvo-dimitrovgrada"
+    ],
+    [
+     "„Данас“",
+     "https://www.danas.rs/vesti/drustvo/dimitrovgrad-pustanje-na-slobodu-saslusanje-predsenika-opstine/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Dimitrovgrad_Town_Hall_-_Serbia.jpg/960px-Dimitrovgrad_Town_Hall_-_Serbia.jpg",
+    "opis": "Зграда општине у Димитровграду",
+    "snimljeno": "30. октобар 2011",
+    "autor": "Plamen Agov, studiolemontree.com",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Dimitrovgrad_Town_Hall_-_Serbia.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "21.21"
   },
   {
    "id": "oruzari",
@@ -625,6 +668,44 @@
    "objavljeno": "10.25"
   },
   {
+   "id": "struja",
+   "rubrika": "ekonomija",
+   "naslov": "Садашњи обрачун струје за домаћинства важи до краја 2028.",
+   "podnaslov": "Правила која су истицала 31. децембра продужена су за две године.",
+   "telo": [
+    "Савет Агенције за енергетику Републике Србије продужио је за две године правила по којима се одређује цена струје за гарантовано снабдевање. Требало је да престану да важе 31. децембра ове године, а сада важе до 31. децембра 2028.",
+    "Гарантовано снабдевање је продаја струје по регулисаној цени. Користе га домаћинства и мали купци које снабдева Електропривреда Србије.",
+    "Остају и садашње зоне потрошње: зелена до 350 киловат-сати, плава од 350 до 1.200, а црвена изнад тога.",
+    "Одлука је донета 24. децембра и објављена је у „Службеном гласнику“. Кад ће се прећи на нови систем обрачуна, још није одређено. Извори не наводе да се овом одлуком мења сама цена струје."
+   ],
+   "izvor": "Танјуг, Б92, „Инсајдер“",
+   "adrese": [
+    [
+     "Танјуг",
+     "https://www.tanjug.rs/ekonomija/srbija/310153/aers-produzio-primenu-metodologije-za-cenu-struje-jos-dve-godine-do-31decembra-2028/vest"
+    ],
+    [
+     "Б92",
+     "https://www.b92.net/biz/srbija/vesti/297399/aers-produzio-primenu-metodologije-za-cenu-struje-jos-dve-godine-do-31decembra-2028/vest"
+    ],
+    [
+     "„Инсајдер“",
+     "https://insajder.net/prenosimo/aers-produzio-primenu-metodologije-za-cenu-struje-jos-dve-godine"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Elektricna_brojila_i_uklopni_%C4%8Dasovnici.jpg/960px-Elektricna_brojila_i_uklopni_%C4%8Dasovnici.jpg",
+    "opis": "Стара електрична бројила из Београда и Земуна, Музеј науке и технике у Београду",
+    "snimljeno": "4. јун 2015",
+    "autor": "Милош Јуришић",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Elektricna_brojila_i_uklopni_%C4%8Dasovnici.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "21.21"
+  },
+  {
    "id": "dronovi",
    "rubrika": "bezbednost",
    "naslov": "Дронови пали у Пољској и Молдавији",
@@ -675,14 +756,27 @@
   {
    "id": "djokovic",
    "rubrika": "sport",
-   "naslov": "Ђоковић вечерас против Зверева у Ријаду",
-   "najava": "Новак Ђоковић игра вечерас полуфинале егзибиције „Шест краљева“ у Ријаду против Александра Зверева, не пре 19 часова по нашем времену. Немац је синоћ победио Каспера Руда са 7:6, 6:3.",
+   "naslov": "Ђоковић победио Зверева, у финалу игра против Музетија",
+   "podnaslov": "Полуфинале егзибиције „Шест краљева“ у Ријаду завршено је 6:3, 6:4.",
    "telo": [
-    "Новак Ђоковић игра вечерас полуфинале егзибиције „Шест краљева“ у Ријаду против Александра Зверева, не пре 19 часова по нашем времену. Немац је синоћ победио Каспера Руда са 7:6, 6:3.",
-    "Пре њих, од 17.30, играју Карлос Алкараз и Лоренцо Музети, који је избацио Данила Медведева са 7:5, 6:3. Финале је у среду, а мечеве преноси Нетфликс."
+    "Новак Ђоковић победио је вечерас Александра Зверева са 6:3, 6:4 у полуфиналу егзибиције „Шест краљева“ у Ријаду.",
+    "У финалу ће у среду играти против Лоренца Музетија, који је у првом полуфиналу избацио Карлоса Алкараза са 6:4, 7:5. Победник турнира добија шест милиона долара."
    ],
-   "izvor": "„Глас Српске“, „Тенис мејџорс“, „ХотСпорт“",
-   "adrese": [["„Глас Српске“", "https://www.glassrpske.com/cir/sport/tenis/zverev-savladao-ruda-i-zakazao-polufinale-sa-djokovicem/668754"], ["„Тенис мејџорс“", "https://www.tennismajors.com/atp/late-call-up-musetti-saves-a-set-point-beats-medvedev-and-sets-up-six-kings-slam-semi-final-with-alcaraz-868530.html"], ["„ХотСпорт“", "https://hotsport.rs/2026/12/27/novak-djokovic-rijad/"]],
+   "izvor": "Телеграф, Нова (пренос меча), Нова (победа Музетија)",
+   "adrese": [
+    [
+     "Телеграф",
+     "https://www.telegraf.rs/sport/tenis/4459801-novak-djokovic-alexander-zverev-uzivo-prenos-turnir-sest-kraljeva-rijad"
+    ],
+    [
+     "Нова (пренос меча)",
+     "https://nova.rs/sport/tenis/uzivo-prenos-livestream-novak-djokovic-aleksander-zverev-six-kings-slam-2026"
+    ],
+    [
+     "Нова (победа Музетија)",
+     "https://nova.rs/sport/tenis/six-kings-slam-2026-lorenco-museti-pobeda-karlos-alkaraz"
+    ]
+   ],
    "slika": {
     "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Novak_Djokovic_US_Open_2026_%28cropped2%29.png/960px-Novak_Djokovic_US_Open_2026_%28cropped2%29.png",
     "opis": "Новак Ђоковић на Отвореном првенству САД",
@@ -694,7 +788,8 @@
     "arhivska": true,
     "polozaj": "50% 30%"
    },
-   "objavljeno": "9.55"
+   "objavljeno": "9.55",
+   "izmenjeno": "21.21"
   },
   {
    "id": "sarana",
