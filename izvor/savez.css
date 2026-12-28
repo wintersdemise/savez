@@ -92,6 +92,8 @@ main > .glavna { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 
 .slika { margin: 0; }
 .slika img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--color-paper-2); }
 .slika > a { display: block; text-decoration: none; }
+.slika.portretna img { width: 15rem; max-width: 100%; aspect-ratio: 4 / 5; }
+.sa-slikom:has(.portretna) { grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); }
 .slika.cela img { aspect-ratio: 460 / 215; }
 .grafika { display: none; container-type: inline-size; aspect-ratio: 3 / 2; background: var(--color-field); color: var(--color-field-ink); }
 .bez .grafika { display: grid; place-content: center; justify-items: center; text-align: center; } .bez img, .bez figcaption { display: none; }
@@ -500,7 +502,7 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
 }
 @media (max-width: 40rem) {
   .odeljci-red ul { gap: 0 var(--space-lg); } .odeljci-red a { min-height: 44px; }
-  .sa-slikom { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-md); }
+  .sa-slikom, .sa-slikom:has(.portretna) { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-md); }
   .redovi > li { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xs); }
   .tekst { font-size: 1.125rem; }
   .dani b { font-size: 1.625rem; } .dani li { padding-inline: var(--space-md) 0; }

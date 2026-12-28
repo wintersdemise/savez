@@ -117,6 +117,8 @@ const svaMesta = (d) => d.grupe.flatMap((g) => g.mesta);
 
 /* Ток догађаја (блок tok): за вест која траје. Уноси иду најновији горе, по дану и сату; без datum важи дан издања. */
 const tokVesti = (b, v) => { const t = v.telo.find((d) => d?.t === 'tok'); return t ? t.redovi.map((r) => ({ ...r, datum: r.datum || b.datum })).sort((x, y) => (y.datum + y.sat.padStart(5, '0')).localeCompare(x.datum + x.sat.padStart(5, '0'))) : []; };
+/* Вест о победнику избора носи његов портрет на свакој страни: једна вест, једна слика */
+const portretIshoda = (v) => { const p = v.telo.find((d) => d?.t === 'rezultati' && d.pobednici)?.pobednici; return p?.length === 1 && p[0].slika ? p[0].slika : null; };
 /* Провера издања: боље да градња стане него да изађе покварена страна */
 for (const b of IZDANJA) {
   const ids = b.vesti.map((v) => v.id), gde = `Издање ${b.broj}: `;
@@ -137,7 +139,8 @@ for (const b of IZDANJA) {
     if (!v.odeljak && OBAVEZAN_ODELJAK.includes(v.rubrika)) throw new Error(gde + v.id + `: вест у рубрици ${v.rubrika} мора да има одељак`);
     if (!v.naslov || !v.telo?.length || !v.izvor) throw new Error(gde + v.id + ' нема наслов, текст или извор');
     for (const p of ['objavljeno', 'izmenjeno']) if (p === 'objavljeno' ? !SAT.test(v[p]) : v[p] && !SAT.test(v[p])) throw new Error(gde + v.id + `: ${p} мора да буде сат по београдском времену, на пример 14.05`);
-    if (!v.slika && !v.grafika) throw new Error(gde + v.id + ' нема ни слику ни графику');
+    if (portretIshoda(v)) { if (v.slika || v.grafika) throw new Error(gde + v.id + ': вест о победнику нема поље slika, свуда иде портрет из блока rezultati'); }
+    else if (!v.slika && !v.grafika) throw new Error(gde + v.id + ' нема ни слику ни графику');
     if (!/^[a-z0-9-]+$/.test(v.id)) throw new Error(gde + v.id + ': id сме да има само мала латинична слова, цифре и цртицу');
   }
   for (const { id, rubrika, slika: s } of b.vesti) if (s) {
@@ -148,8 +151,8 @@ for (const b of IZDANJA) {
     if (!s.opis || !s.autor || !s.licenca || !s.izvorVeza || !s.licencaVeza) throw new Error(gde + id + ': слика мора да има опис, аутора, лиценцу и везе');
     if (!/^https:\/\/(thumb|upload)\.wikimedia\.org\/wikipedia\/commons\//.test(s.adresa) || !s.izvorVeza.startsWith('https://commons.wikimedia.org/wiki/File:')) throw new Error(gde + id + ': слика сме да буде само са Викимедијине оставе');
   }
-  // Наставак вести не понавља слику из ранијих бројева. Изузетак је слика са `ponovljena: true`, само кад је то изричито одлучено
-  for (const { id, slika: s } of b.vesti) if (s && !s.ponovljena) for (const x of IZDANJA) if (x.broj < b.broj) for (const v of x.vesti) if (v.slika?.adresa === s.adresa) throw new Error(gde + `${id} има исту слику као ${x.broj}/${v.id}. Нађи другу или стави графику`);
+  // Наставак вести не понавља слику из ранијих бројева. Портрет победника је изузетак, њега поставља portretIshoda
+  for (const { id, slika: s } of b.vesti) if (s) for (const x of IZDANJA) if (x.broj < b.broj) for (const v of x.vesti) if (v.slika?.adresa === s.adresa) throw new Error(gde + `${id} има исту слику као ${x.broj}/${v.id}. Нађи другу или стави графику`);
   for (const l of b.prvenstva || []) {
     if (!l.id || !l.naziv || !l.stanje || !l.izvor || !l.presek) throw new Error(gde + 'првенство мора да има id, назив, стање, извор и пресек');
     if (l.tabela.some((r, i) => r.length !== 3 || (i && r[2] > l.tabela[i - 1][2]))) throw new Error(gde + l.naziv + ': табела није поређана по бодовима');
@@ -181,6 +184,7 @@ const e = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<'
 const saPostom = (s) => { const m = LIST.elektronskaAdresa, t = e(s).replaceAll('{posta}', m); return m ? t.replaceAll(m, `<a href="mailto:${m}">${m}</a>`) : t; };
 const MESECI = 'јануар фебруар март април мај јун јул август септембар октобар новембар децембар'.split(' ');
 const DANI = 'недеља понедељак уторак среда четвртак петак субота'.split(' ');
+for (const b of IZDANJA) for (const v of b.vesti) { const p = portretIshoda(v); if (p) v.slika = { ...p, portret: true }; }
 for (const b of IZDANJA) b.vesti.sort((x, y) => RUBRIKE.indexOf(R[x.rubrika]) - RUBRIKE.indexOf(R[y.rubrika])); // редослед рубрика, унутра како је у подацима
 
 for (const b of IZDANJA) for (const v of b.vesti) for (const d of v.telo) if (d?.t === 'tok') d.uneseno = tokVesti(b, v);
@@ -296,6 +300,7 @@ const veza = (b, v, n) => `<h${n}><a href="${u(vestPut(b, v))}">${e(v.naslov)}</
 const grafika = (v) => { const t = v.grafika || mestoVesti(v).ime; return `<div class="grafika${t.length > 8 ? ' duga' : t.length > 3 ? ' srednja' : ''}" aria-hidden="true"><b>${e(t)}</b>${v.grafika ? `<span>${mestoVesti(v).ime}</span>` : ''}</div>`; };
 const slika = (v, { sizes, prva, put, opis } = {}) => { const s = v.slika, uVezu = (x) => (put ? `<a href="${put}" tabindex="-1" aria-hidden="true">${x}</a>` : x);
   if (!s) return `<figure class="slika bez">${uVezu(grafika(v))}</figure>`;
+  if (s.portret) return `<figure class="slika portretna">${uVezu(`<img src="${s.adresa.startsWith('slike/') ? '%%' + s.adresa : e(s.adresa)}" width="400" height="500" alt="${put ? '' : e(s.opis)}"${s.polozaj ? ` style="object-position: ${e(s.polozaj)}"` : ''}${prva ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async" onerror="this.closest('figure').classList.add('bez')">${grafika({ rubrika: v.rubrika, odeljak: v.odeljak })}`)}<figcaption>${e(s.opis || 'Архивска фотографија')}, ${e(s.snimljeno)}. <a href="${e(s.izvorVeza)}">Фото: ${e(s.autor)}</a>, <a href="${e(s.licencaVeza)}">${e(s.licenca)}</a></figcaption></figure>`;
   const stim = STIM.test(s.adresa);
   const mala = s.adresa.includes('/960px-') ? ` srcset="${e(s.adresa.replace('/960px-', '/500px-'))} 500w, ${e(s.adresa)} 960w" sizes="${sizes || '(max-width: 60rem) 100vw, 55vw'}"` : '';
   const img = `<img src="${e(s.adresa)}"${mala} ${stim ? 'width="460" height="215"' : 'width="960" height="640"'} alt="${put ? '' : e(s.opis)}"${s.polozaj ? ` style="object-position: ${e(s.polozaj)}"` : ''}${prva ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async" onerror="this.closest('figure').classList.add('bez')">`;
