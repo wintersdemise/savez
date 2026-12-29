@@ -96,6 +96,11 @@
   "Норвешки метеоролошки институт",
   "Н1",
   "„Одјек“",
+  "„Излаз“",
+  "„Портал Аналитика“",
+  "„Стандард“",
+  "„Блипинг компјутер“",
+  "Јаху",
   "РХМЗ",
   "Народна банка Србије"
  ],
@@ -339,6 +344,69 @@
    "objavljeno": "11.45"
   },
   {
+   "id": "vucicevic-kraljevo",
+   "rubrika": "srbija",
+   "odeljak": "centralna-srbija",
+   "naslov": "Краљево: прекинуто саслушање у случају Драгана Ј. Вучићевића",
+   "podnaslov": "Одбрана тражи изузеће тужилаца. О новом притвору суд још није одлучио.",
+   "telo": [
+    "У Вишем јавном тужилаштву у Краљеву прекинуто је данас саслушање сведока у поступку против Драгана Ј. Вучићевића, главног уредника „Информера“. Одбрана је затражила изузеће тужиоца који води предмет, а затим и главног јавног тужиоца, рекао је његов адвокат Драгослав Љубичановић.",
+    "Поступак се води због Вучићевићевог коментара из 2025. о студентима који су из Новог Пазара ишли пешке у Нови Сад. Према извору из тужилаштва на који се позвао Фонет, назвао их је „хамасовцима“. Сумња се на расну и другу дискриминацију и изазивање националне, расне и верске мржње. Тужилаштво је предложило и притвор, а рочиште је, каже одбрана, одржано данас без тужиоца. Одлука у време објаве извора није била позната.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Већ је у притвору у другом поступку"
+    },
+    "Вучићевић је ухапшен 25. новембра, а притвор му је одређен и продужен у Београду, у поступку због изазивања панике и нереда и ометања правде. У том поступку негирао је кривицу.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта тврди одбрана"
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "Да Краљево није надлежно, него Београд, јер је тамо седиште медија.",
+      "Да је тужилац унапред показао како ће одлучити и прекршио претпоставку невиности.",
+      "Да је притвор у Београду у петак истекао пре него што је продужен. Најављују кривичне пријаве."
+     ]
+    },
+    "Одговор тужилаштва на ове наводе у изворима нисмо нашли."
+   ],
+   "adrese": [
+    [
+     "„Политика“",
+     "https://www.politika.rs/scc/clanak/815491/prekinuto-saslusanje-u-kraljevu-vucicevicevi-advokati-traze-izuzece-tuzilaca"
+    ],
+    [
+     "„Новости“",
+     "https://www.novosti.rs/vesti/politika/1685466/advokat-dragana-vucicevica-prekinuto-saslusanje-odbrana-zatrazila-izuzece-glavnog-tuzioca-vjt-kraljevu"
+    ],
+    [
+     "Телеграф",
+     "https://www.telegraf.rs/vesti/hronika/4460184-vucicevic-dovezen-na-salusanje-u-kraljevo-tuzilastvo-predlozilo-pritvor"
+    ],
+    [
+     "Б92",
+     "https://www.b92.net/info/hronika/292764/tuzilastvo-u-kraljevu-pokrenulo-postupak-protiv-vucicevica/vest"
+    ],
+    [
+     "„Излаз“",
+     "https://izlaz.com/draganu-j-vucicevicu-produzen-pritvor/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Trg_Svetog_Save%2C_Kraljevo_%288%29.jpg/960px-Trg_Svetog_Save%2C_Kraljevo_%288%29.jpg",
+    "opis": "Трг Светог Саве у Краљеву",
+    "snimljeno": "21. април 2020",
+    "autor": "Lotom",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Trg_Svetog_Save,_Kraljevo_(8).jpg",
+    "arhivska": true
+   },
+   "izvor": "„Политика“, „Новости“, Телеграф, Б92, „Излаз“",
+   "objavljeno": "17.45"
+  },
+  {
    "id": "pecinci",
    "rubrika": "srbija",
    "odeljak": "vojvodina",
@@ -518,6 +586,66 @@
    "objavljeno": "8.05"
   },
   {
+   "id": "mozura",
+   "rubrika": "srpske-zemlje",
+   "odeljak": "crna-gora",
+   "naslov": "Црна Гора: Копривица поднео кривичну пријаву против Ђукановића због „Можуре“",
+   "podnaslov": "Реч је о ветроелектрани између Бара и Улциња. ДПС каже да је то политички рецепт.",
+   "telo": [
+    "Момо Копривица, потпредседник Владе Црне Горе, поднео је Специјалном државном тужилаштву кривичну пријаву против бившег председника и премијера Мила Ђукановића и других у случају ветроелектране „Можура“. Тужилаштво о пријави још није одлучило.",
+    "Пријава обухвата и бивше министре Владимира Каварића и Бранимира Гвозденовића, Томислава Челебића и Милену Поповић, као и четири фирме. Копривица их терети за злоупотребу службеног положаја, фалсификовање службене исправе и стварање криминалне организације.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта тврди Копривица"
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "Инвеститор је више пута пробио рокове, а држава није раскинула уговор ни наплатила гаранцију од 1,5 милиона евра.",
+      "На то је, по њему, утицао Ђукановић, а један од мотива био је пословни интерес његовог сина.",
+      "У вези са проширењем, „Можуром 2“, држава је оштећена за око седам милиона евра ПДВ-а (порез на додату вредност)."
+     ]
+    },
+    "Уз пријаву је, каже, приложио 3.063 стране доказа.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта одговара ДПС"
+    },
+    "Демократска партија социјалиста (ДПС), коју је Ђукановић деценијама водио, каже да Копривица случај поново отвара пред изборе, да би скренуо пажњу са сумњи на корупцију у садашњој влади. Наводи и да је премијер Милојко Спајић у фебруару 2025. написао да је уговор пренет у складу са законом.",
+    "Одговор самих пријављених у изворима нисмо нашли."
+   ],
+   "adrese": [
+    [
+     "„Портал Аналитика“",
+     "https://www.portalanalitika.me/clanak/koprivica-podnio-krivicnu-prijavu-sdt-u-za-slucaj-mozura"
+    ],
+    [
+     "„Новости“",
+     "https://www.novosti.rs/crna-gora/vesti/1685440/dokazni-materijal-3-063-stranice-momo-koprivica-zbog-afere-mozura-podneo-krivicnu-prijavu-protiv-djukanovica-kavarica-gvozdenovica"
+    ],
+    [
+     "Танјуг",
+     "https://www.tanjug.rs/region/politika/310401/koprivica-podneo-krivicnu-prijavu-protiv-dukanovica-i-ostalih-u-predmetu-mozura/vest"
+    ],
+    [
+     "„Стандард“",
+     "https://standard.co.me/politika/dps-koprivica-ponovo-iz-naftalina-vadi-mozuru-dok-zbog-sumnji-na-visoku-korupciju-hapse-ministre-njegove-vlade"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Wind_Park_Mozura_Montenegro_horizontal_%2854%29.jpg/960px-Wind_Park_Mozura_Montenegro_horizontal_%2854%29.jpg",
+    "opis": "Ветроелектрана „Можура“",
+    "snimljeno": "26. мај 2021",
+    "autor": "Daniya.Mostovaya",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Wind_Park_Mozura_Montenegro_horizontal_(54).jpg",
+    "arhivska": true
+   },
+   "izvor": "„Портал Аналитика“, „Новости“, Танјуг, „Стандард“",
+   "objavljeno": "17.45"
+  },
+  {
    "id": "prijedor",
    "rubrika": "srpske-zemlje",
    "odeljak": "republika-srpska",
@@ -559,10 +687,24 @@
    "id": "kuba-prekid",
    "rubrika": "svet",
    "naslov": "Куба прекинула дипломатске односе са САД",
-   "podnaslov": "Савет безбедности УН заседа данас у 16 часова. Трамп удар на Хавану зове „првом фазом“.",
+   "podnaslov": "Гутереш, Русија и Кина осудили су удар у Савету безбедности УН. Трамп га зове „првом фазом“.",
    "telo": [
     "Куба је прекинула дипломатске односе са Сједињеним Државама, после јучерашњег америчког удара на луку у Хавани. „У име владе Републике Кубе проглашавам прекид дипломатских односа са владом Сједињених Америчких Држава“, рекао је министар спољних послова Бруно Родригес Парииља. Америчке дипломате добиће рок да напусте земљу, а који, још није речено.",
-    "Савет безбедности УН о нападу расправља данас у 16 часова по нашем времену. Хитну седницу тражила је Куба, а затим и Русија и Кина. Генерални секретар УН Антонио Гутереш осудио је напад као кршење међународног права.",
+    "Савет безбедности УН о нападу расправља од 16 часова по нашем времену, на хитној седници коју су тражиле Куба, Русија и Кина. О гласању или резолуцији засад нема вести.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта је речено у Савету безбедности"
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "Генерални секретар УН Антонио Гутереш: удар крши међународно право, и све стране треба да се уздрже од нових војних потеза.",
+      "Русија: амбасадор Василиј Небензја „категорички осуђује“ напад и тражи да САД укину ембарго Куби.",
+      "Кина: амбасадор Фу Конг подржава сувереност и безбедност Кубе.",
+      "САД: амбасадор Мајк Волц каже да је удар био нужан да би се одбранила земља и отклонила претња."
+     ]
+    },
+    "Британија је такође поручила да не може да подржи удар.",
     {
      "t": "medjunaslov",
      "tekst": "Ко шта тврди"
@@ -591,7 +733,7 @@
      ]
     }
    ],
-   "izvor": "„Политика“, „Независне новине“, 021, Индекс, „Секјурити каунсил рипорт“, „Рио тајмс“",
+   "izvor": "„Политика“, „Независне новине“, 021, Индекс, „Секјурити каунсил рипорт“, „Рио тајмс“, „Данас“, Н1, Јаху",
    "adrese": [
     [
      "„Политика“",
@@ -616,6 +758,18 @@
     [
      "„Рио тајмс“",
      "https://www.riotimesonline.com/trump-calls-cuba-strike-first-phase-threatens-more"
+    ],
+    [
+     "„Данас“",
+     "https://www.danas.rs/svet/savet-bezbednosti-un-o-kubi/"
+    ],
+    [
+     "Н1",
+     "https://n1info.rs/svet/hitna-sednica-saveta-bezbednosti-un-guteres-osudio-americke-napade-na-kubu-rusija-i-kina-uz-havanu"
+    ],
+    [
+     "Јаху",
+     "https://www.yahoo.com/news/articles/un-chief-calls-restraint-security-152649900.html"
     ]
    ],
    "slika": {
@@ -628,7 +782,8 @@
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:US_Embassy_in_Havana,_Cuba.jpg",
     "arhivska": true
    },
-   "objavljeno": "8.05"
+   "objavljeno": "8.05",
+   "izmenjeno": "17.45"
   },
   {
    "id": "kijev-razmena",
@@ -827,6 +982,40 @@
     "arhivska": true
    },
    "objavljeno": "8.05"
+  },
+  {
+   "id": "gemini-kod",
+   "rubrika": "tehnologija",
+   "naslov": "Гугл потврдио: хакер украо код два модела Gemini",
+   "podnaslov": "Компанија каже да нема трага да је дирано у податке корисника.",
+   "telo": [
+    "Непознати нападач украо је код Гуглових модела вештачке интелигенције Gemini 4 Hydrogen и Gemini 4 Carbon. То је објавила матична компанија Alphabet у пријави америчкој Комисији за хартије од вредности.",
+    "Нападач је 24. и 25. децембра ушао у издвојено окружење за тестирање у облаку, преко пропуста повезаног са приступним подацима једног запосленог. Колико је кода однео, Гугл није рекао.",
+    "Гугл тврди да модели нису мењани, да запослени нису учествовали и да нема трага приступа подацима корисника, подацима за обуку ни необјављеним моделима. Приступ је блокиран, а услуге раде нормално.",
+    "Два дана раније безбедносни инцидент пријавила је и француска компанија Mistral. Није познато да ли су случајеви повезани, јавља Ројтерс."
+   ],
+   "adrese": [
+    [
+     "„Блипинг компјутер“",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ],
+    [
+     "„Политика“",
+     "https://www.politika.rs/scc/clanak/815495/haker-ukrao-kod-dva-guglova-modela-vestacke-inteligencije"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Outside_Googleplex_in_Mountain_View%2C_California.jpg/960px-Outside_Googleplex_in_Mountain_View%2C_California.jpg",
+    "opis": "Седиште Гугла у Маунтин Вјуу, у Калифорнији",
+    "snimljeno": "12. август 2017",
+    "autor": "David Nagle",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Outside_Googleplex_in_Mountain_View,_California.jpg",
+    "arhivska": true
+   },
+   "izvor": "„Блипинг компјутер“, „Политика“",
+   "objavljeno": "17.45"
   },
   {
    "id": "lpa",
