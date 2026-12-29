@@ -101,6 +101,10 @@
   "„Стандард“",
   "„Блипинг компјутер“",
   "Јаху",
+  "Бета",
+  "Мондо",
+  "Рамблер",
+  "„Вечер“",
   "РХМЗ",
   "Народна банка Србије"
  ],
@@ -285,6 +289,57 @@
    "objavljeno": "11.45"
   },
   {
+   "id": "putin-cestitka",
+   "rubrika": "srbija",
+   "naslov": "Путин телеграмом честитао Саичићу „убедљиву победу“",
+   "podnaslov": "Честитали су и патријарх московски Кирил и председник Белорусије Александар Лукашенко.",
+   "telo": [
+    "Председник Русије Владимир Путин честитао је Радомиру Саичићу „убедљиву победу“ на председничким изборима, у телеграму послатом дипломатским каналима. То је саопштила Амбасада Русије у Београду.",
+    "Амбасада исход гласања види као „логичан наставак политичких процеса“ у Србији. Каже да нема података о неправилностима које би довеле у питање легитимност избора и да је Москва спремна за даљу сарадњу са Београдом.",
+    "Патријарх Кирил написао је да се нада да ће Саичићев рад допринети јачању братских односа Русије и Србије. Лукашенко очекује даљи развој односа Белорусије и Србије.",
+    {
+     "t": "pasus",
+     "tekst": "По прелиминарним подацима Републичке изборне комисије (РИК), Саичић је у недељу освојио 84,82 одсто гласова. Прве честитке стигле су му већ после избора.",
+     "veze": [
+      [
+       "Прве честитке",
+       "002/cestitke"
+      ]
+     ]
+    }
+   ],
+   "adrese": [
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/politika/6117706/putin-saicic.html"
+    ],
+    [
+     "„Данас“",
+     "https://www.danas.rs/vesti/politika/putin-cestitao-saicicu-pobedu-na-izborima/"
+    ],
+    [
+     "Рамблер",
+     "https://news.rambler.ru/politics/57690055-putin-obratilsya-k-novomu-prezidentu-serbii"
+    ],
+    [
+     "„Вечер“",
+     "https://www.vecer.press/putin-mu-isprati-telegrama-na-saichik-eve-shto-mu-poracha/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Ambasada_Rusije_u_Beogradu.JPG/960px-Ambasada_Rusije_u_Beogradu.JPG",
+    "opis": "Амбасада Русије у Београду",
+    "snimljeno": "фебруар 2012",
+    "autor": "Goldfinger",
+    "licenca": "CC BY-SA 3.0 rs",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/rs/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Ambasada_Rusije_u_Beogradu.JPG",
+    "arhivska": true
+   },
+   "izvor": "РТС, „Данас“, Рамблер, „Вечер“",
+   "objavljeno": "19.45"
+  },
+  {
    "id": "pticji-grip",
    "rubrika": "srbija",
    "odeljak": "centralna-srbija",
@@ -405,6 +460,59 @@
    },
    "izvor": "„Политика“, „Новости“, Телеграф, Б92, „Излаз“",
    "objavljeno": "17.45"
+  },
+  {
+   "id": "balac-pritvor",
+   "rubrika": "srbija",
+   "odeljak": "vojvodina",
+   "naslov": "Тужилаштво тражи притвор за директора новосадског превоза Милана Балаћа",
+   "podnaslov": "Сумња се да су возачи по његовом налогу ишли на политичке скупове уместо на посао. Суд још није одлучио.",
+   "telo": [
+    "Више јавно тужилаштво у Новом Саду предложило је Вишем суду да одреди притвор Милану Балаћу, директору Јавног градског саобраћајног предузећа (ЈГСП) „Нови Сад“. Осумњичен је за продужено кривично дело злоупотребе службеног положаја. Ухапшен је јуче, а данас га је саслушало Посебно одељење за сузбијање корупције.",
+    "Тужилаштво наводи три разлога за притвор: опасност да уништи доказе, да утиче на сведоке и да понови дело.",
+    {
+     "t": "medjunaslov",
+     "tekst": "За шта се сумњичи"
+    },
+    "Од априла 2025. до краја новембра 2026. више возача је, по његовом налогу, изостајало с посла због политичких скупова, а плату су примали као да су радили, сумња тужилаштво. Део замена плаћен је кроз прековремени рад, а евиденција је, како се сумња, накнадно мењана.",
+    "Штета за предузеће процењена је на 2.878.685 динара, а корист возача на 1.482.638 динара.",
+    {
+     "t": "pasus",
+     "tekst": "Шта је Балаћ рекао на саслушању, извори не наводе. Кривица није утврђена. О хапшењу писали смо јуче.",
+     "veze": [
+      [
+       "О хапшењу",
+       "002/jgsp"
+      ]
+     ]
+    }
+   ],
+   "adrese": [
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/hronika/6117732/tuzilastvo-pritvor.html"
+    ],
+    [
+     "021",
+     "https://www.021.rs/novi-sad/vesti/466336/predlozen-pritvor-direktoru-jgsp-novi-sad-milanu-balacu"
+    ],
+    [
+     "„Новости“",
+     "https://www.novosti.rs/hronika/hapsenja-i-istraga/1685492/tuzilastvo-predlozilo-pritvor-milana-balaca-saslusan-direktr-jgsp-novi-sad-osumnjicen-zloupotrebu"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Novi_Sad%2C_Varadinski_most%2C_autobus.jpg/960px-Novi_Sad%2C_Varadinski_most%2C_autobus.jpg",
+    "opis": "Аутобус на Варадинском мосту у Новом Саду",
+    "snimljeno": "18. фебруар 2011",
+    "autor": "Aktron",
+    "licenca": "CC BY 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Novi_Sad,_Varadinski_most,_autobus.jpg",
+    "arhivska": true
+   },
+   "izvor": "РТС, 021, „Новости“",
+   "objavljeno": "19.45"
   },
   {
    "id": "pecinci",
@@ -872,6 +980,68 @@
     "arhivska": true
    },
    "objavljeno": "8.05"
+  },
+  {
+   "id": "savet-guvernera",
+   "rubrika": "ekonomija",
+   "naslov": "Скупштински одбор испитује да ли има разлога за смену Савета гувернера НБС",
+   "podnaslov": "Повод је надзор над Алта банком. Народна банка каже да за смену нема законског основа.",
+   "telo": [
+    "Скупштински Одбор за финансије једногласно је покренуо поступак којим утврђује има ли разлога за разрешење председника и чланова Савета гувернера Народне банке Србије (НБС). Повод је рад Савета у случају Алта банке, којој је НБС крајем октобра одузела дозволу и која је од 3. новембра у стечају.",
+    "Председник Савета Иван Николић и чланови даће писмене одговоре. Ако Одбор нађе разлоге за смену, о њој одлучује Скупштина.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Ко шта тврди"
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "Дејан Шошкић, председник Одбора: постоје озбиљна питања о савесности, стручности и одговорности чланова Савета. Треба утврдити да ли су знали за ванредне контроле банке и шта су предузели.",
+      "НБС: по члану 28 Закона о Народној банци пропусти нису довољни за смену, ако нису довели до знатног одступања од стабилности цена, а Одбор о томе није расправљао. Алта није системски значајна банка, а Савет нема овлашћења у надзору појединачних банака. Њих има Извршни одбор."
+     ]
+    },
+    "НБС упозорава да би смена без законског основа угрозила независност централне банке.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Табаковић као сведок у истрази"
+    },
+    "Гувернер НБС Јоргованка Табаковић и Дарко Стаменковић, директор Сектора за контролу пословања банака, биће испитани као сведоци у истрази о Алта банци. То је за РТС потврдило Јавно тужилаштво за организовани криминал. Они нису осумњичени.",
+    "Табаковић ће, према писању портала Мондо, сведочити 12. јануара. РТС датум не наводи. Истрага се води против Давора Мацуре и других, због сумње на злоупотребу положаја одговорног лица."
+   ],
+   "adrese": [
+    [
+     "Бета",
+     "https://beta.rs/content/258500-odbor-za-finansije-pokrece-postupak-utvrdivanja-postojanja-razloga-za-smenu-saveta-guvernera-nbs"
+    ],
+    [
+     "Б92",
+     "https://www.b92.net/biz/srbija/vesti/297595/jednoglasno-izglasano-pokrenuto-ispitivanje-razloga-za-razresenje-clanova-saveta-guvernera-nbs/vest"
+    ],
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/ekonomija/6117716/nbs-razresenje-clanova-saveta-guvernera-bez-zakonskog-osnova-ugrozilo-bi-nezavisnost-centralne-banke.html"
+    ],
+    [
+     "„Данас“",
+     "https://www.danas.rs/vesti/ekonomija/jtok-jorgovanka-tabakovic-i-darko-stamenkovic-bice-ispitani-kao-svedoci-u-slucaju-alta-banke/"
+    ],
+    [
+     "Мондо",
+     "https://eupravozato.mondo.rs/ekonomija/fiskalna-politika/a23396/ispituje-se-da-li-ima-razloga-za-smenu-jorgovanke-tabakovic-i-drugih-celnika-nbs.html"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Beograd_-_Narodna_banka_Srbije_%2845097879341%29.jpg/960px-Beograd_-_Narodna_banka_Srbije_%2845097879341%29.jpg",
+    "opis": "Зграда Народне банке Србије у Улици краља Петра у Београду",
+    "snimljeno": "9. август 2018",
+    "autor": "Fred Romero",
+    "licenca": "CC BY 2.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/2.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Beograd_-_Narodna_banka_Srbije_(45097879341).jpg",
+    "arhivska": true
+   },
+   "izvor": "Бета, Б92, РТС, „Данас“, Мондо",
+   "objavljeno": "19.45"
   },
   {
    "id": "penzija",
