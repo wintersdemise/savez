@@ -150,6 +150,10 @@
         y -= 1; pasus(`Објављено у ${v.objavljeno}${v.izmenjeno ? `, измењено у ${v.izmenjeno}` : ''}. ${viseIzvora(v.izvor) ? 'Извори' : 'Извор'}: ${v.izvor}`, { v: 7.6, boja: SIVO, posle: 6 });
       });
     }
+    if (b.svetinja) {
+      const s = b.svetinja; rubrika('Светиња дана', 80); pasus(s.naziv, { f: 'naslov', v: 12.6, k: 1.12, posle: 4 }); pasus(s.najava, { f: 'srednje', v: 9.4, k: 1.32, posle: 5 }); s.telo.forEach(deo);
+      y -= 1; pasus(`Објављено у ${s.objavljeno}${s.izmenjeno ? `, измењено у ${s.izmenjeno}` : ''}. ${viseIzvora(s.izvor) ? 'Извори' : 'Извор'}: ${s.izvor}`, { v: 7.6, boja: SIVO, posle: 6 });
+    }
     if (b.uzDan) {
       rubrika('Курсна листа и календар', 90);
       b.uzDan.forEach((d, i) => {

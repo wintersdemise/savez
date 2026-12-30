@@ -137,6 +137,15 @@ main > section.depesa-najava { padding-top: var(--space-2xl); }
 .misao blockquote { margin: var(--space-sm) 0 var(--space-md); font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75rem, 1.8vw + 1rem, 2.625rem); line-height: 1.18; letter-spacing: -0.015em; text-wrap: balance; }
 .misao p { font-size: var(--text-md); line-height: 1.45; }
 .vrh-strane .misao { margin-top: var(--space-xl); padding: 0; border: 0; }
+/* Светиња дана: на насловној у истој мрежи као депеша и Мисао дана */
+.svetinja { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--space-2xl); align-items: center; padding-block: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.svetinja > div { padding-left: var(--space-xl); border-left: var(--rule-hair) solid var(--color-rule); }
+.oznaka-dana { display: flex; gap: var(--space-md); align-items: baseline; font-size: var(--text-md); } .oznaka-dana .tema-dana { margin: 0; } .oznaka-dana time { color: var(--color-muted); }
+.depesa-najava .svetinja h2 { margin: var(--space-sm) 0; font-size: var(--text-section); line-height: 1.08; }
+.svetinja .veza { margin-top: var(--space-sm); }
+.misao-i-svetinja { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-2xl); align-items: start; margin-top: var(--space-xl); } .misao-i-svetinja .misao { margin-top: 0; }
+.svetinja-kratko { padding-left: var(--space-xl); border-left: var(--rule-hair) solid var(--color-rule); } .svetinja-kratko h2 { margin-block: var(--space-sm); font-size: clamp(1.75rem, 1.8vw + 1rem, 2.625rem); line-height: 1.12; } .svetinja-kratko > p:last-child { max-width: 48ch; }
+.sa-slikom .oznaka-dana + h3 { margin-top: var(--space-sm); } .uz-jos { margin-top: var(--space-xl); }
 .depesa-najava + section { padding-top: 0; }
 .depesa-najava + section > .rub:first-of-type { border-top: var(--rule-hair) solid var(--color-rule); padding-top: var(--space-xl); }
 .tema-dana { width: fit-content; margin-bottom: var(--space-sm); color: var(--color-accent); font-weight: 500; box-shadow: 0 2px 0 var(--color-hover); }
@@ -474,6 +483,8 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
   .glavna .slika { order: -1; }
   .prikaz { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); padding-block: var(--space-lg); }
   .misao { padding-left: 0; border-left: 0; }
+  .svetinja, .misao-i-svetinja { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); } .svetinja > div { padding-left: 0; border-left: 0; }
+  .svetinja-kratko { padding: var(--space-lg) 0 0; border-left: 0; border-top: var(--rule-hair) solid var(--color-rule); }
   .tri { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-lg); }
   .tri > article + article::before { display: none; } .tri > article + article { border-top: var(--rule-hair) solid var(--color-rule); padding-top: var(--space-lg); }
   .prvenstva { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-2xl); } .liga + .liga::before, .grupa .liga + .liga::before { display: none; } .liga .stanje { min-height: 0; }
