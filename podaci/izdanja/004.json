@@ -96,6 +96,7 @@
   "„Данас“",
   "Радио КиМ",
   "„Нова економија“",
+  "Нова",
   "РХМЗ",
   "Народна банка Србије"
  ],
@@ -277,6 +278,57 @@
    "objavljeno": "8.05"
   },
   {
+   "id": "lazni-crveni-krst",
+   "rubrika": "srbija",
+   "odeljak": "beograd",
+   "naslov": "Црвени крст упозорава на превару у Баричу: лажни радник тражи 500 евра",
+   "podnaslov": "За узврат обећава 12.000 евра и огрев. Црвени крст помоћ никад не наплаћује.",
+   "telo": [
+    "У Баричу се појавила особа која се лажно представља као радник Црвеног крста Србије, упозорио је данас Црвени крст. Обећава 12.000 евра, огрев и другу помоћ ако јој се пре тога пошаље 500 евра преко „Вестерн униона“, наводно за процену штете на кући.",
+    "Црвени крст поручује да помоћ не наплаћује и да штету на кућама не процењује. То раде комисије Града Београда.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта да урадите"
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "Не шаљите новац.",
+      "Ако вас је неко овако контактирао, сачувајте поруке и број и јавите полицији на 192.",
+      "Ако сте новац већ послали, одмах тражите од „Вестерн униона“ да заустави исплату.",
+      "Упозорите старије комшије и рођаке."
+     ]
+    },
+    "Ко није сигуран да ли га зове прави Црвени крст, може то да провери телефоном, сваког дана од 9 до 17 часова. Број је објављен у саопштењу, које преносе РТС и Нова."
+   ],
+   "adrese": [
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/drustvo/6118559/crveni-krst-upozorava-na-prevaru--lazni-radnik-trazi-500-evra-a-obecava-pomoc-od-12000-evra.html"
+    ],
+    [
+     "Нова",
+     "https://nova.rs/vesti/drustvo/upozorenje-crvenog-krsta-u-baricu-se-pojavila-osoba-koja-nudi-12000-evra-ako-mu-se-prethodno-uplati-500-evra"
+    ],
+    [
+     "„Данас“",
+     "https://www.danas.rs/vesti/drustvo/crveni-krst-upozorenje-prevara-baric-lazno-predstavljanje-pomoc/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Fiat_600L_Crveni_krst_Srbije.jpg/960px-Fiat_600L_Crveni_krst_Srbije.jpg",
+    "opis": "Возило Црвеног крста Србије у Београду",
+    "snimljeno": "25. мај 2020",
+    "autor": "Srđan Popović",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Fiat_600L_Crveni_krst_Srbije.jpg",
+    "arhivska": true
+   },
+   "izvor": "РТС, Нова, „Данас“",
+   "objavljeno": "17.45"
+  },
+  {
    "id": "prevoz-praznici",
    "rubrika": "srbija",
    "odeljak": "beograd",
@@ -399,6 +451,53 @@
    },
    "izvor": "Танјуг, РТС, „24седам“",
    "objavljeno": "11.45"
+  },
+  {
+   "id": "senjak-priznanje",
+   "rubrika": "srbija",
+   "odeljak": "beograd",
+   "naslov": "Случај Сењак: власник ресторана признао прикривање трагова, предложена година затвора",
+   "podnaslov": "Споразум са тужилаштвом још мора да потврди Виши суд у Београду.",
+   "telo": [
+    "Више јавно тужилаштво у Београду закључило је споразум о признању кривице са Н. Л., кога РТС и „Данас“ наводе као власника ресторана „27“ на Сењаку. Признао је да је помагао учиниоцу после убиства Александра Нешовића у том ресторану, у ноћи између 12. и 13. маја ове године.",
+    "По саопштењу тужилаштва, Н. Л. је са још неколико окривљених скупљао чауре, помогао да се тело изнесе из ресторана и чистио трагове крви.",
+    "Предложена је казна од годину дана затвора. У њу би се рачунало време које је провео у притвору и кућном притвору. Споразум је предат Вишем суду, који треба да закаже рочиште и одлучи да ли ће га потврдити.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Докле је стигао поступак"
+    },
+    "Оптужница обухвата шест људи и правноснажна је, јавио је „Телеграф“ 22. децембра. Један се терети за тешко убиство и недозвољено оружје, а петорица, међу њима и Н. Л., за помоћ после дела. Суђење још није почело и кривица осталих оптужених није утврђена."
+   ],
+   "adrese": [
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/hronika/6118193/slucaj-senjak-vlasnik-restorana-priznanje-krivice.html"
+    ],
+    [
+     "021",
+     "https://www.021.rs/info/srbija/466413/jedan-od-optuzenih-u-slucaju-senjak-priznao-krivicno-delo-prikrivao-tragove-ubistva"
+    ],
+    [
+     "„Данас“",
+     "https://www.danas.rs/vesti/drustvo/vlasnik-restorana-27-na-senjaku-sa-vjt-zakljucio-sporazum-o-priznanju-krivicnog-dela/"
+    ],
+    [
+     "„Телеграф“",
+     "https://www.telegraf.rs/vesti/hronika/4456265-pravosnazna-optuznica-za-ubistvo-u-restoranu-27-na-senjaku"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Beograd_-_Cukarica_-_Banovo_Brdo_and_Savski_Venac_-_Senjak_IMG_1746.JPG/960px-Beograd_-_Cukarica_-_Banovo_Brdo_and_Savski_Venac_-_Senjak_IMG_1746.JPG",
+    "opis": "Београд из ваздуха: напред Баново брдо, а иза Хиподрома Сењак",
+    "snimljeno": "22. април 2015",
+    "autor": "Bjoertvedt",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Beograd_-_Cukarica_-_Banovo_Brdo_and_Savski_Venac_-_Senjak_IMG_1746.JPG",
+    "arhivska": true
+   },
+   "izvor": "РТС, 021, „Данас“, „Телеграф“",
+   "objavljeno": "17.45"
   },
   {
    "id": "becej-ostavka",
