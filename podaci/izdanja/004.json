@@ -91,6 +91,9 @@
   "Норвешки метеоролошки институт",
   "„Телеграф“",
   "„Мој Београд“",
+  "Танјуг",
+  "„24седам“",
+  "„Данас“",
   "РХМЗ",
   "Народна банка Србије"
  ],
@@ -100,7 +103,7 @@
    "rubrika": "srbija",
    "odeljak": "beograd",
    "naslov": "Комисија Врховног тужилаштва: у Вишем тужилаштву у Београду погодовано појединим окривљенима",
-   "podnaslov": "Прегледано девет предмета. Стефановић и Марковић нису се огласили о новом извештају.",
+   "podnaslov": "Прегледано девет предмета. Више тужилаштво одбацило извештај и тврди да служи за обрачун.",
    "telo": [
     "Комисија Врховног јавног тужилаштва објавила је синоћ други извештај о раду Вишег јавног тужилаштва у Београду. Прегледала је девет предмета и тврди да је уочила „системске обрасце који имају одлике дисциплинских прекршаја“ и основе сумње да су учињена кривична дела.",
     "Неправилности у више предмета имале су, по њеној оцени, исту последицу: погодовање појединим окривљенима. То је налаз Комисије, а не пресуда.",
@@ -121,10 +124,18 @@
      "t": "medjunaslov",
      "tekst": "Шта каже друга страна"
     },
-    "Главни тужилац Ненад Стефановић и Марковић до јутрос се, колико смо нашли, нису огласили о новом извештају. На први, из новембра, Више јавно тужилаштво одговорило је да „обилује паушалним и субјективним оценама“.",
+    "Више јавно тужилаштво у Београду данас је у потпуности одбацило извештај. Тврди да је рад Комисије „искоришћен као средство за обрачун“ врховног јавног тужиоца са главним тужиоцем Ненадом Стефановићем и појединим тужиоцима.",
+    {
+     "t": "lista",
+     "stavke": [
+      "Извештај је, каже Више тужилаштво, „контаминиран“: пун паушалних и малициозних оцена, а циља и на судије Вишег суда.",
+      "Замера и што извештај није потписан и што је објављен пре него што им је достављен. По Закону о јавном тужилаштву, подсећа, за одговор имају 15 дана.",
+      "О самим предметима изјасниће се касније, кад проуче извештај."
+     ]
+    },
     "Стефановић је у понедељак рекао да може да буде разрешен „само незаконито“. Од Тужилаштва за организовани криминал тражи да према врховном јавном тужиоцу Загорки Доловац поступа једнако као према тужиоцима Вишег тужилаштва."
    ],
-   "izvor": "РТС, РТВ, „Курир“, Б92, „Политика“",
+   "izvor": "РТС, РТВ, „Курир“, Б92, „Данас“",
    "adrese": [
     [
      "РТС",
@@ -143,8 +154,8 @@
      "https://www.b92.net/info/politika/297514/stefanovic-ocekujem-jednako-postupanje-jtok-a-prema-dolovac-kao-prema-tuziocima-vjt/vest"
     ],
     [
-     "„Политика“",
-     "https://www.politika.rs/scc/clanak/803267/vjt-odgovorilo-vrhovnom-tuzilastvu-izvestaj-komisije-pravno-neutemeljen-tuziocima-ugrozena-samostalnost"
+     "„Данас“",
+     "https://www.danas.rs/vesti/drustvo/vjt-odbacilo-navode-iz-drugog-izvestaja-komisije-vrhovnog-javnog-tuzilastva/"
     ]
    ],
    "slika": {
@@ -157,7 +168,8 @@
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Palata_pravde_Beograd.jpg",
     "arhivska": true
    },
-   "objavljeno": "8.05"
+   "objavljeno": "8.05",
+   "izmenjeno": "11.45"
   },
   {
    "id": "vjt-plan",
@@ -343,6 +355,50 @@
    "objavljeno": "9.45"
   },
   {
+   "id": "toplovod",
+   "rubrika": "srbija",
+   "odeljak": "beograd",
+   "naslov": "Кварови на топловоду: без грејања део Новог Београда и део Звездаре",
+   "podnaslov": "Екипе су на терену, рок поправке није објављен.",
+   "telo": [
+    "Због два квара на топловоду део Београда је од јутрос без грејања, јављају Београдске електране.",
+    {
+     "t": "lista",
+     "stavke": [
+      "Нови Београд, квар у Гандијевој улици: без грејања су цео Блок 64, већи део Блока 63 и делови блокова 61 и 62.",
+      "Звездара, квар у Једренској улици: без грејања је део корисника између Булевара краља Александра и улица Тршћанске, Ђуке Динић и Вељка Дугошевића."
+     ]
+    },
+    "Екипе раде на поправци. Кад ће грејање бити враћено, Електране нису рекле."
+   ],
+   "adrese": [
+    [
+     "Танјуг",
+     "https://www.tanjug.rs/beograd/vesti/310598/zbog-kvara-na-toplovodu-deo-novog-beograda-bez-grejanja/vest"
+    ],
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/drustvo/6117950/zbog-kvara-na-toplovodu-deo-novog-beograda-bez-grejanja.html"
+    ],
+    [
+     "„24седам“",
+     "https://24sedam.rs/beograd/vesti/497948/delovi-beograda-bez-grejanja-zbog-kvarova-na-toplovodu/vest"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Blok_61%2C_New_Belgrade_21.jpg/960px-Blok_61%2C_New_Belgrade_21.jpg",
+    "opis": "Блокови 61 и 62 на Новом Београду",
+    "snimljeno": "23. октобар 2020",
+    "autor": "Lessormore",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Blok_61,_New_Belgrade_21.jpg",
+    "arhivska": true
+   },
+   "izvor": "Танјуг, РТС, „24седам“",
+   "objavljeno": "11.45"
+  },
+  {
    "id": "balac-30",
    "rubrika": "srbija",
    "odeljak": "vojvodina",
@@ -416,6 +472,44 @@
     "arhivska": true
    },
    "objavljeno": "8.05"
+  },
+  {
+   "id": "smederevo-nesreca",
+   "rubrika": "srbija",
+   "odeljak": "centralna-srbija",
+   "naslov": "Код Смедерева погинула два мушкарца, возач задржан",
+   "podnaslov": "Сумња се да је возио под дејством алкохола.",
+   "telo": [
+    "Два мушкарца, од 37 и 40 година, погинула су кад је аутомобил слетео с пута на обилазници око Смедерева, код Ковинског моста. Седели су на задњем седишту. Несрећа се догодила у ноћи између понедељка и уторка, јавља Танјуг, позивајући се на смедеревску полицију.",
+    "Трећи путник са задњег седишта тешко је повређен, а возач и сувозач лакше.",
+    "Полиција је задржала тридесетосмогодишњег возача. Сумња се да је возио под дејством алкохола и да је учинио тешко дело против безбедности јавног саобраћаја."
+   ],
+   "adrese": [
+    [
+     "Танјуг",
+     "https://www.tanjug.rs/srbija/hronika/310589/vozac-uhapsen-zbog-izazivanja-saobracajne-nesrece-kod-smedereva-dve-osobe-poginule/vest"
+    ],
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/hronika/6117898/saobracajna-nesreca-kod-smedereva--dve-osobe-poginule-tri-povredjene.html"
+    ],
+    [
+     "„Глас Српске“",
+     "https://www.glassrpske.com/cir/hronika/hronika_vijesti/uhapsen-vozac-nakon-nesrece-kod-smedereva-u-kojoj-su-poginula-dva-muskarca/669141"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Kovin%2C_Serbia_-_panoramio.jpg/960px-Kovin%2C_Serbia_-_panoramio.jpg",
+    "opis": "Ковински мост на Дунаву, код Смедерева",
+    "snimljeno": "2007",
+    "autor": "nenadtasictasa",
+    "licenca": "CC BY 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Kovin,_Serbia_-_panoramio.jpg",
+    "arhivska": true
+   },
+   "izvor": "Танјуг, РТС, „Глас Српске“",
+   "objavljeno": "11.45"
   },
   {
    "id": "zvecan-izlozba",
@@ -752,6 +846,52 @@
     "arhivska": true
    },
    "objavljeno": "8.05"
+  },
+  {
+   "id": "grejanje-cene",
+   "rubrika": "ekonomija",
+   "naslov": "Грејање скупље од 1. јануара у Новом Саду и Ужицу, у Београду од фебруара",
+   "podnaslov": "Нове цене тражило је 15 топлана, шест захтева је одобрено. Проценат по градовима није наведен.",
+   "telo": [
+    "Нове цене грејања у Новом Саду и Ужицу важе од 1. јануара, а у Београду се планирају од 1. фебруара, рекао је за РТС Душан Мацура, председник Управног одбора удружења „Топлане Србије“. Захтев Ниша још чека одобрење.",
+    "Нове цене тражило је 15 топлана. Шест захтева је одобрено, а девет је у поступку. Колико ће грејање поскупети у сваком граду, Мацура није рекао.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Зашто поскупљује"
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "Гас који топлане купују поскупео је од септембра до краја новембра са 42 на 57 евра по мегават-сату.",
+      "Струја за топлане поскупела је са 107 на 165 евра по мегават-сату.",
+      "Енергија чини око 65 одсто трошкова топлана. Кад би она поскупела 40 одсто, грејање би морало да поскупи око 26 одсто, а то грађани, каже Мацура, не би могли да издрже."
+     ]
+    },
+    "Удружење тражи да држава помогне, као што су учиниле неке земље ЕУ. Топлане само „Србијагасу“ дугују више од 14 милијарди динара. Прекида у снабдевању гасом, каже Мацура, засад не би требало да буде.",
+    "Нове цене усвајају градови и општине, а почињу да важе тек месец дана касније."
+   ],
+   "adrese": [
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/ekonomija/6117821/cena-grejanja-toplane.html"
+    ],
+    [
+     "Б92",
+     "https://www.b92.net/biz/srbija/vesti/297827/cekaju-nas-veci-troskovi-kome-ce-grejanje-biti-skuplje-od-januara-a-kome-od-februara/vest"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Novo_Beograd_Heating_Plant_-_ada_ciganlija_sava_IMG_1775.jpg/960px-Novo_Beograd_Heating_Plant_-_ada_ciganlija_sava_IMG_1775.jpg",
+    "opis": "Топлана „Нови Београд“ на Сави",
+    "snimljeno": "12. мај 2015",
+    "autor": "Bjoertvedt",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Novo_Beograd_Heating_Plant_-_ada_ciganlija_sava_IMG_1775.jpg",
+    "arhivska": true
+   },
+   "izvor": "РТС, Б92",
+   "objavljeno": "11.45"
   },
   {
    "id": "f16",
