@@ -94,6 +94,8 @@
   "Танјуг",
   "„24седам“",
   "„Данас“",
+  "Радио КиМ",
+  "„Нова економија“",
   "РХМЗ",
   "Народна банка Србије"
  ],
@@ -512,6 +514,62 @@
    "objavljeno": "11.45"
   },
   {
+   "id": "zubin-potok-stanica",
+   "rubrika": "srbija",
+   "odeljak": "kim",
+   "naslov": "Курти отворио зграду такозване косовске полиције у Зубином Потоку, преко пута српске школе",
+   "podnaslov": "Канцеларија за Косово и Метохију: то је наставак противправне милитаризације севера.",
+   "telo": [
+    "Премијер привремених приштинских институција Аљбин Курти отворио је јутрос у Зубином Потоку нову зграду такозване косовске полиције. Са њим су били такозвани министар унутрашњих послова Џељаљ Свечља и директор те полиције Фехми Хоти.",
+    "Зграда је преко пута Основне школе „Јован Цвијић“. У њој су две станице, а коштале су укупно око 1,13 милиона евра:",
+    {
+     "t": "lista",
+     "stavke": [
+      "Полицијска станица Зубин Поток: 800 квадратних метара, око 713.000 евра.",
+      "Станица граничне полиције: 340 квадратних метара, око 416.000 евра."
+     ]
+    },
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта каже која страна"
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "Курти: у згради ће радити око 100 полицајаца из свих заједница. Пре три године полиција је била у приватној кући са четири просторије.",
+      "Канцеларија за Косово и Метохију: „Куртијеве моноетничке полицијске снаге“ немају шта да траже на северу. Станица поред школе уноси страх међу Србе и крши тачку 9 Бриселског споразума, која говори о саставу полиције на северу."
+     ]
+    },
+    "Канцеларија најављује да ће обавестити представнике међународне заједнице и тражити хитну реакцију. На питање портала „Косово онлајн“ да ли је на отварање позван председник општине Зубин Поток Милош Перовић одговор није стигао."
+   ],
+   "adrese": [
+    [
+     "Радио КиМ",
+     "https://radiokim.net/vesti/politika/276640-kurti-otvorio-policijsku-stanicu-u-zubinom-potoku/"
+    ],
+    [
+     "КоССев",
+     "https://kossev.info/kurti-sveclja-i-hoti-otvorili-novu-zgradu-kp-u-zubinom-potoku-dve-policijske-stanice-za-oko-100-policajaca/"
+    ],
+    [
+     "Косово онлајн",
+     "https://www.kosovo-online.com/vesti/politika/kancelarija-za-kim-kurtijeve-monoetnicke-policijske-snage-nemaju-sta-da-traze-na"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pristina_police_vehicle_-_04.jpg/960px-Pristina_police_vehicle_-_04.jpg",
+    "opis": "Возило такозване косовске полиције у Приштини",
+    "snimljeno": "25. фебруар 2013",
+    "autor": "Andy Mabbett",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Pristina_police_vehicle_-_04.jpg",
+    "arhivska": true
+   },
+   "izvor": "Радио КиМ, КоССев, Косово онлајн",
+   "objavljeno": "13.50"
+  },
+  {
    "id": "zvecan-izlozba",
    "rubrika": "srbija",
    "odeljak": "kim",
@@ -848,6 +906,61 @@
     "arhivska": true
    },
    "objavljeno": "8.05"
+  },
+  {
+   "id": "nbs-2026",
+   "rubrika": "ekonomija",
+   "naslov": "Народна банка: девизне резерве мање за 2,4 милијарде евра, злата рекордних 55,8 тона",
+   "podnaslov": "Подаци су из прегледа 2026. године који је објавила сама Народна банка.",
+   "telo": [
+    "Девизне резерве Србије смањене су током 2026. за 2,4 милијарде евра и сада износе 26,6 милијарди, објавила је Народна банка Србије (НБС). Највећи део пада дошао је од њених интервенција на девизном тржишту. Део је надокнађен продајом државних хартија од вредности.",
+    {
+     "t": "lista",
+     "stavke": [
+      "Злато: купљено је 3,3 тоне из домаће производње, па га сада има 55,8 тона.",
+      "Динар: према евру је ослабио 0,1 одсто.",
+      "Динарска штедња: порасла је за 17,6 милијарди, на око 224 милијарде динара.",
+      "Девизна штедња: порасла је за 1,7 милијарди, на 17,5 милијарди евра."
+     ]
+    },
+    "НБС тврди и да је инфлација била релативно стабилна, али извештаји о саопштењу не наводе колика је. Банкарски сектор је, каже, остао стабилан и после одузимања дозволе Алта банци.",
+    {
+     "t": "pasus",
+     "tekst": "„Нова економија“ примећује да саопштење не говори о разлозима за гашење Алта банке, због које се, како пише, истрага води и у самој Народној банци. Рад Савета гувернера испитује и скупштински Одбор за финансије.",
+     "veze": [
+      [
+       "испитује и скупштински Одбор",
+       "003/savet-guvernera"
+      ]
+     ]
+    }
+   ],
+   "adrese": [
+    [
+     "Б92",
+     "https://www.b92.net/biz/srbija/vesti/297938/rezultati-rada-nbs-2026-ocuvana-stabilnost-u-uslovima-medjunarodnih-i-domacih-izazova/vest"
+    ],
+    [
+     "„Нова економија“",
+     "https://novaekonomija.rs/vesti-iz-zemlje/narodna-banka-o-svom-radu-u-2026-godini-ocuvali-smo-stabilnost-uprkos-izazovnim-okolnostima"
+    ],
+    [
+     "„24седам“",
+     "https://24sedam.rs/biznis/finansije/497950/nbs-objavila-rezultate-za-2026-rekordne-zlatne-rezerve/vest"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/National_Bank_of_Serbia_Belgrade.jpg/960px-National_Bank_of_Serbia_Belgrade.jpg",
+    "opis": "Зграда Народне банке Србије на Славији у Београду",
+    "snimljeno": "9. новембар 2023",
+    "autor": "kallerna",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:National_Bank_of_Serbia_Belgrade.jpg",
+    "arhivska": true
+   },
+   "izvor": "Б92, „Нова економија“, „24седам“",
+   "objavljeno": "13.50"
   },
   {
    "id": "grejanje-cene",
