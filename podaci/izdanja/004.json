@@ -1,0 +1,2156 @@
+{
+ "broj": 4,
+ "datum": "2026-12-30",
+ "mesto": "Београд и Косовска Митровица",
+ "naslovna": {
+  "glavna": "vjt-izvestaj",
+  "istaknute": [
+   "kuba-un",
+   "finansiranje",
+   "ekspo"
+  ]
+ },
+ "misao": {
+  "citat": "Правда подиже народ, а гријех је срамота народима.",
+  "autor": "Цар Соломон",
+  "delo": "Приче Соломунове",
+  "mesto": "14, 34",
+  "prevod": "Ђура Даничић"
+ },
+ "kurs": {
+  "broj": 250,
+  "od": "2026-12-30",
+  "valute": {
+   "EUR": [
+    1,
+    117.4581
+   ],
+   "USD": [
+    1,
+    110.5072
+   ],
+   "CHF": [
+    1,
+    127.4225
+   ],
+   "GBP": [
+    1,
+    140.6852
+   ],
+   "BAM": [
+    1,
+    60.0554
+   ],
+   "RUB": [
+    1,
+    1.3387
+   ],
+   "CNY": [
+    1,
+    16.5861
+   ],
+   "JPY": [
+    100,
+    68.001
+   ]
+  },
+  "izvor": "Народна банка Србије"
+ },
+ "izvori": [
+  "РТС",
+  "РТВ",
+  "„Курир“",
+  "Б92",
+  "„Политика“",
+  "021",
+  "„Инсајдер“",
+  "„Време“",
+  "КоССев",
+  "Спутњик",
+  "„Албеу“",
+  "АТВ",
+  "„Глас Српске“",
+  "Портал Аналитика",
+  "Мондо",
+  "Косово онлајн",
+  "„Главное ин Украјина“",
+  "„Кијев индипендент“",
+  "Еј-Би-Си",
+  "Влада Србије",
+  "КВОА",
+  "„Аутлук Индија“",
+  "„Кајсин“",
+  "„Њуз минималист“",
+  "„Спортспорт“",
+  "Фиде",
+  "„Твистед воксел“",
+  "„Шифтдилит“",
+  "„Мантан веб“",
+  "„Аниме корнер“",
+  "„Аниме њуз нетворк“",
+  "Норвешки метеоролошки институт",
+  "РХМЗ",
+  "Народна банка Србије"
+ ],
+ "vesti": [
+  {
+   "id": "vjt-izvestaj",
+   "rubrika": "srbija",
+   "odeljak": "beograd",
+   "naslov": "Комисија Врховног тужилаштва: у Вишем тужилаштву у Београду погодовано појединим окривљенима",
+   "podnaslov": "Прегледано девет предмета. Стефановић и Марковић нису се огласили о новом извештају.",
+   "telo": [
+    "Комисија Врховног јавног тужилаштва објавила је синоћ други извештај о раду Вишег јавног тужилаштва у Београду. Прегледала је девет предмета и тврди да је уочила „системске обрасце који имају одлике дисциплинских прекршаја“ и основе сумње да су учињена кривична дела.",
+    "Неправилности у више предмета имале су, по њеној оцени, исту последицу: погодовање појединим окривљенима. То је налаз Комисије, а не пресуда.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта Комисија наводи"
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "Први заменик главног тужиоца Миодраг Марковић преузимао је предмете других тужилаца, а да за то нису јасно забележени законски разлози.",
+      "Споразуми о признању кривице често су долазили после таквих преузимања или одустанка од гоњења.",
+      "Кривично гоњење било је селективно, а поједини предмети вођени су без јасног основа за надлежност."
+     ]
+    },
+    "Комисија издваја предмет о несрећи у Термоелектрани „Никола Тесла Б“ из 2021, у којој је један радник погинуо, а двојица су тешко повређена. Предлаже да га преузме Јавно тужилаштво за организовани криминал, да би проверило да ли је било злоупотребе службеног положаја. Исто тражи за још два предмета у којима је поступао Марковић.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта каже друга страна"
+    },
+    "Главни тужилац Ненад Стефановић и Марковић до јутрос се, колико смо нашли, нису огласили о новом извештају. На први, из новембра, Више јавно тужилаштво одговорило је да „обилује паушалним и субјективним оценама“.",
+    "Стефановић је у понедељак рекао да може да буде разрешен „само незаконито“. Од Тужилаштва за организовани криминал тражи да према врховном јавном тужиоцу Загорки Доловац поступа једнако као према тужиоцима Вишег тужилаштва."
+   ],
+   "izvor": "РТС, РТВ, „Курир“, Б92, „Политика“",
+   "adrese": [
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/hronika/6117744/komisija-izvestaj-vjt-nenad-stefanovic.html"
+    ],
+    [
+     "РТВ",
+     "https://www.rtv.rs/sr_ci/hronika/komisija-vrhovnog-javnog-tuzilastva-utvrdjen-niz-nepravilnosti-u-radu-viseg-javnog-tuzilasva-u-beogradu_1770518.html"
+    ],
+    [
+     "„Курир“",
+     "https://www.kurir.rs/vesti/politika/10206370/komisija-vrhovnog-javnog-tuzilastva-postoje-osnovi-sumnje-da-su-u-postupanju-stefanovica-ucinjena-k"
+    ],
+    [
+     "Б92",
+     "https://www.b92.net/info/politika/297514/stefanovic-ocekujem-jednako-postupanje-jtok-a-prema-dolovac-kao-prema-tuziocima-vjt/vest"
+    ],
+    [
+     "„Политика“",
+     "https://www.politika.rs/scc/clanak/803267/vjt-odgovorilo-vrhovnom-tuzilastvu-izvestaj-komisije-pravno-neutemeljen-tuziocima-ugrozena-samostalnost"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Palata_pravde_Beograd.jpg/960px-Palata_pravde_Beograd.jpg",
+    "opis": "Палата правде у Београду",
+    "snimljeno": "22. март 2026",
+    "autor": "Pisanija",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Palata_pravde_Beograd.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "vjt-plan",
+   "rubrika": "srbija",
+   "odeljak": "centralna-srbija",
+   "kraj": [
+    "vojvodina"
+   ],
+   "naslov": "Комисија Врховног тужилаштва иде у Ниш, Нови Сад и Крагујевац",
+   "najava": "Преглед почиње 15. јануара у Нишу, а у фебруару се наставља у Новом Саду и Крагујевцу.",
+   "telo": [
+    "Комисија Врховног јавног тужилаштва прегледаће од 15. до 31. јануара предмете у тужилаштвима у Нишу, а у фебруару у Новом Саду и Крагујевцу.",
+    "После тога на реду су остала виша и основна тужилаштва, Јавно тужилаштво за организовани криминал и Јавно тужилаштво за ратне злочине. Комисија ће разматрати и притужбе грађана на појединачне предмете.",
+    {
+     "t": "pasus",
+     "tekst": "Комисија је основана 27. октобра. До сада је објавила два извештаја о Вишем јавном тужилаштву у Београду, други синоћ.",
+     "veze": [
+      [
+       "други синоћ",
+       "004/vjt-izvestaj"
+      ]
+     ]
+    }
+   ],
+   "izvor": "021, „Инсајдер“",
+   "adrese": [
+    [
+     "021",
+     "https://www.021.rs/novi-sad/vesti/466341/komisija-vrhovnog-javnog-tuzilastva-proveravace-rad-tuzilastava-u-novom-sadu-nisu-i-kragujevcu"
+    ],
+    [
+     "„Инсајдер“",
+     "https://insajder.net/drustvo/komisija-vrhovnog-javnog-tuzilastva-najavila-uvid-u-predmete-tuzilastava-u-nisu-novom-sadu-i-kragujevcu"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Palata_pravde_Nis.jpg/960px-Palata_pravde_Nis.jpg",
+    "opis": "Палата правде у Нишу",
+    "snimljeno": "датум није наведен",
+    "autor": "Bojan Lazarevic",
+    "licenca": "CC BY 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Palata_pravde_Nis.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "ekspo",
+   "rubrika": "srbija",
+   "odeljak": "beograd",
+   "naslov": "Експо: потрошено 1,37 милијарди евра, одлуке још нема",
+   "podnaslov": "Ако се откаже, обештећење земљама учесницама процењено је на око 90,8 милиона.",
+   "telo": [
+    "За пројекте повезане са изложбом Експо 2027 у Сурчину до сада је потрошено 1,37 милијарди евра, а треба још око 330 милиона, рекао је државни секретар у Министарству финансија Саша Стевановић пред пет скупштинских одбора. Одлука да ли ће се изложба одржати није донета.",
+    {
+     "t": "tabela",
+     "redovi": [
+      [
+       "Потрошено до сада",
+       "1,37 милијарди евра"
+      ],
+      [
+       "Још до краја",
+       "око 330,5 милиона евра"
+      ],
+      [
+       "Процена обештећења учесницима ако се откаже",
+       "око 90,8 милиона евра"
+      ],
+      [
+       "Отварање и затварање, уговор",
+       "19,8 милиона евра"
+      ]
+     ],
+     "izvor": "Извор: техничка Влада, пред одборима, преко „Времена“."
+    },
+    "Комесар Експа Јагода Лазаревић каже да би обештећење могло да буде и веће. Предаја објеката, прво обећана за 15. октобар, још није завршена.",
+    "Душан Боровчанин, саветник директора Експа, каже за РТС да изложбу треба одржати, „али не по сваку цену“, и подржава додатну независну проверу безбедности објеката. Горан Петковић, професор Економског факултета, све је ближи ставу да је можда не треба одржати, јер нема поверења у оне који воде пројекат.",
+    "Отварање је предвиђено за мање од пет месеци."
+   ],
+   "izvor": "„Време“, РТС",
+   "adrese": [
+    [
+     "„Време“",
+     "https://vreme.com/ekonomija/ekspo-2027-potroseno-137-milijardi-evra/"
+    ],
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/politika/6117715/odrzati-ili-otkazati-ekspo--trka-sa-vremenom-milijarde-u-igri-a-poverenje-poljuljano.html"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D0%A1%D1%83%D1%80%D1%87%D0%B8%D0%BD_-_%D0%92%D0%BE%D1%98%D0%B2%D0%BE%D1%92%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D1%83%D0%BB%D0%B8%D1%86%D0%B0.jpg/960px-%D0%A1%D1%83%D1%80%D1%87%D0%B8%D0%BD_-_%D0%92%D0%BE%D1%98%D0%B2%D0%BE%D1%92%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D1%83%D0%BB%D0%B8%D1%86%D0%B0.jpg",
+    "opis": "Војвођанска улица у Сурчину",
+    "snimljeno": "10. август 2010",
+    "autor": "Тајга",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%83%D1%80%D1%87%D0%B8%D0%BD_-_%D0%92%D0%BE%D1%98%D0%B2%D0%BE%D1%92%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D1%83%D0%BB%D0%B8%D1%86%D0%B0.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "balac-30",
+   "rubrika": "srbija",
+   "odeljak": "vojvodina",
+   "naslov": "Директору новосадског превоза притвор до 30 дана",
+   "najava": "Суд наводи да би могао да утиче на сведоке. На одлуку може да се уложи жалба.",
+   "telo": [
+    "Виши суд у Новом Саду одредио је синоћ притвор до 30 дана Милану Балаћу, директору Јавног градског саобраћајног предузећа „Нови Сад“. Као разлоге наводи могућност да утиче на сведоке и да понови дело.",
+    {
+     "t": "pasus",
+     "tekst": "На одлуку може да се уложи жалба. Балаћ је ухапшен у истрази о којој смо писали јуче. Изјава његове одбране није објављена.",
+     "veze": [
+      [
+       "писали јуче",
+       "003/balac-pritvor"
+      ]
+     ]
+    }
+   ],
+   "izvor": "РТС, „Инсајдер“",
+   "adrese": [
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/hronika/6117732/tuzilastvo-pritvor.html"
+    ],
+    [
+     "„Инсајдер“",
+     "https://insajder.net/prenosimo/visi-sud-u-novom-sadu-odredio-pritvor-do-30-dana-direktoru-jgsp-novi-sad-milanu-balacu"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Novi_Sad_sa_Petrovaradinske_tvrdave.JPG/960px-Novi_Sad_sa_Petrovaradinske_tvrdave.JPG",
+    "opis": "Нови Сад са Петроварадинске тврђаве",
+    "snimljeno": "25. април 2007",
+    "autor": "Matjaž Zaplotnik",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Novi_Sad_sa_Petrovaradinske_tvrdave.JPG",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "melenci",
+   "rubrika": "srbija",
+   "odeljak": "vojvodina",
+   "naslov": "Меленци: камион усмртио осмогодишње дете на бициклу",
+   "najava": "Возач је ухапшен и задржан до 48 сати.",
+   "telo": [
+    "Осмогодишње дете погинуло је јуче око 13.30 у Меленцима код Зрењанина, кад је камион налетео на бицикл на углу улица Српских владара и Браће Барнић.",
+    "Полиција је ухапсила педесетшестогодишњег Т. Н. из Малог Иђоша, за кога се сумња да је возио камион. Задржан је до 48 сати и биће приведен Основном јавном тужилаштву у Зрењанину."
+   ],
+   "izvor": "РТС, „Политика“",
+   "adrese": [
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/hronika/6117566/kamion-usmrtio-osmogodisnje-dete-u-melencima-uhapsen-vozac.html"
+    ],
+    [
+     "„Политика“",
+     "https://www.politika.rs/scc/clanak/815533/kamion-usmrtio-dete-u-melencima-policija-uhapsila-vozaca"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Melenci-center.jpg/960px-Melenci-center.jpg",
+    "opis": "Центар Меленаца",
+    "snimljeno": "20. мај 2013",
+    "autor": "Stebunik",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Melenci-center.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "zvecan-izlozba",
+   "rubrika": "srbija",
+   "odeljak": "kim",
+   "naslov": "Звечан: деца данас продају своје слике за помоћ Баричу",
+   "najava": "Продајна изложба „Деца деци за Барич“ почиње у 16.30 у Дому културе „Трепча“.",
+   "telo": [
+    "Полазници Ликовне школе „Сунце“ отварају данас у 16.30 продајну изложбу „Деца деци за Барич“ у галерији Дома културе „Трепча“ у Звечану. Сав новац од продатих радова иде страдалима у експлозији у фабрици „Прва искра“.",
+    "Изложба се одржава под слоганом „Пријатељство кроз уметност“.",
+    "И РТС је синоћ скупљао помоћ за Барич, у двочасовном телетону са више од 120 глумаца, музичара, писаца и спортиста. Колико је прикупљено, јутрос још није објављено."
+   ],
+   "izvor": "КоССев (Kossovo Synergy Sever), српски портал из Косовске Митровице, РТС",
+   "adrese": [
+    [
+     "КоССев (Kossovo Synergy Sever), српски портал из Косовске Митровице",
+     "https://kossev.info/deca-deci-za-baric-danas-humanitarna-izlozba-u-zvecanu/"
+    ],
+    [
+     "РТС",
+     "https://www.rts.rs/magazin/film-i-tv/6117696/teleton-za-baric.html"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Zvecan_2010.jpg/960px-Zvecan_2010.jpg",
+    "opis": "Звечан и средњовековна тврђава изнад њега",
+    "snimljeno": "6. јул 2010",
+    "autor": "Andrija.b",
+    "licenca": "CC BY 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Zvecan_2010.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "kim-ugovori",
+   "rubrika": "srbija",
+   "odeljak": "kim",
+   "naslov": "Димовић: Србима на Косову и Метохији истичу уговори; Канцеларија: продужени су",
+   "najava": "Посланик тражи писмено објашњење, а Канцеларија одговара да застоја нема.",
+   "telo": [
+    "Посланик Студентске листе Феђа Димовић, члан скупштинског Одбора за Косово и Метохију, тражи од Канцеларије за Косово и Метохију да писмено објасни шта је са уговорима о раду који истичу сутра. Каже да су му се јавили људи којима уговори нису продужени.",
+    "Канцеларија одговара да застоја нема, да се ангажовање наставља аутоматски и да хиљаде радних места нису угрожене.",
+    "Влада Србије дала је 25. децембра сагласност да се продуже уговори који истичу 31. децембра. Димовић тврди да за установе у покрајини ту сагласност даје непосредно Канцеларија и тражи списак свих запослених на које се то односи."
+   ],
+   "izvor": "РТС, Спутњик",
+   "adrese": [
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/politika/6117647/dimovic-trazi-odgovor-o-ugovorima-o-radu-na-kim-kancelarija-nema-zastoja.html"
+    ],
+    [
+     "Спутњик",
+     "https://sputnikportal.rs/20261229/dimovic-kancelarija-za-kim-da-se-izjasni-u-vezi-sa-radnim-angazovanjem-srba-na-kosovu-i-metohiji-1207322070.html"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Kosovska_Mitrovica_07.jpg/960px-Kosovska_Mitrovica_07.jpg",
+    "opis": "Поглед на Косовску Митровицу",
+    "snimljeno": "25. децембар 2023",
+    "autor": "Geograf208",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Kosovska_Mitrovica_07.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "savet-pristina",
+   "rubrika": "srbija",
+   "odeljak": "kim",
+   "naslov": "Такозвани Уставни суд у Приштини зауставио закон о Савету безбедности",
+   "najava": "Спорно је да ли је закон уопште добио довољно гласова.",
+   "telo": [
+    "Такозвани Уставни суд у Приштини једногласно је до 5. марта 2027. обуставио примену закона о такозваном Савету безбедности. Закон је ступио на снагу пре пет дана.",
+    "Оспорило га је 14 посланика ПДК, странке коју је основао Хашим Тачи, у привременој приштинској скупштини. Тврде да је један глас урачунат тек после гласања: 3. децембра је забележено 60 гласова, а за обарање вета Вјосе Османи био је потребан 61.",
+    "Суд каже да обустава не говори ништа о томе каква ће бити коначна одлука. Рок за документа и примедбе је 15. јануар."
+   ],
+   "izvor": "КоССев, „Албеу“",
+   "adrese": [
+    [
+     "КоССев",
+     "https://kossev.info/ustavni-sud-kosova-suspendovao-zakon-o-savetu-bezbednosti-cijim-je-usvajanjem-oboren-veto-vjose-osmani/"
+    ],
+    [
+     "„Албеу“",
+     "https://albeu.com/english/constitutional-court-temporarily-suspends-the-effects-of-the-law-on-kosovos-security-council/1159015/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pristina%2C_view_of_Bill_Clinton_Boulevard%2C_2025.jpg/960px-Pristina%2C_view_of_Bill_Clinton_Boulevard%2C_2025.jpg",
+    "opis": "Приштина",
+    "snimljeno": "29. август 2025",
+    "autor": "Bdx",
+    "licenca": "CC0",
+    "licencaVeza": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Pristina,_view_of_Bill_Clinton_Boulevard,_2025.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "pss",
+   "rubrika": "srpske-zemlje",
+   "odeljak": "republika-srpska",
+   "naslov": "Станивуковић искључио две посланице, његов покрет више није највећа опозиција",
+   "najava": "Каже да су Сања Грубачић и Милијана Јовичић гласале у корист СНСД-а.",
+   "telo": [
+    "Драшко Станивуковић искључио је из Покрета Сигурна Српска народне посланице Сању Грубачић и Милијану Јовичић. Каже да су гласале супротно ставовима покрета и да су њихови гласови ишли у прилог СНСД-а (Савеза независних социјалдемократа), странке на власти.",
+    "„Нећемо чекати да се издаја принципа потврди кроз коалиције са СНСД-ом“, рекао је. Одговор двеју посланица није објављен.",
+    "Покрет је у Народној скупштини Републике Српске са дванаест места, колико је освојио на изборима, спао на осам. Највећа опозициона странка постао је СДС (Српска демократска странка), са девет."
+   ],
+   "izvor": "АТВ (Алтернативна телевизија) из Бањалуке, „Глас Српске“",
+   "adrese": [
+    [
+     "АТВ (Алтернативна телевизија) из Бањалуке",
+     "https://atvbl.rs/vijesti/republika-srpska/stanivukovic-iskljucio-dva-narodna-poslanika-iz-pss-a/2395255"
+    ],
+    [
+     "„Глас Српске“",
+     "https://www.glassrpske.com/cir/novosti/politika/pss-vise-nije-najveca-opoziciona-stranka-u-srpskoj/669086"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Zgrada_Narodne_Skupstine_Republike_Srpske.jpg/960px-Zgrada_Narodne_Skupstine_Republike_Srpske.jpg",
+    "opis": "Народна скупштина Републике Српске у Бањалуци",
+    "snimljeno": "11. септембар 2024",
+    "autor": "ArhistefoBL",
+    "licenca": "CC0",
+    "licencaVeza": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Zgrada_Narodne_Skupstine_Republike_Srpske.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "cg-budzet",
+   "rubrika": "srpske-zemlje",
+   "odeljak": "crna-gora",
+   "naslov": "Скупштина Црне Горе данас о буџету и новом задуживању",
+   "najava": "Гласање о буџету и новим министрима најављено је незванично за четвртак.",
+   "telo": [
+    "Скупштина Црне Горе наставља данас у 12 часова седницу на којој су предлог буџета за 2027. и одлука о новом задуживању државе.",
+    "О буџету и о новим министрима у влади Милојка Спајића гласаће се, према незваничним најавама, у четвртак.",
+    "Посланици треба поново да се изјасне и о закону који им је вратио председник Јаков Милатовић."
+   ],
+   "izvor": "Портал Аналитика, Мондо",
+   "adrese": [
+    [
+     "Портал Аналитика",
+     "https://www.portalanalitika.me/clanak/budzet-za-2027-danas-pred-poslanicima-na-stolu-i-novo-zaduzivanje-drzave"
+    ],
+    [
+     "Мондо",
+     "https://mondo.me/info/Crna-gora/a1413263/Skupstina-sjutra-o-budzetu-za-2027.-godinu-zakonima-za-Euro-model-i-izboru-novih-ministara.html"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Vlada_Crne_Gore.jpg/960px-Vlada_Crne_Gore.jpg",
+    "opis": "Зграда Владе Црне Горе у Подгорици",
+    "snimljeno": "21. јануар 2012",
+    "autor": "Rasho",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Vlada_Crne_Gore.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "kuba-un",
+   "rubrika": "svet",
+   "naslov": "Савет безбедности о Куби без одлуке, већина осудила амерички удар",
+   "podnaslov": "Трамп каже да са Хаваном воде интензивне разговоре, али да стрпљење „није неограничено“.",
+   "telo": [
+    "Хитна седница Савета безбедности УН о америчком нападу на Кубу завршена је синоћ без одлуке и без мера. Већина чланица осудила је удар, међу њима Русија, Кина, Велика Британија и Француска, а Аргентина и Колумбија стале су уз Вашингтон.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Ко је шта рекао"
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "САД: амбасадор Мајк Волц бранио је удар као заштиту америчке територије и позвао Кубу на слободне изборе.",
+      "Куба: представник Ернесто Соберон Гузман одбацио је оптужбе, напад назвао агресијом и рекао да је војска у пуној приправности.",
+      "Савезници САД тражили су од Вашингтона доказе који би оправдали бомбардовање.",
+      "Генерални секретар УН Антонио Гутереш рекао је да су САД прекршиле међународно право и позвао на „максималну уздржаност“."
+     ]
+    },
+    {
+     "t": "medjunaslov",
+     "tekst": "Трамп: разговори трају"
+    },
+    "Доналд Трамп тврди да САД воде интензивне разговоре са Кубанцима и да је државни секретар Марко Рубио с њима у готово свакодневном контакту. „Желимо да видимо слободну Кубу и мислим да ће се то догодити“, рекао је. Америчко стрпљење, додао је, „није неограничено“. С ким се разговара, није открио.",
+    {
+     "t": "pasus",
+     "tekst": "САД су у понедељак бомбардовале луку у Хавани, а Куба је потом прекинула дипломатске односе.",
+     "veze": [
+      [
+       "прекинула дипломатске односе",
+       "003/kuba-prekid"
+      ]
+     ]
+    }
+   ],
+   "izvor": "РТС, Косово онлајн, „Глас Српске“",
+   "adrese": [
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/svet/6117836/sb-un-rasprava-kuba.html"
+    ],
+    [
+     "Косово онлајн",
+     "https://www.kosovo-online.com/vesti/svet/sednica-saveta-bezbednosti-un-o-kubi-zavrsena-bez-odluka-i-izrecenih-mera-29-12-2026"
+    ],
+    [
+     "„Глас Српске“",
+     "https://www.glassrpske.com/cir/novosti/svijet/vecina-clanica-savjeta-bezbjednosti-osudila-americki-napad-na-kubu/669095"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/23_September_2016_Security_Council_Meeting_at_United_Nations_%2829312905594%29.jpg/960px-23_September_2016_Security_Council_Meeting_at_United_Nations_%2829312905594%29.jpg",
+    "opis": "Дворана Савета безбедности УН у Њујорку",
+    "snimljeno": "23. септембар 2016",
+    "autor": "CTBTO",
+    "licenca": "CC BY 2.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/2.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:23_September_2016_Security_Council_Meeting_at_United_Nations_(29312905594).jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "kijev-balisticke",
+   "rubrika": "svet",
+   "naslov": "Балистичке ракете на Кијев ноћ уочи размене заробљеника и примирја",
+   "podnaslov": "Један погинули и петоро повређених. Примирје треба да почне вечерас у 22.01.",
+   "telo": [
+    "Русија је после поноћи гађала Кијев балистичким ракетама. У граду су повређене четири особе, међу њима четрнаестогодишња девојчица, рекао је градоначелник Виталиј Кличко. Један човек погинуо је у Бориспољу код Кијева, јавља обласна управа.",
+    "Оштећене су стамбене зграде у Дњипровском округу, а у Бориспољу је горело складиште.",
+    {
+     "t": "pasus",
+     "tekst": "За данас и сутра најављена је размена по 700 заробљеника, а од 22.01 по нашем времену треба да почне новогодишње примирје, до 1. јануара у 22.01. До јутрос није потврђено да је размена почела.",
+     "veze": [
+      [
+       "размена по 700 заробљеника",
+       "003/kijev-razmena"
+      ]
+     ]
+    },
+    "Украјински председник Володимир Зеленски упозорио је да Русија пре примирја спрема још један удар."
+   ],
+   "izvor": "„Главное ин Украјина“, „Кијев индипендент“, РТС, Еј-Би-Си, аустралијска јавна телевизија",
+   "adrese": [
+    [
+     "„Главное ин Украјина“",
+     "https://glavnoe.in.ua/en/news-en/russia-attacks-kyiv-and-surrounding-region-one-killed-several-injured-homes-damaged"
+    ],
+    [
+     "„Кијев индипендент“",
+     "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    ],
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/ratu-u-ukrajini/6117756/rat-u-ukrajini--1771-dan-30-decembar-2026-rusija-ukrajina-zarobljenici-putin-zelenski.html"
+    ],
+    [
+     "Еј-Би-Си, аустралијска јавна телевизија",
+     "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2019-07-23_Rusanivka%2C_Kyiv.jpg/960px-2019-07-23_Rusanivka%2C_Kyiv.jpg",
+    "opis": "Русанивка, насеље у Дњипровском округу Кијева",
+    "snimljeno": "23. јул 2019",
+    "autor": "Maksym Kozlenko",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:2019-07-23_Rusanivka,_Kyiv.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "finansiranje",
+   "rubrika": "ekonomija",
+   "naslov": "Држава до краја марта на привременом финансирању",
+   "podnaslov": "Нових кредита за пројекте и државних гаранција до тада неће бити.",
+   "telo": [
+    "Влада Србије у техничком мандату усвојила је јуче уредбу о привременом финансирању од јануара до марта 2027, јер буџет за следећу годину није донет.",
+    {
+     "t": "tabela",
+     "naslov": "Јануар–март 2027, у милијардама динара",
+     "redovi": [
+      [
+       "Приходи",
+       "564,4"
+      ],
+      [
+       "од тога порези",
+       "494,8"
+      ],
+      [
+       "Расходи",
+       "725,8"
+      ]
+     ],
+     "izvor": "Извор: Влада Србије."
+    },
+    "Планирани расходи већи су од прихода за око 161 милијарду. За то време држава неће издавати гаранције ни узимати нове кредите за пројекте.",
+    "У рачун су ушли повећање минималне зараде, већи неопорезиви део плате и исте акцизе на гориво."
+   ],
+   "izvor": "Влада Србије, РТС",
+   "adrese": [
+    [
+     "Влада Србије",
+     "https://www.srbija.gov.rs/vest/1015779/vlada-usvojila-uredbu-o-privremenom-finansiranju-do-marta-2027-godine.php"
+    ],
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/politika/6117595/vlada-uredba.html"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Slika1536_Vlada_Srbije.jpg/960px-Slika1536_Vlada_Srbije.jpg",
+    "opis": "Зграда Владе Србије у Београду",
+    "snimljeno": "27. март 2012",
+    "autor": "Zoricasavic51",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Slika1536_Vlada_Srbije.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "f16",
+   "rubrika": "bezbednost",
+   "naslov": "САД: два Ф-16 сударила се на писти у Тусону, пилоти се катапултирали",
+   "najava": "Један је стао по наредби контроле лета, а други га је ударио у реп.",
+   "telo": [
+    "Два војна авиона Ф-16 сударила су се јуче у 12.55 по локалном времену, док су рулала на аеродрому у Тусону у Аризони, и запалила се. Оба пилота су се катапултирала и на лекарском су прегледу.",
+    "Контролор лета наредио је првом авиону да стане због другог саобраћаја, а онај иза ударио га је у реп, наводи америчка Савезна управа за цивилно ваздухопловство, која води истрагу. Авиони припадају 162. ваздухопловном крилу Националне гарде Аризоне."
+   ],
+   "izvor": "КВОА, телевизија из Тусона, РТС, „Аутлук Индија“",
+   "adrese": [
+    [
+     "КВОА, телевизија из Тусона",
+     "https://www.kvoa.com/news/local/both-pilots-safe-after-two-f-16s-collide-catch-fire-at-tucson-international-airport/article_f0280c12-b6b7-447d-8ec7-6fc102e6bfb8.html"
+    ],
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/svet/6117787/sudar-dva-vojna-aviona-f-16-na-aerodromu-u-arizoni.html"
+    ],
+    [
+     "„Аутлук Индија“",
+     "https://www.outlookindia.com/international/tucson-airport-two-f-16-jets-collide-pilots-safe-faa-probes"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/An_F-16_from_the_162nd_Fighter_Wing_is_awaiting_taxi_clearance_at_Tucson_International_Airport_prior_to_takeoff_-_DPLA_-_cb65515b5b1dbcb41b701e0dc668aaeb.jpeg/960px-An_F-16_from_the_162nd_Fighter_Wing_is_awaiting_taxi_clearance_at_Tucson_International_Airport_prior_to_takeoff_-_DPLA_-_cb65515b5b1dbcb41b701e0dc668aaeb.jpeg",
+    "opis": "Ф-16 исте јединице на аеродрому у Тусону",
+    "snimljeno": "11. март 1997",
+    "autor": "Министарство одбране САД",
+    "licenca": "јавно власништво",
+    "licencaVeza": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:An_F-16_from_the_162nd_Fighter_Wing_is_awaiting_taxi_clearance_at_Tucson_International_Airport_prior_to_takeoff_-_DPLA_-_cb65515b5b1dbcb41b701e0dc668aaeb.jpeg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "mur-treds",
+   "rubrika": "tehnologija",
+   "naslov": "НР Кина: „Мур тредс“ показао нови чип за вештачку интелигенцију",
+   "najava": "Компанија тврди да је MTT S6000 око три пута јачи од претходника.",
+   "telo": [
+    "Кинески произвођач чипова „Мур тредс“ (Moore Threads) представио је јуче у Пекингу графички процесор MTT S6000. Оснивач Џанг Ђенџунг тврди да је у задацима вештачке интелигенције отприлике три пута јачи од претходника и да троши енергију 50 одсто делотворније.",
+    "Компанија је најавила и рачунарски систем од 100.000 таквих процесора. Сама каже да нови производи још нису донели приход и да тек треба да се потврде на тржишту.",
+    {
+     "t": "pasus",
+     "tekst": "НР Кина покушава да замени америчке чипове, до којих све теже долази због ограничења из Вашингтона.",
+     "veze": [
+      [
+       "ограничења из Вашингтона",
+       "002/cipovi"
+      ]
+     ]
+    }
+   ],
+   "izvor": "„Кајсин“, „Њуз минималист“",
+   "adrese": [
+    [
+     "„Кајсин“",
+     "https://caixinglobal.com/2026-12-29/chinas-moore-threads-unveils-new-ai-chip-100000-gpu-cluster-plan-102520232.html"
+    ],
+    [
+     "„Њуз минималист“",
+     "https://newsminimalist.com/articles/moore-threads-unveils-new-ai-chip-to-cut-reliance-on-us-technology-bd319baa"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Skyline_of_Beijing_CBD_from_the_southeast_%2820210907094201%29.jpg/960px-Skyline_of_Beijing_CBD_from_the_southeast_%2820210907094201%29.jpg",
+    "opis": "Пословна четврт у Пекингу",
+    "snimljeno": "7. септембар 2021",
+    "autor": "N509FZ",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "partizan-zalgiris",
+   "rubrika": "sport",
+   "naslov": "Партизан убедљив: Жалгирис пао са 88:76",
+   "najava": "Серија 16:0 у другој четвртини решила је утакмицу.",
+   "telo": [
+    "Кошаркаши Партизана победили су синоћ у „Београдској арени“ литвански Жалгирис са 88:76, у 20. колу Евролиге. То им је једанаеста победа у сезони.",
+    "Утакмицу су преломили у другој четвртини, серијом 16:0. На полувремену је било 50:30.",
+    "Код Партизана је најбољи био Карлик Џонс са 19 поена, а код гостију Карсен Едвардс са 22. Црно-бели су тако вратили за пораз од 87:80 у првој утакмици."
+   ],
+   "izvor": "„Глас Српске“, „Спортспорт“",
+   "adrese": [
+    [
+     "„Глас Српске“",
+     "https://www.glassrpske.com/cir/sport/kosarka/partizan-se-autoritativno-vratio-na-pobjednicki-kolosijek/669110"
+    ],
+    [
+     "„Спортспорт“",
+     "https://sportsport.mk/2026/12/29/%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D0%B7%D0%B0%D0%BD-%D1%98%D0%B0-%D0%BF%D1%80%D0%B5%D0%BA%D0%B8%D0%BD%D0%B0-%D1%81%D0%B5%D1%80%D0%B8%D1%98%D0%B0%D1%82%D0%B0-%D0%BF%D0%BE%D1%80%D0%B0%D0%B7%D0%B8-%D1%84/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/%C5%A0tark_Arena.jpg/960px-%C5%A0tark_Arena.jpg",
+    "opis": "Арена у Београду",
+    "snimljeno": "2. јун 2018",
+    "autor": "Štark arena",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:%C5%A0tark_Arena.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "brzopotez",
+   "rubrika": "sport",
+   "naslov": "Светско првенство у брзопотезном шаху: Нимен води, Сарана бод и по иза",
+   "najava": "Данас се играју последња кола и завршница.",
+   "telo": [
+    "Американац Ханс Нимен води после првог дана Светског првенства у брзопотезном шаху у Истанбулу, са 10,5 поена из 13 партија. За њим су Едиз Гурел и Џефри Сјонг са по 10, а Магнус Карлсен има 9,5.",
+    {
+     "t": "pasus",
+     "tekst": "Алексеј Сарана, који је ове недеље освојио бронзу у убрзаном шаху, има 9 поена, колико и још шеснаест играча. Данас се играју још шест кола, а затим најбоља четворица улазе у полуфинале.",
+     "veze": [
+      [
+       "освојио бронзу",
+       "003/sarana-bronza"
+      ]
+     ]
+    }
+   ],
+   "izvor": "Фиде, Међународна шаховска федерација",
+   "adrese": [
+    [
+     "Фиде, Међународна шаховска федерација",
+     "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Hans_Moke_Nieman.jpg/960px-Hans_Moke_Nieman.jpg",
+    "opis": "Ханс Нимен на Олимпијади у Самарканду",
+    "snimljeno": "16. септембар 2026",
+    "autor": "TheBoburshokh",
+    "licenca": "CC BY 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Hans_Moke_Nieman.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "epik-survivalists",
+   "rubrika": "igrice",
+   "naslov": "Епик поклања The Survivalists до 17 часова",
+   "najava": "Игра преживљавања на пустом острву иначе кошта 24,99 долара.",
+   "telo": [
+    "У Епиковој продавници данас до 17 часова може бесплатно да се преузме The Survivalists, игра преживљавања на пустом острву студија Team17. Ко је дода у библиотеку до тада, остаје му заувек. Иначе кошта 24,99 долара.",
+    "У 17 часова Епик открива следећу игру из празничне серије."
+   ],
+   "izvor": "„Твистед воксел“, „Шифтдилит“",
+   "adrese": [
+    [
+     "„Твистед воксел“",
+     "https://twistedvoxel.com/the-survivalists-free-epic-games-store/"
+    ],
+    [
+     "„Шифтдилит“",
+     "https://shiftdelete.net/en/the-survivalists-free-epic-games-store"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897450/header.jpg",
+    "opis": "Насловна слика игре",
+    "izdavac": "Team17",
+    "izvorVeza": "https://store.steampowered.com/app/897450/The_Survivalists/"
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "komiket",
+   "rubrika": "animanga",
+   "naslov": "Комикет у Токију опет траје три дана, првог дошло 140.000 људи",
+   "najava": "Зимски Комикет је први пут од 2019. дужи од два дана.",
+   "telo": [
+    "Око 140.000 људи дошло је јуче на први дан 109. Комикета, највећег сајма стрипова и фан-издања у Јапану. Сајам у токијском Биг сајту траје до сутра, а први пут од 2019. има више од два дана.",
+    "За излагаче је припремљено око 33.000 места, а пријава је било највише од почетка пандемије. Рекорд држи зимски Комикет из 2019, са око 750.000 посетилаца за четири дана.",
+    "Јапански аниме је и иначе у порасту: тржиште је у 2025. вредело рекордних 4,45 билиона јена, 15,8 одсто више него годину раније, наводи Удружење јапанских анимација. Више од половине дошло је из иностранства."
+   ],
+   "izvor": "„Мантан веб“, „Аниме корнер“, „Аниме њуз нетворк“",
+   "adrese": [
+    [
+     "„Мантан веб“",
+     "https://mantan-web.jp/article/20261229dog00m200044000a.html"
+    ],
+    [
+     "„Аниме корнер“",
+     "https://animecorner.me/comiket-109-draws-140000-visitors-on-opening-day/"
+    ],
+    [
+     "„Аниме њуз нетворк“",
+     "https://www.animenewsnetwork.com/news/2026-10-30/anime-market-grew-15.8-percent-to-record-4.45-trillion-yen-in-2025/.243366"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Comiket_83_-_Tokyo_Big_Sight.JPG/960px-Comiket_83_-_Tokyo_Big_Sight.JPG",
+    "opis": "Посетиоци ранијег Комикета испред Биг сајта у Токију",
+    "snimljeno": "28. децембар 2012",
+    "autor": "Taichi",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Comiket_83_-_Tokyo_Big_Sight.JPG",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  },
+  {
+   "id": "vreme",
+   "rubrika": "vreme",
+   "naslov": "Данас и сутра сунчано и топло, за Нову годину киша",
+   "najava": "У четвртак до 17 степени. Захлађење и снег у понедељак, 4. јануара.",
+   "telo": [
+    {
+     "t": "tabela",
+     "redovi": [
+      [
+       "",
+       "Јутро, °C",
+       "Дан, °C",
+       "Какво ће бити"
+      ],
+      [
+       "Среда",
+       "−3 до 5",
+       "9 до 14",
+       "ујутру понегде слаб мраз и магла, па претежно сунчано"
+      ],
+      [
+       "Четвртак",
+       "−1 до 7",
+       "13 до 17",
+       "претежно сунчано и топло, у Тимочкој Крајини око 8 степени"
+      ],
+      [
+       "Петак",
+       "4 до 10",
+       "9 до 14",
+       "киша са севера и запада, после подне према истоку"
+      ],
+      [
+       "Субота",
+       "2 до 8",
+       "10 до 16",
+       "претежно облачно, на северу понегде киша"
+      ]
+     ]
+    },
+    "У новогодишњој ноћи биће претежно облачно. Киша прво стиже у северозападну Војводину, а затим у остале северне и западне крајеве.",
+    "Захлађење се очекује у понедељак, 4. јануара, кад киша и у неким нижим крајевима може да пређе у снег. У брдима ће се снежни покривач повећавати и наредних дана.",
+    {
+     "t": "gradovi",
+     "stanje": "у 6.22",
+     "od": 7,
+     "prognoza": {
+      "beograd": [
+       [
+        1.7,
+        10.2,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        5.4,
+        13.2,
+        "cloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        5,
+        12.1,
+        "cloudy",
+        "rain",
+        "partlycloudy",
+        "fair"
+       ],
+       [
+        6.5,
+        12.9,
+        "fair",
+        "cloudy",
+        "lightrain",
+        "cloudy"
+       ]
+      ],
+      "novi-sad": [
+       [
+        0.8,
+        11.1,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        3.3,
+        13.3,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        4.3,
+        13.2,
+        "rain",
+        "lightrain",
+        "fair",
+        "clearsky"
+       ],
+       [
+        4.7,
+        12.3,
+        "partlycloudy",
+        "lightrain",
+        "rain",
+        "rain"
+       ]
+      ],
+      "subotica": [
+       [
+        0.4,
+        9.6,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        4.2,
+        12.1,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "lightrain"
+       ],
+       [
+        2.8,
+        9.7,
+        "rain",
+        "partlycloudy",
+        "fair",
+        "clearsky"
+       ],
+       [
+        4.4,
+        11.2,
+        "cloudy",
+        "cloudy",
+        "lightrain",
+        "rain"
+       ]
+      ],
+      "sremska-mitrovica": [
+       [
+        0.1,
+        9.9,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        2.1,
+        13.1,
+        "cloudy",
+        "cloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        3.4,
+        12.6,
+        "rain",
+        "cloudy",
+        "fair",
+        "clearsky"
+       ],
+       [
+        3.4,
+        14.1,
+        "partlycloudy",
+        "cloudy",
+        "lightrain",
+        "lightrain"
+       ]
+      ],
+      "valjevo": [
+       [
+        0.3,
+        11.3,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        2.7,
+        14.1,
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        3.5,
+        12.4,
+        "partlycloudy",
+        "heavyrain",
+        "partlycloudy",
+        "clearsky"
+       ],
+       [
+        3.6,
+        14.1,
+        "clearsky",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "uzice": [
+       [
+        0.1,
+        11.2,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        2.9,
+        10.6,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ],
+       [
+        2.5,
+        9.1,
+        "partlycloudy",
+        "lightrain",
+        "lightrainshowers",
+        "clearsky"
+       ],
+       [
+        1.7,
+        11.8,
+        "fair",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "kragujevac": [
+       [
+        1.8,
+        12.8,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        3.4,
+        13.3,
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        4.4,
+        12,
+        "partlycloudy",
+        "lightrainshowers",
+        "rain",
+        "clearsky"
+       ],
+       [
+        4.8,
+        12.6,
+        "clearsky",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "kraljevo": [
+       [
+        0.1,
+        11.7,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        0.9,
+        12.9,
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        0.9,
+        12.2,
+        "partlycloudy",
+        "partlycloudy",
+        "rain",
+        "clearsky"
+       ],
+       [
+        0.1,
+        12.5,
+        "clearsky",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "krusevac": [
+       [
+        -0.2,
+        10.3,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        0,
+        14.2,
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        2.7,
+        15.1,
+        "cloudy",
+        "cloudy",
+        "lightrain",
+        "partlycloudy"
+       ],
+       [
+        2.9,
+        13.1,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "nis": [
+       [
+        0.3,
+        11.2,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        1.4,
+        12.7,
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        2.7,
+        13.2,
+        "cloudy",
+        "cloudy",
+        "lightrain",
+        "cloudy"
+       ],
+       [
+        1.7,
+        11,
+        "clearsky",
+        "partlycloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "zajecar": [
+       [
+        -0.1,
+        13,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        0.6,
+        11.5,
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "fog"
+       ],
+       [
+        1.6,
+        10.4,
+        "fog",
+        "cloudy",
+        "lightrain",
+        "partlycloudy"
+       ],
+       [
+        1.9,
+        13,
+        "fair",
+        "partlycloudy",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "vranje": [
+       [
+        1,
+        10.1,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        0.6,
+        9.7,
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        1.6,
+        11.4,
+        "partlycloudy",
+        "partlycloudy",
+        "lightrain",
+        "lightrain"
+       ],
+       [
+        2.2,
+        8,
+        "cloudy",
+        "lightrainshowers",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "kosovska-mitrovica": [
+       [
+        1.8,
+        9.4,
+        "",
+        "fair",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        2.7,
+        9.2,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        4.9,
+        9.4,
+        "cloudy",
+        "lightrain",
+        "rain",
+        "cloudy"
+       ],
+       [
+        4.1,
+        9.8,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "zvecan": [
+       [
+        1,
+        9.5,
+        "",
+        "fair",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        2,
+        8.7,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        4.7,
+        9.6,
+        "cloudy",
+        "lightrain",
+        "rain",
+        "cloudy"
+       ],
+       [
+        4,
+        9.5,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "zubin-potok": [
+       [
+        2.1,
+        9.8,
+        "",
+        "fair",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        1.9,
+        7.5,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "fog"
+       ],
+       [
+        3.5,
+        9,
+        "fog",
+        "lightrain",
+        "lightrain",
+        "cloudy"
+       ],
+       [
+        2.7,
+        8.1,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "zupce": [
+       [
+        0.8,
+        9.3,
+        "",
+        "fair",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        1.8,
+        8.5,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        4.5,
+        9.4,
+        "cloudy",
+        "lightrain",
+        "rain",
+        "cloudy"
+       ],
+       [
+        3.8,
+        9.3,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "leposavic": [
+       [
+        1.8,
+        10.2,
+        "",
+        "fair",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        2.7,
+        8.8,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        3.9,
+        10.5,
+        "cloudy",
+        "cloudy",
+        "lightrain",
+        "partlycloudy"
+       ],
+       [
+        3.9,
+        9,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "pristina": [
+       [
+        0.7,
+        9.1,
+        "",
+        "fair",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        2.3,
+        9.7,
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        4.2,
+        11.1,
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy",
+        "partlycloudy"
+       ],
+       [
+        3.5,
+        9.7,
+        "clearsky",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ]
+      ],
+      "gracanica": [
+       [
+        0.5,
+        10,
+        "",
+        "fair",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        1.7,
+        9.3,
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        3.5,
+        10.9,
+        "partlycloudy",
+        "partlycloudy",
+        "lightrain",
+        "partlycloudy"
+       ],
+       [
+        2.5,
+        8.7,
+        "clearsky",
+        "partlycloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "strpce": [
+       [
+        3.5,
+        9.9,
+        "",
+        "fair",
+        "fair",
+        "partlycloudy"
+       ],
+       [
+        3.9,
+        8.6,
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        2.8,
+        8.5,
+        "partlycloudy",
+        "cloudy",
+        "lightrain",
+        "partlycloudy"
+       ],
+       [
+        2.3,
+        6.6,
+        "clearsky",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "prizren": [
+       [
+        3.2,
+        13.7,
+        "",
+        "clearsky",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        3.5,
+        12.4,
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        5.2,
+        13.9,
+        "cloudy",
+        "partlycloudy",
+        "rain",
+        "partlycloudy"
+       ],
+       [
+        4.6,
+        11.6,
+        "clearsky",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "pec": [
+       [
+        2.6,
+        10.3,
+        "",
+        "fair",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        2.8,
+        8.8,
+        "partlycloudy",
+        "cloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        2.3,
+        10.3,
+        "rain",
+        "rain",
+        "heavyrain",
+        "lightrain"
+       ],
+       [
+        1.7,
+        8.2,
+        "lightrainshowers",
+        "rain",
+        "lightrain",
+        "lightrain"
+       ]
+      ],
+      "banjaluka": [
+       [
+        -0.8,
+        13.7,
+        "",
+        "fair",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        7,
+        15.2,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ],
+       [
+        4.7,
+        12.5,
+        "partlycloudy",
+        "fair",
+        "clearsky",
+        "clearsky"
+       ],
+       [
+        6.7,
+        13.7,
+        "cloudy",
+        "cloudy",
+        "rain",
+        "rain"
+       ]
+      ],
+      "bijeljina": [
+       [
+        0,
+        11.1,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        2.6,
+        13,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        3.5,
+        11.8,
+        "rain",
+        "cloudy",
+        "fair",
+        "clearsky"
+       ],
+       [
+        3.3,
+        15.2,
+        "fair",
+        "partlycloudy",
+        "lightrain",
+        "lightrain"
+       ]
+      ],
+      "trebinje": [
+       [
+        0.1,
+        12.7,
+        "",
+        "clearsky",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        3.7,
+        11.6,
+        "lightrain",
+        "rain",
+        "rain",
+        "lightrain"
+       ],
+       [
+        4.3,
+        11.5,
+        "rain",
+        "heavyrain",
+        "lightrainshowers",
+        "clearsky"
+       ],
+       [
+        6.7,
+        10.5,
+        "partlycloudy",
+        "heavyrain",
+        "heavyrain",
+        "heavyrain"
+       ]
+      ],
+      "prijedor": [
+       [
+        -0.6,
+        10.9,
+        "",
+        "fair",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        5.1,
+        14.5,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "heavyrain"
+       ],
+       [
+        2.5,
+        8.8,
+        "fair",
+        "lightrainshowers",
+        "fair",
+        "fair"
+       ],
+       [
+        6.3,
+        12.3,
+        "cloudy",
+        "rain",
+        "rain",
+        "rain"
+       ]
+      ],
+      "doboj": [
+       [
+        0.8,
+        13.7,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        7.8,
+        14.5,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ],
+       [
+        4.4,
+        12.2,
+        "lightrain",
+        "partlycloudy",
+        "clearsky",
+        "clearsky"
+       ],
+       [
+        6.7,
+        14.2,
+        "cloudy",
+        "partlycloudy",
+        "lightrainshowers",
+        "lightrain"
+       ]
+      ],
+      "istocno-sarajevo": [
+       [
+        0.9,
+        11.4,
+        "",
+        "fair",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        3.2,
+        10.9,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "lightrain"
+       ],
+       [
+        2.3,
+        11.1,
+        "rain",
+        "heavyrainshowers",
+        "fair",
+        "clearsky"
+       ],
+       [
+        4.1,
+        8.7,
+        "cloudy",
+        "lightrain",
+        "rain",
+        "heavyrain"
+       ]
+      ],
+      "podgorica": [
+       [
+        3.8,
+        13,
+        "",
+        "clearsky",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        7.3,
+        9.9,
+        "cloudy",
+        "rain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        6.2,
+        12.4,
+        "heavyrain",
+        "heavyrain",
+        "lightrain",
+        "rainshowers"
+       ],
+       [
+        6.2,
+        9.9,
+        "lightrainshowers",
+        "rain",
+        "heavyrain",
+        "heavyrain"
+       ]
+      ],
+      "herceg-novi": [
+       [
+        7.9,
+        12.7,
+        "",
+        "clearsky",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        9.9,
+        12.2,
+        "rain",
+        "heavyrain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        7.1,
+        12.3,
+        "heavyrain",
+        "heavyrain",
+        "lightrainshowers",
+        "lightrainshowers"
+       ],
+       [
+        7.3,
+        11.3,
+        "lightrainshowers",
+        "heavyrain",
+        "heavyrain",
+        "heavyrain"
+       ]
+      ],
+      "budva": [
+       [
+        9.5,
+        14,
+        "",
+        "clearsky",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        10.3,
+        13.1,
+        "lightrain",
+        "heavyrain",
+        "heavyrainshowers",
+        "rain"
+       ],
+       [
+        9.1,
+        13.9,
+        "rain",
+        "heavyrain",
+        "lightrainshowers",
+        "lightrainshowers"
+       ],
+       [
+        9.6,
+        12.9,
+        "fair",
+        "heavyrain",
+        "heavyrain",
+        "heavyrain"
+       ]
+      ],
+      "niksic": [
+       [
+        1.6,
+        10.3,
+        "",
+        "clearsky",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        3.9,
+        7.2,
+        "lightrain",
+        "rain",
+        "rain",
+        "rain"
+       ],
+       [
+        2,
+        9.2,
+        "rain",
+        "heavyrain",
+        "rainshowers",
+        "clearsky"
+       ],
+       [
+        2.8,
+        6.5,
+        "cloudy",
+        "rain",
+        "heavyrain",
+        "heavyrain"
+       ]
+      ],
+      "berane": [
+       [
+        -0.2,
+        11.2,
+        "",
+        "fair",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        2.5,
+        8.8,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        4.1,
+        9.5,
+        "lightrain",
+        "rain",
+        "cloudy",
+        "partlycloudy"
+       ],
+       [
+        4.1,
+        8.2,
+        "fair",
+        "cloudy",
+        "lightrain",
+        "rain"
+       ]
+      ],
+      "bijelo-polje": [
+       [
+        0,
+        11.2,
+        "",
+        "fair",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        1.6,
+        7.9,
+        "cloudy",
+        "cloudy",
+        "lightrain",
+        "cloudy"
+       ],
+       [
+        2.6,
+        11.1,
+        "cloudy",
+        "rain",
+        "cloudy",
+        "partlycloudy"
+       ],
+       [
+        3,
+        7.5,
+        "cloudy",
+        "lightrain",
+        "rain",
+        "heavyrain"
+       ]
+      ],
+      "pljevlja": [
+       [
+        -2.6,
+        10.4,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        0.5,
+        8.5,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        0.8,
+        9.2,
+        "cloudy",
+        "rain",
+        "lightrainshowers",
+        "clearsky"
+       ],
+       [
+        2.7,
+        7.3,
+        "partlycloudy",
+        "cloudy",
+        "lightrain",
+        "rain"
+       ]
+      ]
+     }
+    }
+   ],
+   "izvor": "РХМЗ, преко РТС-а и Спутњика, Норвешки метеоролошки институт",
+   "adrese": [
+    [
+     "РТС-а",
+     "https://www.rts.rs/vesti/vreme/6117476/vremenska-prognoza-30-decembar-2026.html"
+    ],
+    [
+     "Спутњика",
+     "https://sputnikportal.rs/20261230/vreme-sutra-suncano-i-toplo-do-14-stepeni-1207323137.html"
+    ],
+    [
+     "Норвешки метеоролошки институт",
+     "https://www.yr.no/en/forecast/daily-table/2-789224/Kosovo/Mitrovica%20District/Komuna%20e%20Mitrovic%C3%ABs/Kosovska%20Mitrovica"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Belgrade_%2855667443449%29.jpg/960px-Belgrade_%2855667443449%29.jpg",
+    "opis": "Поглед на Београд",
+    "snimljeno": "5. новембар 2026",
+    "autor": "Jorge Franganillo",
+    "licenca": "CC BY 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Belgrade_(55667443449).jpg",
+    "arhivska": true
+   },
+   "objavljeno": "8.10"
+  }
+ ]
+}
