@@ -108,6 +108,12 @@
   "„Кинонија“",
   "РТ Балкан",
   "„Глас Српске“",
+  "„Косова инфо“",
+  "Бизнис.рс",
+  "„Време“",
+  "„Нова економија“",
+  "РЗС",
+  "013 Инфо",
   "РХМЗ",
   "Народна банка Србије"
  ],
@@ -514,6 +520,66 @@
    "objavljeno": "8.01"
   },
   {
+   "id": "gnjilane-groblje",
+   "rubrika": "srbija",
+   "odeljak": "kim",
+   "naslov": "Гњилане: Епархија тражи да се обуставе сахране на спорном делу православног гробља",
+   "podnaslov": "Епархија наводи да су ту, без знања Цркве, сахрањене три особе. Одговор општинске власти нисмо нашли.",
+   "telo": [
+    "Епархија рашко-призренска тражи да се одмах обуставе сахране на спорном делу српског православног гробља у Гњилану. Парохијски свештеник је у уторак, 29. децембра, у доњем делу гробља затекао срушену ограду, а на том простору су, наводи Епархија, сахрањене три особе албанске националности и исламске вероисповести. Парохија и Српска православна црква за то нису знале нити су дале сагласност.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта Епархија тражи"
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "Да се одмах обуставе сахране и додела гробних места.",
+      "Да покаже одлуке, катастарске и планске документе и објасни зашто је изабран баш тај простор.",
+      "Да се утврди ко је и по чијем налогу срушио ограду и да ли су оштећени постојећи гробови.",
+      "Заједнички увиђај са представницима Цркве, општине и међународних мисија."
+     ]
+    },
+    "Најављује и све расположиве правне мере. Спор није нов: Епархија је још 2019. оспорила табле којима су на истом делу обележени протестантско, католичко и јеврејско гробље.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта каже друга страна"
+    },
+    "Гентрит Мурсељи, одборник „Демократског савеза Косова“ у локалној скупштини, рекао је медијима на албанском да је општина одлучила да се Албанци муслимани сахрањују унутар православног гробља, без физичког одвајања. Он ту одлуку назива неприхватљивом и криви власт што није на време решила недостатак гробних места.",
+    "Одговор општинске власти, која ради у систему привремених приштинских институција, нисмо нашли."
+   ],
+   "izvor": "„КоССев“, РТС, „Косово онлајн“, „Косова инфо“",
+   "adrese": [
+    [
+     "„КоССев“",
+     "https://kossev.info/eparhija-zahteva-hitnu-obustavu-sahrana-na-spornom-delu-pravoslavnog-groblja-u-gnjilanu-ostecena-ograda-sahranjena-tri-lica-islamske-veroispovesti/"
+    ],
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/drustvo/6118705/eparhija-rasko-prizrenska-na-pravoslavnom-groblju-u-gnjilanu-sahranjene-tri-osobe-islamske-veroispovesti.html"
+    ],
+    [
+     "„Косово онлајн“",
+     "https://www.kosovo-online.com/vesti/drustvo/eparhija-rasko-prizrenska-zahteva-hitnu-obustavu-daljih-sahrana-na-spornom-delu"
+    ],
+    [
+     "„Косова инфо“",
+     "https://kosova.info/gjilan-murseli-kundershton-vendimin-per-varrosjen-e-myslimaneve-ne-hapesiren-e-varrezave-ortodokse-serbe/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Gjilan%2C.jpg/960px-Gjilan%2C.jpg",
+    "opis": "Гњилане",
+    "snimljeno": "9. април 2013",
+    "autor": "Toksave",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Gjilan,.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "9.45"
+  },
+  {
    "id": "cg-glasanje",
    "rubrika": "srpske-zemlje",
    "odeljak": "crna-gora",
@@ -806,6 +872,142 @@
     "arhivska": true
    },
    "objavljeno": "8.01"
+  },
+  {
+   "id": "mei-ta",
+   "rubrika": "ekonomija",
+   "naslov": "Синдикат: „Меи Та“ 1. фебруара затвара фабрику у Баричу",
+   "podnaslov": "Без посла би остало 800 до 900 људи. Синдикат каже да се затварање још може избећи.",
+   "telo": [
+    "„Меи Та“, произвођач делова за аутомобиле из НР Кине, спрема се да 1. фебруара затвори фабрику у Баричу. То тврди Драган Тодоровић, потпредседник Савеза самосталних синдиката Србије, после разговора са управом у понедељак. Од око 1.100 радника, између 800 и 900 постало би вишак, уз отпремнине.",
+    {
+     "t": "pasus",
+     "tekst": "Фабрика је тешко оштећена у експлозији у суседној „Првој искри“ и налази се у такозваној црвеној зони, где је приступ забрањен, па компанија још не може да уђе у погоне. Управа, према синдикату, страхује да ће киша уништити оно што је остало исправно. Машине би се преселиле у погоне у НР Кини, Индији и Немачкој.",
+     "veze": [
+      [
+       "експлозији у суседној „Првој искри“",
+       "001/baric"
+      ]
+     ]
+    },
+    "У јануару би сви радници били на принудном одсуству, са 60 одсто плате. Децембарску плату требало би да добију у пуном износу. За плате месечно треба око два милиона евра.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Затварање још није коначно"
+    },
+    "Тодоровић каже да се одлазак и отпуштања могу избећи ако се управа и Влада договоре о помоћи. Савез самосталних синдиката Београда тражи хитан састанак и програм помоћи за целу индустријску зону, у којој, како наводи, ради око 2.000 људи.",
+    "Саопштење саме компаније о одласку нисмо нашли, а ни одговор Владе. Од државе је „Меи Та“ добила 14 хектара земље и субвенције од 21 милион евра по уговору из 2015. и 11,2 милиона по уговору из 2019, наводе „Време“ и „Нова економија“."
+   ],
+   "izvor": "Бизнис.рс, РТС, Н1, „Време“, „Нова економија“, преко портала 021",
+   "adrese": [
+    [
+     "Бизнис.рс",
+     "https://biznis.rs/vesti/srbija/mei-ta-najavila-odlazak-iz-srbije-900-radnika-tehnoloski-visak/"
+    ],
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/ekonomija/6118600/meita-fabrika-baric-obrenovac-odlazak-radnici.html"
+    ],
+    [
+     "Н1",
+     "https://n1info.rs/biznis/savez-samostalnih-sindikata-beograda-hitno-pronaci-resenje-za-opstanak-fabrike-mei-ta-u-baricu/"
+    ],
+    [
+     "„Време“",
+     "https://vreme.com/ekonomija/milionske-subvencije-pa-odlazak-mei-ta-najavila-zatvaranje-fabrike-u-srbiji/"
+    ],
+    [
+     "„Нова економија“, преко портала 021",
+     "https://www.021.rs/info/srbija/466477/kompanija-mei-ta-posle-eksplozije-u-baricu-odlazi-iz-srbije-sta-je-dobila-od-drzave"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Sava_by_Bari%C4%8D_IMG_0801.jpg/960px-Sava_by_Bari%C4%8D_IMG_0801.jpg",
+    "opis": "Барич и Сава из ваздуха",
+    "snimljeno": "17. септембар 2015",
+    "autor": "Bjoertvedt",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0801.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "9.45"
+  },
+  {
+   "id": "rzs-inflacija",
+   "rubrika": "ekonomija",
+   "naslov": "РЗС исправио процену: годишња инфлација 4,6, а не 2,8 одсто",
+   "najava": "Децембарске цене су више за 4,6 одсто него пре годину дана, а просек године за 3,1.",
+   "telo": [
+    "Годишња инфлација у Србији у 2026. процењена је на 4,6 одсто, пише у исправљеном саопштењу Републичког завода за статистику (РЗС). У првом издању, објављеном истог дана, у среду, стајало је 2,8 одсто, и тај податак су пренели поједини медији.",
+    "Бројка показује колико су цене у децембру ове године више него у децембру прошле. Кад се пореде просеци целе године, раст цена је 3,1 одсто. Коначан податак за децембар излази 12. јануара.",
+    {
+     "t": "tabela",
+     "naslov": "Процене РЗС-а за 2026. у односу на 2025.",
+     "redovi": [
+      [
+       "Просечна нето зарада",
+       "+11,2 одсто, реално +7,9"
+      ],
+      [
+       "Пољопривреда",
+       "+10,1 одсто"
+      ],
+      [
+       "Индустрија",
+       "+0,8 одсто"
+      ],
+      [
+       "Грађевинарство",
+       "−6,4 одсто, реално"
+      ],
+      [
+       "Трговина на мало",
+       "+6,8 одсто, реално"
+      ],
+      [
+       "Извоз, у еврима",
+       "+10,3 одсто"
+      ],
+      [
+       "Увоз, у еврима",
+       "+7,5 одсто"
+      ]
+     ],
+     "izvor": "Извор: РЗС, исправљено издање од 30. децембра. Без података за Косово и Метохију."
+    },
+    "У трећем кварталу стопа запослености била је 51 одсто, а незапослености 7,7 одсто."
+   ],
+   "izvor": "РЗС, Бизнис.рс, Н1, 013 Инфо",
+   "adrese": [
+    [
+     "РЗС",
+     "https://publikacije.stat.gov.rs/G2026/pdf/G20261346.pdf"
+    ],
+    [
+     "Бизнис.рс",
+     "https://biznis.rs/vesti/rzs-procenjena-godisnja-stopa-inflacije-u-srbiji-46-odsto-u-2026/"
+    ],
+    [
+     "Н1",
+     "https://n1info.rs/biznis/inflacija-46-odsto-u-2026-procene-godisnjih-ekonomskih-kretanja-po-zvanicnoj-statistici"
+    ],
+    [
+     "013 Инфо",
+     "https://013info.rs/srbija/inflacija-28-odsto-zaposlenost-51-odsto-rzs-objavio-ekonomske-procene-za-2026/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gradska_pijaca_Blok_44%2C_Beograd_%28Srbija%29.jpg/960px-Gradska_pijaca_Blok_44%2C_Beograd_%28Srbija%29.jpg",
+    "opis": "Пијаца у Блоку 44 на Новом Београду",
+    "snimljeno": "23. август 2022",
+    "autor": "Petar Milošević",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Gradska_pijaca_Blok_44,_Beograd_(Srbija).jpg",
+    "arhivska": true
+   },
+   "objavljeno": "9.45"
   },
   {
    "id": "minimalac",
