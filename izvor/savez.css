@@ -423,6 +423,7 @@ th { font-weight: 500; } tbody th { white-space: nowrap; }
 .stranica > figure { margin: var(--space-lg) 0; }
 .stranica > figure:first-child { margin-top: 0; }
 .tekst > .lista { max-width: 62ch; margin-top: var(--space-md); }
+.tekst > .lista + p { margin-top: var(--space-md); }
 .lista li { padding-left: var(--space-lg); position: relative; }
 .lista li + li { margin-top: var(--space-xs); }
 .lista li::before { content: ""; position: absolute; left: 0; top: 0.78em; width: var(--space-sm); border-top: 2px solid var(--color-mark); }
