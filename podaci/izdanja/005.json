@@ -124,6 +124,10 @@
   "„Кашмир лајф“",
   "„Курир“",
   "AFTERIMAGE",
+  "Влада Србије",
+  "„Телеграф“",
+  "„Јуропијан вестерн Балканс“",
+  "„Савремена политика“",
   "РХМЗ",
   "Народна банка Србије"
  ],
@@ -1021,6 +1025,70 @@
     "arhivska": true
    },
    "objavljeno": "11.43"
+  },
+  {
+   "id": "eu-225-miliona",
+   "rubrika": "ekonomija",
+   "naslov": "Европска комисија најавила Србији више од 225 милиона евра у јануару",
+   "najava": "Новац је везан за реформе, а већи део тог фонда су кредити. Влада каже да је испунила још три обавезе.",
+   "telo": [
+    "Србија би у јануару требало да добије више од 225 милиона евра из фонда ЕУ за реформе. Исплату је 17. децембра у Београду најавила Урсула фон дер Лајен, председница Европске комисије, а Влада Србије у техничком мандату данас је поздравила ту најаву.",
+    "Новац је за други, трећи и четврти захтев за исплату, које је Србија поднела у јулу 2025, јануару 2026. и јулу 2026. Пети захтев подноси се до 15. јануара.",
+    "Влада наводи и да је крајем децембра испунила још три обавезе, вредне укупно више од 30 милиона евра. Усвојила је две уредбе из области информационо-комуникационих технологија и изменила свој Пословник. Да ли је то довољно, оцењује Европска комисија.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Да ли је то поклон или кредит"
+    },
+    "У фонду има и једног и другог. Србији је из њега намењено до 1,58 милијарди евра, а већи део су повољни кредити, који се враћају. Мањи део је бесповратан. Како се дели најављених 225 милиона, у изворима нисмо нашли.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта је Реформска агенда"
+    },
+    "То је списак од 98 реформи које се Србија обавезала да спроведе. Свака носи одређени износ, а новац стиже тек кад Европска комисија потврди да је посао урађен. За реформу која касни постоји додатни рок, такозвани грејс-период. Кад и он истекне, тај новац је изгубљен. За најстарије обавезе, из 2024, истиче данас.",
+    "Србија је досад добила 167,5 милиона евра. Марко Тодоровић, истраживач београдског Центра за европске политике, рекао је раније овог месеца да је због реформи које нису спроведене на време трајно изгубила око 265 милиона."
+   ],
+   "izvor": "Влада Србије, „Телеграф“, „Данас“, „Новости“, „Јуропијан вестерн Балканс“, „Савремена политика“, „Косово онлајн“",
+   "adrese": [
+    [
+     "Влада Србије",
+     "https://www.srbija.gov.rs/vest/1016001"
+    ],
+    [
+     "„Телеграф“",
+     "https://politika.telegraf.rs/4461314-poslednja-sednica-vlade-u-2026-ispunjena-3-koraka-iz-reformske-agende-u-januaru-od-eu-stize-225-miliona-evra"
+    ],
+    [
+     "„Данас“",
+     "https://www.danas.rs/vesti/politika/vlada-pozdravila-najavu-ek-o-isplati-225-miliona-evra-srbiji/"
+    ],
+    [
+     "„Новости“",
+     "https://www.novosti.rs/vesti/politika/1681781/fon-der-lajen-225-miliona-evra-srbiji-zato-sto-dogodile-neophodne-reforme-znate-gde-stoji-kada-rec-ukrajini"
+    ],
+    [
+     "„Јуропијан вестерн Балканс“",
+     "https://europeanwesternbalkans.com/2026/12/11/new-serbian-government-can-prevent-further-losses-from-the-growth-plan/"
+    ],
+    [
+     "„Савремена политика“",
+     "https://savremenapolitika.com/za-koje-reforme-je-srbija-dobila-novac-iz-plana-rasta-a-za-koje-nije/"
+    ],
+    [
+     "„Косово онлајн“",
+     "https://www.kosovo-online.com/vesti/politika/kako-i-pod-kojim-uslovima-ce-se-koristiti-skoro-16-milijardi-evra-iz-plana-rasta-za"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg/960px-Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg",
+    "opis": "Седиште Европске комисије у Бриселу",
+    "snimljeno": "8. август 2020",
+    "autor": "Trougnouf (Benoit Brummer)",
+    "licenca": "CC BY 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
+    "arhivska": true
+   },
+   "objavljeno": "13.41"
   },
   {
    "id": "mei-ta",
