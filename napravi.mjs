@@ -201,6 +201,8 @@ const VERZIJA = (() => { const h = createHash('sha256');
   const idi = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) { const p = path.join(d, f.name); if (f.isDirectory()) idi(p); else h.update(f.name).update(fs.readFileSync(p)); } };
   idi(path.join(K, 'izvor')); idi(path.join(K, 'podaci')); return h.digest('hex').slice(0, 10); })();
 const e = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// Наслов: „РТС-а“ и слично не сме да се преломи на цртици.
+const en = (s) => e(s).replace(/[\p{L}\d]+-(?:а|у|ом|е|ови|има)(?!\p{L})/gu, '<span class="nb">$&</span>');
 /* Адреса листа у тексту постаје веза. {posta} у podaci/stranice.json је адреса из list.json */
 const saPostom = (s) => { const m = LIST.elektronskaAdresa, t = e(s).replaceAll('{posta}', m); return m ? t.replaceAll(m, `<a href="mailto:${m}">${m}</a>`) : t; };
 const MESECI = 'јануар фебруар март април мај јун јул август септембар октобар новембар децембар'.split(' ');
@@ -328,7 +330,7 @@ const najnovije = (b) => {
   return b.vesti.filter((v) => v.rubrika !== 'vreme' && !(traje && (v === glavna || ZABAVA.includes(v.rubrika)))).sort((x, y) => minuti(sat(y)) - minuti(sat(x))).slice(0, NAJNOVIJIH).map((v) => ({ v, sat: sat(v) }));
 };
 const napomena = (b) => { const p = [...b.vesti.flatMap((v) => [v.objavljeno, v.izmenjeno]), b.svetinja?.objavljeno, b.svetinja?.izmenjeno, b.naslovna.prikaz?.izmenjeno].filter(Boolean).sort((x, y) => minuti(y) - minuti(x))[0]; return `${b === NAJNOVIJE ? 'Издање се допуњава током дана, последња' : 'Последња'} измена у ${p}.`; };
-const veza = (b, v, n) => `<h${n}><a href="${u(vestPut(b, v))}">${e(v.naslov)}</a></h${n}>`;
+const veza = (b, v, n) => `<h${n}><a href="${u(vestPut(b, v))}">${en(v.naslov)}</a></h${n}>`;
 /* Фотографије се не чувају у репоу: адреса води на Викимедијину оставу. Ако се слика не учита, на њено место долази графика у боји листа.
    Аутор и лиценца стоје испод сваке, а ко није са самог догађаја носи ознаку архивске */
 const grafika = (v) => { const t = v.grafika || mestoVesti(v).ime; return `<div class="grafika${t.length > 8 ? ' duga' : t.length > 3 ? ' srednja' : ''}" aria-hidden="true"><b>${e(t)}</b>${v.grafika ? `<span>${mestoVesti(v).ime}</span>` : ''}</div>`; };
@@ -414,7 +416,7 @@ ${b.svetinja ? `<section class="grupa" id="r-svetinja">${linija}<h2><a href="${u
     const jos = [...uRubrici.filter((x) => x.odeljak === v.odeljak), ...uRubrici.filter((x) => x.odeljak !== v.odeljak)].slice(0, 6); // прво из истог одељка
     dodaj(vestPut(b, v), v.naslov, najava(v), `
 <div class="container clanak">
-  <article><h1>${e(v.naslov)}</h1>${v.podnaslov ? `<p class="podnaslov">${e(v.podnaslov)}</p>` : ''}
+  <article><h1>${en(v.naslov)}</h1>${v.podnaslov ? `<p class="podnaslov">${e(v.podnaslov)}</p>` : ''}
     <p class="potpis sitno">${r.vanMenija ? '' : `<a href="${u(r.put)}">${r.ime}</a>`}${[od, ...(v.kraj || []).map((id) => SVE_STRANE_ODELJAKA[id])].filter(Boolean).map((o) => `<a href="${u(o.put)}">${o.ime}</a>`).join('')}<a href="${u('depesa/' + br(b))}">Издање бр. ${br(b)}</a>${vremeTag(b, v, `${datum(b.datum, false)} у ${v.objavljeno}`)}${v.izmenjeno ? `<span>Измењено у ${v.izmenjeno}</span>` : ''}${potpis(v)}</p>
     ${saIshodom(b, v) ? pobednici(saIshodom(b, v)) : slika(v, { prva: true })}
     <div class="tekst">${v.telo.map((d) => deo(d)).join('')}</div>${izvor(v)}${v.rubrika === 'vreme' ? '' : `<p class="bez-terena sitno">${e(v.izjave ? LIST.napomenaIzjave : LIST.napomenaVest)}</p>`}</article>
