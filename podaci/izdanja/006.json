@@ -89,6 +89,7 @@
   "„Независне новине“",
   "„Херцеговина.инфо“",
   "„Албеу“",
+  "Фонд ПИО",
   "РХМЗ",
   "Народна банка Србије"
  ],
@@ -622,6 +623,59 @@
     "arhivska": true
    },
    "objavljeno": "9.42"
+  },
+  {
+   "id": "penzija-zene",
+   "rubrika": "ekonomija",
+   "naslov": "Од данас жене у пензију са 64 године и два месеца",
+   "najava": "Граница расте по два месеца годишње, до 65 година у 2032. За мушкарце нема промене.",
+   "telo": [
+    "За старосну пензију женама од данас треба 64 године и два месеца живота и најмање 15 година стажа. До јуче су биле довољне 64 године. То је саопштио Фонд ПИО, Републички фонд за пензијско и инвалидско осигурање.",
+    {
+     "t": "lista",
+     "stavke": [
+      "Жене: 64 године и два месеца живота, најмање 15 година стажа",
+      "Мушкарци: без промене, 65 година живота и најмање 15 година стажа",
+      "И жене и мушкарци: са 45 година стажа, без обзира на године живота"
+     ]
+    },
+    "Граница за жене расте по два месеца годишње. У 2032. стиже до 65 година и тада се изједначава са мушкарцима.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Ко је услов испунио прошле године"
+    },
+    "Фонд каже да нови услови важе за све захтеве поднете од данас. За пензију по старим условима радни однос је морао да престане до 30. децембра, а захтев да буде предат до 31. децембра. Да ли постоји изузетак за жене које су 64 године напуниле у 2026, а захтев нису предале, саопштење не објашњава."
+   ],
+   "izvor": "Фонд ПИО, РТВ, „Новости“, „Курир“",
+   "adrese": [
+    [
+     "Фонд ПИО",
+     "https://www.pio.rs/sr/vesti/novi-uslovi-za-odlazak-u-penziju"
+    ],
+    [
+     "РТВ",
+     "https://www.rtv.rs/sr_ci/ekonomija/rok-za-zahteve-za-odlazak-u-penziju-po-uslovima-u-2026.-do-31.-decembra_1770207.html"
+    ],
+    [
+     "„Новости“",
+     "https://www.novosti.rs/ekonomija/vesti/1681178/nova-pravila-odlazak-penziju-2027-godine-pomera-starosna-granica-zene"
+    ],
+    [
+     "„Курир“",
+     "https://biznis.kurir.rs/penzioner/10187407/promena-uslova-za-penziju-zena-od-2027-godine"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/B%C4%9Blehrad%2C_Kalemegdan%2C_%C3%BAnorov%C3%A1_mlha_II.jpg/960px-B%C4%9Blehrad%2C_Kalemegdan%2C_%C3%BAnorov%C3%A1_mlha_II.jpg",
+    "opis": "Калемегдан у Београду зими",
+    "snimljeno": "22. фебруар 2012",
+    "autor": "Aktron",
+    "licenca": "CC BY 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:B%C4%9Blehrad,_Kalemegdan,_%C3%BAnorov%C3%A1_mlha_II.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "15.41"
   },
   {
    "id": "vreme",
