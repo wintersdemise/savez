@@ -90,6 +90,7 @@
   "„Херцеговина.инфо“",
   "„Албеу“",
   "Фонд ПИО",
+  "„Јужне вести“",
   "РХМЗ",
   "Народна банка Србије"
  ],
@@ -201,6 +202,40 @@
     "arhivska": true
    },
    "objavljeno": "7.50"
+  },
+  {
+   "id": "merosina",
+   "rubrika": "srbija",
+   "odeljak": "centralna-srbija",
+   "naslov": "Код Мерошине ножем повређена тројица младића, двојица осумњичена и ухапшена",
+   "najava": "Младићи су на кућном лечењу. Осумњичени су заустављени у Нишу.",
+   "telo": [
+    "Тројица младића, од 19, 20 и 21 године, повређена су ножем ноћас испред угоститељског објекта код Мерошине, на југу Србије. Лечени су у Универзитетском клиничком центру у Нишу и пуштени на кућно лечење.",
+    "Полиција наводи да су двојица осумњичених после напада отишла колима и да су убрзо заустављена и ухапшена у Нишу. Сумњиче се за покушај убиства, а ухапшени су по налогу Вишег јавног тужилаштва у Прокупљу. Могу да буду задржани до 48 сати, а затим ће бити приведени тужилаштву.",
+    "Шта је претходило нападу, у изворима не пише. Сви подаци су из саопштења полиције, а изјаву осумњичених или њихове одбране нисмо нашли."
+   ],
+   "izvor": "РТС, „Јужне вести“",
+   "adrese": [
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/hronika/6119354/merosina-mladici-povrede-.html"
+    ],
+    [
+     "„Јужне вести“",
+     "https://www.juznevesti.com/hronika/dvojica-muskaraca-uhapsena-zbog-ubistva-u-pokusaju-u-merosini-nozem-povredili-trojicu-mladica-ispred-lokala/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/PK_sa_Savicevca1.jpg/960px-PK_sa_Savicevca1.jpg",
+    "opis": "Поглед на Прокупље, где је надлежно тужилаштво",
+    "snimljeno": "април 2009",
+    "autor": "CrniBombarder!!!",
+    "licenca": "CC BY-SA 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:PK_sa_Savicevca1.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "17.40"
   },
   {
    "id": "prve-bebe-2027",
