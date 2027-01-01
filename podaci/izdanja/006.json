@@ -3,11 +3,11 @@
  "datum": "2027-01-01",
  "mesto": "Београд и Косовска Митровица",
  "naslovna": {
-  "glavna": "zamena-beba",
+  "glavna": "nova-2027",
   "istaknute": [
-   "nova-2027",
    "razmena-350",
-   "gervala-bojkot"
+   "gervala-bojkot",
+   "putarine-2027"
   ]
  },
  "misao": {
@@ -91,6 +91,37 @@
  ],
  "vesti": [
   {
+   "id": "nova-2027",
+   "rubrika": "srbija",
+   "naslov": "Данас почиње 2027.",
+   "najava": "За нас је то само померање сата. Нову годину дочекујемо 14. јануара.",
+   "telo": [
+    "По грегоријанском календару данас почиње 2027. година. За нас је то само померање сата. Нову годину дочекујемо 14. јануара."
+   ],
+   "izvor": "„Новости“, „СОКОпрес“",
+   "adrese": [
+    [
+     "„Новости“",
+     "https://nportal.novosti.rs/sr/vest/99966/zanimljivosti/viral/zasto-slavimo-srpsku-novu-godinu-ovo-je-razlog"
+    ],
+    [
+     "„СОКОпрес“",
+     "https://sokobanjapress.com/docekujemo-novu-godinu-po-julijanskom-kalendaru/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Terazije_Beograd_PKIC_87.jpg/960px-Terazije_Beograd_PKIC_87.jpg",
+    "opis": "Теразије и хотел „Москва“ у Београду",
+    "snimljeno": "26. јун 2022",
+    "autor": "Thruserbia",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Terazije_Beograd_PKIC_87.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.50"
+  },
+  {
    "id": "zamena-beba",
    "rubrika": "srbija",
    "odeljak": "beograd",
@@ -130,37 +161,6 @@
     "licenca": "CC BY-SA 2.0",
     "licencaVeza": "https://creativecommons.org/licenses/by-sa/2.0/",
     "izvorVeza": "https://commons.wikimedia.org/wiki/File:Serbia-0364_-_Entering_Belgrade_(7364768160).jpg",
-    "arhivska": true
-   },
-   "objavljeno": "7.50"
-  },
-  {
-   "id": "nova-2027",
-   "rubrika": "srbija",
-   "naslov": "Данас почиње 2027.",
-   "najava": "За нас је то само померање сата. Нову годину дочекујемо 14. јануара.",
-   "telo": [
-    "По грегоријанском календару данас почиње 2027. година. За нас је то само померање сата. Нову годину дочекујемо 14. јануара."
-   ],
-   "izvor": "„Новости“, „СОКОпрес“",
-   "adrese": [
-    [
-     "„Новости“",
-     "https://nportal.novosti.rs/sr/vest/99966/zanimljivosti/viral/zasto-slavimo-srpsku-novu-godinu-ovo-je-razlog"
-    ],
-    [
-     "„СОКОпрес“",
-     "https://sokobanjapress.com/docekujemo-novu-godinu-po-julijanskom-kalendaru/"
-    ]
-   ],
-   "slika": {
-    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Terazije_Beograd_PKIC_87.jpg/960px-Terazije_Beograd_PKIC_87.jpg",
-    "opis": "Теразије и хотел „Москва“ у Београду",
-    "snimljeno": "26. јун 2022",
-    "autor": "Thruserbia",
-    "licenca": "CC BY-SA 4.0",
-    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Terazije_Beograd_PKIC_87.jpg",
     "arhivska": true
    },
    "objavljeno": "7.50"
