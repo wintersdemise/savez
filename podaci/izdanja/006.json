@@ -86,6 +86,9 @@
   "„Аксиос“",
   "„Ујнет“",
   "Ал Џазира",
+  "„Независне новине“",
+  "„Херцеговина.инфо“",
+  "„Албеу“",
   "РХМЗ",
   "Народна банка Србије"
  ],
@@ -322,6 +325,82 @@
     "arhivska": true
    },
    "objavljeno": "7.50"
+  },
+  {
+   "id": "jahorina",
+   "rubrika": "srpske-zemlje",
+   "odeljak": "republika-srpska",
+   "naslov": "На Јахорини преминуо петнаестогодишњак из Хрватске, узрок се утврђује",
+   "najava": "Случај води тужилаштво у Источном Сарајеву.",
+   "telo": [
+    "На Јахорини је синоћ преминуо петнаестогодишњи држављанин Хрватске.",
+    "Олимпијски центар „Јахорина“, који води скијалиште, рекао је за Срну, новинску агенцију Републике Српске, да је дечак био на ноћном скијању са родитељима и да је доживео срчани удар. Полиција тај узрок није потврдила. Весна Јосиповић, портпарол Полицијске управе Источно Сарајево, рекла је само да је реч о хрватском држављанину.",
+    "Полицији је пријављено у 21.20, наводи Министарство унутрашњих послова Републике Српске. Узрок и околности утврђује Окружно јавно тужилаштво у Источном Сарајеву.",
+    "Центар каже да због лошег времена и црвеног упозорења није организовао посебно новогодишње скијање и да је дечак преминуо током редовног ноћног скијања."
+   ],
+   "izvor": "„Новости“, „Независне новине“ (Република Српска), „Херцеговина.инфо“ (БиХ)",
+   "adrese": [
+    [
+     "„Новости“",
+     "https://www.novosti.rs/republika-srpska/vesti/1686131/dete-preminulo-tokom-skijanja-tragedija-jahorini"
+    ],
+    [
+     "„Независне новине“ (Република Српска)",
+     "https://www.nezavisne.com/novosti/hronika/MUP-RS-se-oglasio-o-smrti-djeteta-na-ahorini/999759"
+    ],
+    [
+     "„Херцеговина.инфо“ (БиХ)",
+     "https://www.hercegovina.info/vijesti/crna-kronika/policija-o-tragediji-na-jahorini-preminuo-je-petnaestogodisnji-djecak-iz-hrvatske/268209/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Jahorina_mountain_2017.jpg/960px-Jahorina_mountain_2017.jpg",
+    "opis": "Јахорина зими",
+    "snimljeno": "21. децембар 2017",
+    "autor": "Micki",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Jahorina_mountain_2017.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "13.41"
+  },
+  {
+   "id": "tirana-protest",
+   "rubrika": "region",
+   "naslov": "Албанија: водени топ на демонстранте у Тирани у новогодишњој ноћи",
+   "najava": "Поворка је после поноћи стигла пред кабинет премијера. Демонстранти траже оставку владе.",
+   "telo": [
+    "Полиција у Тирани употребила је водени топ против демонстраната који су у новогодишњој ноћи дошли пред зграду владе Албаније. Поворка је после поноћи кренула са Скендербеговог трга ка кабинету премијера Едија Раме.",
+    "Око 1.25 петарде су полетеле ка згради и полицијском кордону. Албански портал „Албеу“ пише да су их бацали демонстранти. Локални медији јављају и о сукобима са полицијом. Протест је завршен око 2.30. Података о повређенима и ухапшенима у изворима нема.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Зашто протестују"
+    },
+    "Протести трају од 31. маја 2026. Почели су због луксузног туристичког комплекса у заштићеном подручју код Нарте и Зверњеца, који се повезује са Џаредом Кушнером, зетом председника САД. Касније су се проширили на корупцију и начин на који се земља води, па се сада тражи оставка владе."
+   ],
+   "izvor": "„Новости“, „Албеу“ (Албанија)",
+   "adrese": [
+    [
+     "„Новости“",
+     "https://www.novosti.rs/planeta/svet/1686130/tirana-protest-nova-godina-albanija-edi-rama-najnovije-vesti"
+    ],
+    [
+     "„Албеу“ (Албанија)",
+     "https://albeu.com/english/protest-moves-to-the-prime-ministers-office-as-fireworks-are-thrown-and-police-use-water-cannons/1161505/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Tirana_-_Skanderbeg_Square_by_night.JPG/960px-Tirana_-_Skanderbeg_Square_by_night.JPG",
+    "opis": "Скендербегов трг у Тирани ноћу",
+    "snimljeno": "17. август 2014",
+    "autor": "Pudelek",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Tirana_-_Skanderbeg_Square_by_night.JPG",
+    "arhivska": true
+   },
+   "objavljeno": "13.41"
   },
   {
    "id": "razmena-350",
