@@ -1,0 +1,1691 @@
+{
+ "broj": 6,
+ "datum": "2027-01-01",
+ "mesto": "Београд и Косовска Митровица",
+ "naslovna": {
+  "glavna": "zamena-beba",
+  "istaknute": [
+   "nova-2027",
+   "razmena-350",
+   "gervala-bojkot"
+  ]
+ },
+ "misao": {
+  "citat": "Све је туђе, Луцилије, само је време наше.",
+  "autor": "Сенека",
+  "delo": "Писма Луцилију",
+  "mesto": "1, 3",
+  "prevod": "Савез"
+ },
+ "kurs": {
+  "broj": 251,
+  "od": "2026-12-31",
+  "valute": {
+   "EUR": [
+    1,
+    117.4335
+   ],
+   "USD": [
+    1,
+    110.8595
+   ],
+   "CHF": [
+    1,
+    127.382
+   ],
+   "GBP": [
+    1,
+    140.7232
+   ],
+   "BAM": [
+    1,
+    60.0428
+   ],
+   "RUB": [
+    1,
+    1.3198
+   ],
+   "CNY": [
+    1,
+    16.6273
+   ],
+   "JPY": [
+    100,
+    68.2475
+   ]
+  },
+  "izvor": "Народна банка Србије"
+ },
+ "izvori": [
+  "РТС",
+  "„Жиг инфо“",
+  "„Новости“",
+  "„СОКОпрес“",
+  "Б92",
+  "„Република“",
+  "„Курир“",
+  "„Хепи“",
+  "„Косово онлајн“",
+  "„Уна“",
+  "Бета",
+  "„Антена М“",
+  "„Тајпеј тајмс“",
+  "„Глинер“",
+  "Си-Би-Ес",
+  "„Трибјун“",
+  "„Бернама“",
+  "„24 седам“",
+  "Норвешки метеоролошки институт",
+  "Републички завод за заштиту споменика културе",
+  "„Она“",
+  "„Београд бит“",
+  "„Манастири.рс“",
+  "РХМЗ",
+  "Народна банка Србије"
+ ],
+ "vesti": [
+  {
+   "id": "zamena-beba",
+   "rubrika": "srbija",
+   "odeljak": "beograd",
+   "naslov": "Клиника „Народни фронт“: две бебе замењене при отпусту, случај је решен",
+   "podnaslov": "Догодило се 28. децембра. Клиника каже да је било ненамерно и без последица, али не објашњава како је до замене дошло.",
+   "telo": [
+    "Две бебе замењене су 28. децембра при отпусту из Гинеколошко-акушерске клинике „Народни фронт“ у Београду. То је саопштила сама клиника и навела да је случај решен без последица.",
+    "По саопштењу, догодило се између 14.30 и 15.30, кад су мајке са бебама излазиле из болнице. Клиника замену назива ненамерном.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Како теку провере при отпусту"
+    },
+    "Мајка и беба, наводи клиника, носе наруквице са истим бројем и подацима мајке. Медицинска сестра податке чита наглас, а мајка их потврђује. Клиника тврди да су и овог пута обе мајке потврдиле податке, а да је неслагање примећено тек касно увече, код куће.",
+    "За брзо решење клиника захваљује Министарству унутрашњих послова и његовом стручном тиму. Каже да ће она и државни органи наставити да поступају у оквиру својих надлежности.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта није речено"
+    },
+    "Клиника не објашњава како је до замене дошло ни да ли ће неко одговарати. Изјаву Министарства здравља до закључења броја нисмо нашли."
+   ],
+   "izvor": "РТС, „Жиг инфо“",
+   "adrese": [
+    [
+     "РТС",
+     "https://www.rts.rs/vesti/drustvo/6119053/gak-narodni-front-zamena-beba.html"
+    ],
+    [
+     "„Жиг инфо“",
+     "https://ziginfo.rs/crna-hronika/dve-bebe-zamenjene-prilikom-otpusta-iz-gak-narodni-front-slucaj-resen-hitno-uz-reakciju-policije/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Serbia-0364_-_Entering_Belgrade_%287364768160%29.jpg/960px-Serbia-0364_-_Entering_Belgrade_%287364768160%29.jpg",
+    "opis": "Савски венац у Београду, поглед са Саве на Немањину улицу",
+    "snimljeno": "3. мај 2012",
+    "autor": "Dennis G. Jarvis",
+    "licenca": "CC BY-SA 2.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Serbia-0364_-_Entering_Belgrade_(7364768160).jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.50"
+  },
+  {
+   "id": "nova-2027",
+   "rubrika": "srbija",
+   "naslov": "Данас почиње 2027.",
+   "najava": "За нас је то само померање сата. Нову годину дочекујемо 14. јануара.",
+   "telo": [
+    "По грегоријанском календару данас почиње 2027. година. За нас је то само померање сата. Нову годину дочекујемо 14. јануара."
+   ],
+   "izvor": "„Новости“, „СОКОпрес“",
+   "adrese": [
+    [
+     "„Новости“",
+     "https://nportal.novosti.rs/sr/vest/99966/zanimljivosti/viral/zasto-slavimo-srpsku-novu-godinu-ovo-je-razlog"
+    ],
+    [
+     "„СОКОпрес“",
+     "https://sokobanjapress.com/docekujemo-novu-godinu-po-julijanskom-kalendaru/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Terazije_Beograd_PKIC_87.jpg/960px-Terazije_Beograd_PKIC_87.jpg",
+    "opis": "Теразије и хотел „Москва“ у Београду",
+    "snimljeno": "26. јун 2022",
+    "autor": "Thruserbia",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Terazije_Beograd_PKIC_87.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.50"
+  },
+  {
+   "id": "petarde-deca",
+   "rubrika": "srbija",
+   "naslov": "МУП: више деце повређено петардама у првом сату 2027. године",
+   "najava": "Повреде су пријављене у Лесковцу, Зајечару и Јагодини, а повређена деца лечена су и у Београду.",
+   "telo": [
+    "Више малолетника повредило се петардама и другом пиротехником у првом сату 2027. године, у Лесковцу, Зајечару и Јагодини. То је Танјугу рекло Министарство унутрашњих послова (МУП). Сви су се, наводи министарство, повредили сами, док су користили пиротехнику.",
+    "Повређене деце има и у Београду, а лечена су у Институту за мајку и дете. Колико их је укупно, колико имају година и колико су тешке повреде, у изворима не пише.",
+    "Према МУП-у, више од половине повређених пиротехником млађе је од 18 година."
+   ],
+   "izvor": "Б92, „Република“",
+   "adrese": [
+    [
+     "Б92",
+     "https://www.b92.net/info/hronika/298354/mup-u-prvom-satu-2027-godine-vise-dece-povredjeno-upotrebom-pirotehnike/vest"
+    ],
+    [
+     "„Република“",
+     "https://www.republika.rs/hronika/hronika/791504/mup-petarde-povredjena-deca-u-novoj-godini"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Wiki.Biseri_III_Trg_oslobo%C4%91enja_%28Zaje%C4%8Dar%29_613.jpg/960px-Wiki.Biseri_III_Trg_oslobo%C4%91enja_%28Zaje%C4%8Dar%29_613.jpg",
+    "opis": "Трг ослобођења у Зајечару",
+    "snimljeno": "21. мај 2023",
+    "autor": "Ванилица",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Wiki.Biseri_III_Trg_oslobo%C4%91enja_(Zaje%C4%8Dar)_613.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.50"
+  },
+  {
+   "id": "prve-bebe-2027",
+   "rubrika": "srbija",
+   "odeljak": "beograd",
+   "naslov": "Прве бебе рођене у Београду у 2027: дечак у Земуну и девојчица у „Народном фронту“",
+   "najava": "Дечак је рођен десет секунди после поноћи, а девојчица двадесет секунди за њим.",
+   "telo": [
+    "Десет секунди после поноћи у Клиничко-болничком центру Земун рођен је дечак, тежак 2.960 грама и дуг 52 центиметра. То је Танјугу рекла болница.",
+    "Двадесет секунди касније, у Гинеколошко-акушерској клиници „Народни фронт“, рођена је девојчица. Тешка је 3.550 грама, а дуга такође 52 центиметра."
+   ],
+   "izvor": "„Курир“, „Република“, „Хепи“",
+   "adrese": [
+    [
+     "„Курир“",
+     "https://www.kurir.rs/vesti/beograd/10208128/prva-beba-u-2027-godini-u-gak-narodni-front-rodjena-devojcica"
+    ],
+    [
+     "„Република“",
+     "https://www.republika.rs/vesti/drustvo/791502/prva-beba-2027-decak-kbc-zemun"
+    ],
+    [
+     "„Хепи“",
+     "https://happytv.rs/vesti/drustvo/prva-beba-u-kbc-zemun-2027/946983/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Nikolajevska_crkva_-_panorama_02.jpg/960px-Nikolajevska_crkva_-_panorama_02.jpg",
+    "opis": "Земун и Дунав, лево Николајевска црква",
+    "snimljeno": "13. октобар 2018",
+    "autor": "Miomir Magdevski",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Nikolajevska_crkva_-_panorama_02.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.50"
+  },
+  {
+   "id": "gervala-bojkot",
+   "rubrika": "srbija",
+   "odeljak": "kim",
+   "naslov": "Министар правде такозване владе у Приштини позива на бојкот робе из Србије",
+   "podnaslov": "Доника Гервала тражи да се не купују производи са бар-кодом 860.",
+   "telo": [
+    "Доника Гервала, министар правде у такозваној влади у Приштини, позвала је у четвртак да се не купује роба из Србије. „Бојкотујте бар-код 860“, пише у објави на Фејсбуку. Са 860 почињу бар-кодови фирми из Србије.",
+    "Гервала тај бојкот назива „одбацивањем економске зависности“ и тражи да се српским производима не да „ни један цент“. Каже да новац од њих помаже интересе уперене против Приштине, а позив повезује са ратом 1998. и 1999. Уместо српске, предлаже домаћу робу.",
+    "Ово је позив на друштвеној мрежи, а не одлука о забрани продаје. Реакцију Канцеларије за Косово и Метохију и привредника до закључења броја нисмо нашли."
+   ],
+   "izvor": "„Косово онлајн“, „Уна“",
+   "adrese": [
+    [
+     "„Косово онлајн“",
+     "https://www.kosovo-online.com/en/news/politics/gervala-calls-boycott-serbian-products-dont-give-them-single-cent-31-12-2026"
+    ],
+    [
+     "„Уна“",
+     "https://una.rs/vesti/ministarka-tzv-kosova-pozvala-na-bojkot-robe-iz-srbije-odbacimo-ekonomsku-zavisnost"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Green_Market_%28Tregu_i_Gjelb%C3%ABrt%29_in_Pristina%2C_2025_%283%29.jpg/960px-Green_Market_%28Tregu_i_Gjelb%C3%ABrt%29_in_Pristina%2C_2025_%283%29.jpg",
+    "opis": "Тезге код Зелене пијаце у Приштини",
+    "snimljeno": "29. август 2025",
+    "autor": "Bdx",
+    "licenca": "CC0",
+    "licencaVeza": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Green_Market_(Tregu_i_Gjelb%C3%ABrt)_in_Pristina,_2025_(3).jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.50"
+  },
+  {
+   "id": "cg-budzet-usvojen",
+   "rubrika": "srpske-zemlje",
+   "odeljak": "crna-gora",
+   "naslov": "Црна Гора усвојила буџет за 2027. са мањком од 539 милиона евра",
+   "podnaslov": "Гласала су 43 посланика. Опозиција није била на гласању и тврди да је мањак рекордан.",
+   "telo": [
+    {
+     "t": "pasus",
+     "tekst": "Скупштина Црне Горе усвојила је у четвртак буџет за 2027. За је гласало 43 од 81 посланика, а опозиција није била на гласању. О предлогу смо писали јуче.",
+     "veze": [
+      [
+       "О предлогу",
+       "005/cg-glasanje"
+      ]
+     ]
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "Приходи: 3,27 милијарди евра",
+      "Расходи: 3,81 милијарда евра",
+      "Мањак: око 539 милиона евра",
+      "Капитални буџет, за градњу и опрему: 304 милиона евра",
+      "Ново задуживање: 1,4 милијарде евра"
+     ]
+    },
+    "Мањак је, по агенцији Бета, шест одсто бруто домаћег производа. Министарство финансија је раније наводило 5,4 одсто.",
+    "Министар финансија Новица Вуковић рачуна на привредни раст од 6,1 одсто. Каже да ће програм „Евро модел“ подићи просечну плату са 1.040 на 1.400 евра. Од јануара се укида допринос за пензије.",
+    "Посланици Демократске партије социјалиста и Европског савеза тврде да је ово највећи мањак од обнове државности, већи и него у пандемијској 2020. По њима, буџет служи да владајућа већина добије нови мандат на изборима 2027. године."
+   ],
+   "izvor": "Бета, „Антена М“",
+   "adrese": [
+    [
+     "Бета",
+     "https://beta.rs/content/258643-skupstina-crne-gore-usvojila-budzet-za-2027-kojim-se-planiraju-nova-zaduzivanja-i-rekordni-deficit"
+    ],
+    [
+     "„Антена М“",
+     "https://www.antenam.net/clanak/skupstina-usvojila-budzet-za-2027-godinu"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Moj_grad_-_panoramio.jpg/960px-Moj_grad_-_panoramio.jpg",
+    "opis": "Подгорица, лево мост Миленијум",
+    "snimljeno": "22. јун 2011",
+    "autor": "ines lukic",
+    "licenca": "CC BY 3.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/3.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Moj_grad_-_panoramio.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.50"
+  },
+  {
+   "id": "razmena-350",
+   "rubrika": "svet",
+   "naslov": "Русија и Украјина размениле још по 350 заробљеника, примирје траје до вечерас",
+   "podnaslov": "За два дана вратило се 1.400 људи. Русија пријављује повреде примирја, а Харков једног погинулог.",
+   "telo": [
+    {
+     "t": "pasus",
+     "tekst": "Русија и Украјина размениле су у четвртак још по 350 заробљеника, у Белорусији. Са разменом од среде, кући се за два дана вратило 1.400 људи. Новогодишње примирје истиче вечерас у 22.01 по нашем времену.",
+     "veze": [
+      [
+       "Новогодишње примирје",
+       "005/primirje"
+      ]
+     ]
+    },
+    {
+     "t": "medjunaslov",
+     "tekst": "Ко шта тврди о примирју"
+    },
+    "Руско министарство одбране наводи 420 повреда и каже да је украјинска војска на појединим местима користила артиљерију и дронове.",
+    "Ихор Терехов, градоначелник Харкова, каже да је руски дрон погодио аутомобил и да је погинуо један човек.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Лгов: број погинулих порастао на 23"
+    },
+    "У руском граду Лгову, који је украјинска војска гађала пре почетка примирја, број погинулих порастао је на 23, тврди Александар Хинштејн, гувернер Курске области. Рањено је око 40 људи.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта следи"
+    },
+    "Нова размена, по 500 заробљеника са сваке стране, очекује се око 7. јануара, каже Давид Арахамија, шеф посланика владајуће странке у Украјини. Договорено је и примирје за православни Божић. Нови разговори најављени су за јануар у Абу Дабију."
+   ],
+   "izvor": "„Тајпеј тајмс“ (Тајван), „Глинер“ (Јамајка), Си-Би-Ес (САД)",
+   "adrese": [
+    [
+     "„Тајпеј тајмс“ (Тајван)",
+     "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870428"
+    ],
+    [
+     "„Глинер“ (Јамајка)",
+     "https://jamaica-gleaner.com/article/world-news/20270101/hundreds-more-prisoners-swapped-new-year-ceasefire"
+    ],
+    [
+     "Си-Би-Ес (САД)",
+     "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Airport_Gomel_September_2018.jpg/960px-Airport_Gomel_September_2018.jpg",
+    "opis": "Прилаз аеродрому у Гомељу, у Белорусији",
+    "snimljeno": "7. септембар 2018",
+    "autor": "Bsivko",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Airport_Gomel_September_2018.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.50"
+  },
+  {
+   "id": "kuba-upozorenje",
+   "rubrika": "svet",
+   "naslov": "Амбасада САД саветује Американцима да размисле о одласку са Кубе",
+   "najava": "Аеродром у Хавани ради и летови се враћају.",
+   "telo": [
+    {
+     "t": "pasus",
+     "tekst": "Амбасада САД у Хавани саветује Американцима на Куби да буду неупадљиви и да размисле о одласку. Стање описује као сложено и каже да може брзо да се промени. САД су пре неколико дана гађале циљеве на Куби, а Хавана тврди да преговора нема.",
+     "veze": [
+      [
+       "преговора нема",
+       "005/kuba-pregovori"
+      ]
+     ]
+    },
+    "Аеродром у Хавани ради и летови се враћају, па амбасада саветује да се размотре редовне линије.",
+    "Агенција Ројтерс јавља да америчке обавештајне службе нису нашле доказ да је Куба развила ракете које могу да погоде САД. Куба такве оптужбе одбацује."
+   ],
+   "izvor": "„Трибјун“ (Индија), „Бернама“ (Малезија)",
+   "adrese": [
+    [
+     "„Трибјун“ (Индија)",
+     "https://www.tribuneindia.com/news/world/us-embassy-in-cuba-advises-americans-to-consider-leaving-amid-security-concerns-after-us-strikes"
+    ],
+    [
+     "„Бернама“ (Малезија)",
+     "https://www.bernama.com/en/world/news.php?id=2653709"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Havana_Airport_Terminal_3.jpg/960px-Havana_Airport_Terminal_3.jpg",
+    "opis": "Аеродром „Хосе Марти“ у Хавани",
+    "snimljeno": "13. јануар 2019",
+    "autor": "Tacorontey",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Havana_Airport_Terminal_3.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.50"
+  },
+  {
+   "id": "vreme",
+   "rubrika": "vreme",
+   "naslov": "Данас киша слаби, у понедељак захлађење и снег у планинама",
+   "najava": "Сутра до 18 степени, а од недеље стиже хладнији ваздух са запада.",
+   "telo": [
+    {
+     "t": "tabela",
+     "redovi": [
+      [
+       "",
+       "Јутро, °C",
+       "Дан, °C",
+       "Какво ће бити"
+      ],
+      [
+       "Петак",
+       "1 до 11",
+       "8 до 13",
+       "киша са севера и запада ка истоку, после подне разведравање"
+      ],
+      [
+       "Субота",
+       "2 до 8",
+       "12 до 18",
+       "облачно и топло, на северу понегде киша, јак јужни ветар"
+      ],
+      [
+       "Недеља",
+       "6 до 12",
+       "5 до 15",
+       "на западу киша и захлађење, на југу и истоку још топло"
+      ],
+      [
+       "Понедељак",
+       "2 до 9",
+       "1 до 4",
+       "хладније, киша, суснежица и снег, у планинама снежни покривач"
+      ]
+     ]
+    },
+    "Киша јутрос са севера и запада стиже у централне крајеве, а до поднева и у остале. Од северозапада се после подне разведрава. У Београду ће бити до 12 степени.",
+    "Ветар увече скреће на јужни и ноћас јача. У недељу су у јужном Банату могући олујни удари, а по планинама ће већ почети снег. У понедељак снег може да се задржи и у нижим крајевима западне и југозападне Србије.",
+    {
+     "t": "gradovi",
+     "stanje": "у 6.19",
+     "od": 7,
+     "prognoza": {
+      "beograd": [
+       [
+        5.8,
+        10.2,
+        "",
+        "rain",
+        "partlycloudy",
+        "clearsky"
+       ],
+       [
+        6.7,
+        14.1,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        1.5,
+        12.4,
+        "cloudy",
+        "lightrain",
+        "lightrain",
+        "rain"
+       ],
+       [
+        0.5,
+        1.5,
+        "heavysleet",
+        "lightsleet",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "novi-sad": [
+       [
+        4.5,
+        9.5,
+        "",
+        "lightrainshowers",
+        "clearsky",
+        "fair"
+       ],
+       [
+        5.9,
+        14,
+        "partlycloudy",
+        "lightrain",
+        "rain",
+        "rain"
+       ],
+       [
+        1,
+        9.1,
+        "rain",
+        "rain",
+        "lightrain",
+        "rain"
+       ],
+       [
+        0.5,
+        1,
+        "heavysleet",
+        "sleet",
+        "cloudy",
+        "lightsleet"
+       ]
+      ],
+      "subotica": [
+       [
+        3.7,
+        9.3,
+        "",
+        "fair",
+        "clearsky",
+        "partlycloudy"
+       ],
+       [
+        1.5,
+        9.3,
+        "cloudy",
+        "lightrain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        1,
+        3.2,
+        "heavysleet",
+        "cloudy",
+        "cloudy",
+        "lightsleet"
+       ],
+       [
+        0.5,
+        1.1,
+        "heavysleet",
+        "sleet",
+        "lightsleet",
+        "sleet"
+       ]
+      ],
+      "sremska-mitrovica": [
+       [
+        4.1,
+        10.1,
+        "",
+        "partlycloudy",
+        "clearsky",
+        "lightrainshowers"
+       ],
+       [
+        4.5,
+        13.3,
+        "partlycloudy",
+        "rain",
+        "lightrain",
+        "lightrain"
+       ],
+       [
+        1.1,
+        10.8,
+        "lightrain",
+        "rain",
+        "lightrain",
+        "rain"
+       ],
+       [
+        0.4,
+        1.1,
+        "sleet",
+        "lightsleet",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "valjevo": [
+       [
+        4.1,
+        10.3,
+        "",
+        "rain",
+        "partlycloudy",
+        "clearsky"
+       ],
+       [
+        3.2,
+        13.9,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        0.7,
+        9.7,
+        "lightrain",
+        "rain",
+        "lightrain",
+        "sleet"
+       ],
+       [
+        0,
+        1.7,
+        "sleet",
+        "lightsnow",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "uzice": [
+       [
+        3.6,
+        9.4,
+        "",
+        "rain",
+        "partlycloudy",
+        "clearsky"
+       ],
+       [
+        2.3,
+        11.8,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "lightrain"
+       ],
+       [
+        0.4,
+        6.7,
+        "lightrain",
+        "lightrain",
+        "lightrain",
+        "sleet"
+       ],
+       [
+        -1.8,
+        1.4,
+        "snow",
+        "lightsnow",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "kragujevac": [
+       [
+        4.6,
+        12.1,
+        "",
+        "rain",
+        "partlycloudy",
+        "clearsky"
+       ],
+       [
+        6,
+        13.7,
+        "fair",
+        "cloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        1.9,
+        11.2,
+        "cloudy",
+        "cloudy",
+        "lightrain",
+        "rain"
+       ],
+       [
+        -0.5,
+        2.7,
+        "heavysleet",
+        "lightsleet",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "kraljevo": [
+       [
+        3.1,
+        11.4,
+        "",
+        "rain",
+        "lightrainshowers",
+        "fair"
+       ],
+       [
+        1.5,
+        13.3,
+        "partlycloudy",
+        "cloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        2,
+        11.9,
+        "cloudy",
+        "cloudy",
+        "rain",
+        "rain"
+       ],
+       [
+        -1.6,
+        3.1,
+        "heavysleet",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "krusevac": [
+       [
+        3.2,
+        13.2,
+        "",
+        "lightrain",
+        "rainshowers",
+        "fog"
+       ],
+       [
+        3.1,
+        14.2,
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        3.3,
+        13.2,
+        "cloudy",
+        "cloudy",
+        "lightrain",
+        "heavyrain"
+       ],
+       [
+        -1.9,
+        3.4,
+        "heavyrain",
+        "lightsleet",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "nis": [
+       [
+        3.4,
+        12.5,
+        "",
+        "lightrain",
+        "rain",
+        "clearsky"
+       ],
+       [
+        1.7,
+        11.7,
+        "fair",
+        "cloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        5.6,
+        12.3,
+        "cloudy",
+        "cloudy",
+        "lightrain",
+        "lightrain"
+       ],
+       [
+        -0.8,
+        5.6,
+        "rain",
+        "sleet",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "zajecar": [
+       [
+        1.8,
+        11,
+        "",
+        "lightrain",
+        "rain",
+        "fog"
+       ],
+       [
+        2.2,
+        13.5,
+        "fog",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        3,
+        10.3,
+        "cloudy",
+        "cloudy",
+        "rain",
+        "rain"
+       ],
+       [
+        1.2,
+        5.9,
+        "rain",
+        "rain",
+        "lightrain",
+        "cloudy"
+       ]
+      ],
+      "vranje": [
+       [
+        1.7,
+        10.1,
+        "",
+        "cloudy",
+        "rain",
+        "rainshowers"
+       ],
+       [
+        1.3,
+        8.7,
+        "fog",
+        "fog",
+        "cloudy",
+        "partlycloudy"
+       ],
+       [
+        5.1,
+        10.3,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "rain"
+       ],
+       [
+        -0.6,
+        6.5,
+        "heavyrain",
+        "heavyrain",
+        "lightsleet",
+        "cloudy"
+       ]
+      ],
+      "kosovska-mitrovica": [
+       [
+        5.1,
+        8,
+        "",
+        "rain",
+        "rain",
+        "partlycloudy"
+       ],
+       [
+        4.2,
+        9.7,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        4.4,
+        7.2,
+        "rain",
+        "rain",
+        "rain",
+        "rain"
+       ],
+       [
+        0.7,
+        7,
+        "rain",
+        "lightrain",
+        "cloudy",
+        "lightsleet"
+       ]
+      ],
+      "zvecan": [
+       [
+        5.5,
+        8.2,
+        "",
+        "rain",
+        "lightrain",
+        "partlycloudy"
+       ],
+       [
+        4.2,
+        9.4,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        4.9,
+        7.5,
+        "rain",
+        "rain",
+        "rain",
+        "rain"
+       ],
+       [
+        0.7,
+        6.1,
+        "rain",
+        "lightrain",
+        "cloudy",
+        "lightsleet"
+       ]
+      ],
+      "zubin-potok": [
+       [
+        5.1,
+        8.6,
+        "",
+        "lightrain",
+        "lightrain",
+        "partlycloudy"
+       ],
+       [
+        3.2,
+        8.2,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        4.9,
+        7.8,
+        "rain",
+        "rain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        0.2,
+        5.5,
+        "rain",
+        "lightrain",
+        "partlycloudy",
+        "sleet"
+       ]
+      ],
+      "zupce": [
+       [
+        5.3,
+        8,
+        "",
+        "rain",
+        "lightrain",
+        "partlycloudy"
+       ],
+       [
+        4,
+        9.2,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        4.7,
+        7.3,
+        "rain",
+        "rain",
+        "rain",
+        "rain"
+       ],
+       [
+        0.5,
+        5.9,
+        "rain",
+        "lightrain",
+        "cloudy",
+        "lightsleet"
+       ]
+      ],
+      "leposavic": [
+       [
+        4.8,
+        9.2,
+        "",
+        "lightrain",
+        "lightrain",
+        "fog"
+       ],
+       [
+        3.9,
+        9.2,
+        "partlycloudy",
+        "cloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        5.6,
+        8.4,
+        "lightrain",
+        "lightrain",
+        "rain",
+        "rain"
+       ],
+       [
+        -0.3,
+        7.3,
+        "heavyrain",
+        "lightrain",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "pristina": [
+       [
+        3.9,
+        9.1,
+        "",
+        "cloudy",
+        "lightrain",
+        "clearsky"
+       ],
+       [
+        3.1,
+        9.3,
+        "fair",
+        "cloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        5.4,
+        7.9,
+        "cloudy",
+        "cloudy",
+        "rain",
+        "rain"
+       ],
+       [
+        -0.9,
+        7,
+        "rain",
+        "lightrain",
+        "cloudy",
+        "lightsnow"
+       ]
+      ],
+      "gracanica": [
+       [
+        3.4,
+        9.7,
+        "",
+        "partlycloudy",
+        "lightrain",
+        "clearsky"
+       ],
+       [
+        2.1,
+        9.1,
+        "fair",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ],
+       [
+        4.6,
+        7.5,
+        "cloudy",
+        "cloudy",
+        "rain",
+        "rain"
+       ],
+       [
+        -0.3,
+        6.9,
+        "rain",
+        "lightrain",
+        "lightrain",
+        "partlycloudy"
+       ]
+      ],
+      "strpce": [
+       [
+        3.7,
+        8.5,
+        "",
+        "cloudy",
+        "lightrain",
+        "clearsky"
+       ],
+       [
+        2.8,
+        7.3,
+        "fair",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        4.1,
+        6.7,
+        "cloudy",
+        "lightrain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        -0.5,
+        4.9,
+        "heavyrain",
+        "lightrain",
+        "rainshowers",
+        "lightsnow"
+       ]
+      ],
+      "prizren": [
+       [
+        5.5,
+        12.1,
+        "",
+        "lightrain",
+        "lightrainshowers",
+        "clearsky"
+       ],
+       [
+        4.6,
+        11.3,
+        "fair",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        4.7,
+        9.7,
+        "lightrain",
+        "lightrain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        1,
+        8.4,
+        "rain",
+        "lightrain",
+        "rainshowers",
+        "heavyrain"
+       ]
+      ],
+      "pec": [
+       [
+        3.1,
+        10.1,
+        "",
+        "rain",
+        "rain",
+        "rainshowers"
+       ],
+       [
+        2.6,
+        8.3,
+        "fog",
+        "rain",
+        "lightrain",
+        "rain"
+       ],
+       [
+        5.2,
+        7.9,
+        "heavyrain",
+        "heavyrain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        0.7,
+        6.1,
+        "heavyrain",
+        "lightrain",
+        "rain",
+        "sleet"
+       ]
+      ],
+      "banjaluka": [
+       [
+        5.1,
+        10.9,
+        "",
+        "partlycloudy",
+        "clearsky",
+        "partlycloudy"
+       ],
+       [
+        3.4,
+        14.2,
+        "cloudy",
+        "cloudy",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        -0.2,
+        2,
+        "heavysleet",
+        "cloudy",
+        "sleet",
+        "snow"
+       ],
+       [
+        -0.6,
+        0.6,
+        "snow",
+        "snow",
+        "lightsnow",
+        "lightsnow"
+       ]
+      ],
+      "bijeljina": [
+       [
+        3.7,
+        9.6,
+        "",
+        "rainshowers",
+        "clearsky",
+        "clearsky"
+       ],
+       [
+        3.8,
+        15.5,
+        "partlycloudy",
+        "cloudy",
+        "cloudy",
+        "lightrain"
+       ],
+       [
+        0.5,
+        10.1,
+        "rain",
+        "sleet",
+        "lightrain",
+        "sleet"
+       ],
+       [
+        0.1,
+        0.7,
+        "heavysleet",
+        "lightsnow",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "trebinje": [
+       [
+        6,
+        12,
+        "",
+        "rain",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        7.3,
+        11,
+        "lightrainshowers",
+        "lightrain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        6.7,
+        11.3,
+        "heavyrain",
+        "heavyrain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        0,
+        7.2,
+        "rain",
+        "rain",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "prijedor": [
+       [
+        4.3,
+        9.9,
+        "",
+        "partlycloudy",
+        "clearsky",
+        "partlycloudy"
+       ],
+       [
+        2.7,
+        9.5,
+        "partlycloudy",
+        "rain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        -0.5,
+        1.4,
+        "heavysleet",
+        "cloudy",
+        "sleet",
+        "snow"
+       ],
+       [
+        -0.7,
+        0.3,
+        "snow",
+        "heavysnow",
+        "snow",
+        "snow"
+       ]
+      ],
+      "doboj": [
+       [
+        6.1,
+        11.3,
+        "",
+        "partlycloudy",
+        "clearsky",
+        "fair"
+       ],
+       [
+        7.7,
+        14.7,
+        "cloudy",
+        "cloudy",
+        "lightrain",
+        "rain"
+       ],
+       [
+        0.2,
+        5.5,
+        "heavyrain",
+        "lightsleet",
+        "sleet",
+        "snow"
+       ],
+       [
+        -0.4,
+        0.7,
+        "heavysnow",
+        "snow",
+        "cloudy",
+        "lightsnow"
+       ]
+      ],
+      "istocno-sarajevo": [
+       [
+        3.5,
+        12.3,
+        "",
+        "lightrainshowers",
+        "fair",
+        "partlycloudy"
+       ],
+       [
+        5.9,
+        9,
+        "cloudy",
+        "rain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        -1,
+        8,
+        "heavyrain",
+        "heavysleet",
+        "lightsleet",
+        "snow"
+       ],
+       [
+        -2.5,
+        -0.9,
+        "heavysnow",
+        "lightsnow",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "podgorica": [
+       [
+        7.9,
+        12.5,
+        "",
+        "heavyrain",
+        "lightrainshowers",
+        "rainshowers"
+       ],
+       [
+        6.8,
+        10.1,
+        "rainshowers",
+        "rain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        9.1,
+        11.2,
+        "heavyrain",
+        "heavyrain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        4,
+        9.2,
+        "heavyrain",
+        "rain",
+        "lightrain",
+        "partlycloudy"
+       ]
+      ],
+      "herceg-novi": [
+       [
+        8,
+        13.2,
+        "",
+        "heavyrain",
+        "partlycloudy",
+        "lightrainshowers"
+       ],
+       [
+        8.1,
+        11.7,
+        "lightrainshowers",
+        "rain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        7.4,
+        12.1,
+        "heavyrain",
+        "heavyrain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        4,
+        7.6,
+        "rain",
+        "rain",
+        "lightrainshowers",
+        "partlycloudy"
+       ]
+      ],
+      "budva": [
+       [
+        9.2,
+        14.4,
+        "",
+        "heavyrain",
+        "lightrainshowers",
+        "lightrainshowers"
+       ],
+       [
+        9,
+        13,
+        "lightrainshowers",
+        "lightrain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        9,
+        13.1,
+        "heavyrain",
+        "heavyrain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        5.2,
+        9,
+        "rain",
+        "rain",
+        "lightrain",
+        "cloudy"
+       ]
+      ],
+      "niksic": [
+       [
+        4.3,
+        8.9,
+        "",
+        "heavyrain",
+        "rainshowers",
+        "partlycloudy"
+       ],
+       [
+        4.3,
+        6.8,
+        "cloudy",
+        "rain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        3,
+        8.7,
+        "heavyrain",
+        "heavyrain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        -1.8,
+        3,
+        "heavyrain",
+        "lightrain",
+        "lightsleet",
+        "cloudy"
+       ]
+      ],
+      "berane": [
+       [
+        4.6,
+        9.9,
+        "",
+        "rain",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        5.1,
+        8.7,
+        "partlycloudy",
+        "cloudy",
+        "lightrain",
+        "rain"
+       ],
+       [
+        4.2,
+        8.6,
+        "heavyrain",
+        "heavyrain",
+        "heavyrain",
+        "rain"
+       ],
+       [
+        -1.5,
+        4.2,
+        "heavysleet",
+        "lightsleet",
+        "lightsleetshowers",
+        "lightsnow"
+       ]
+      ],
+      "bijelo-polje": [
+       [
+        5,
+        11.7,
+        "",
+        "rain",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        3.8,
+        7.9,
+        "cloudy",
+        "cloudy",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        4.5,
+        9.3,
+        "heavyrain",
+        "heavyrain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        -1.2,
+        4.5,
+        "heavyrain",
+        "lightsleet",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "pljevlja": [
+       [
+        3.9,
+        9.2,
+        "",
+        "rain",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        4.3,
+        7.4,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "rain"
+       ],
+       [
+        -0.1,
+        7.7,
+        "heavyrain",
+        "rain",
+        "rain",
+        "sleet"
+       ],
+       [
+        -2.8,
+        -0.1,
+        "snow",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ]
+     }
+    }
+   ],
+   "izvor": "РХМЗ, преко РТС-а, „24 седам“, Норвешки метеоролошки институт",
+   "adrese": [
+    [
+     "РТС-а",
+     "https://rts.rs/vesti/vreme/6119173/vremenska-prognoza-1-januar-2027.html"
+    ],
+    [
+     "„24 седам“",
+     "https://24sedam.rs/drustvo/vesti/498125/vremenska-prognoza-za-1-januar-stize-zahladenje/vest"
+    ],
+    [
+     "Норвешки метеоролошки институт",
+     "https://www.yr.no/en/forecast/daily-table/2-789224/Kosovo/Mitrovica%20District/Komuna%20e%20Mitrovic%C3%ABs/Kosovska%20Mitrovica"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Belgrade_-_Glavna_%2855724489706%29.jpg/960px-Belgrade_-_Glavna_%2855724489706%29.jpg",
+    "opis": "Киша у Главној улици у Земуну",
+    "snimljeno": "3. новембар 2026",
+    "autor": "Jorge Franganillo",
+    "licenca": "CC BY 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Belgrade_-_Glavna_(55724489706).jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.50"
+  }
+ ]
+}
