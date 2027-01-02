@@ -1,0 +1,1616 @@
+{
+ "broj": 7,
+ "datum": "2027-01-02",
+ "mesto": "Београд и Косовска Митровица",
+ "naslovna": {
+  "glavna": "iran-napad",
+  "istaknute": [
+   "kim-110-napada",
+   "primirje-isteklo",
+   "kasmir-72"
+  ]
+ },
+ "misao": {
+  "citat": "Мир, мир; а мира нема.",
+  "autor": "Пророк Јеремија",
+  "delo": "Књига пророка Јеремије",
+  "mesto": "6, 14",
+  "prevod": "Ђура Даничић"
+ },
+ "kurs": {
+  "broj": 251,
+  "od": "2026-12-31",
+  "valute": {
+   "EUR": [
+    1,
+    117.4335
+   ],
+   "USD": [
+    1,
+    110.8595
+   ],
+   "CHF": [
+    1,
+    127.382
+   ],
+   "GBP": [
+    1,
+    140.7232
+   ],
+   "BAM": [
+    1,
+    60.0428
+   ],
+   "RUB": [
+    1,
+    1.3198
+   ],
+   "CNY": [
+    1,
+    16.6273
+   ],
+   "JPY": [
+    100,
+    68.2475
+   ]
+  },
+  "izvor": "Народна банка Србије"
+ },
+ "izvori": [
+  "Ал Џазира",
+  "„Ујнет“",
+  "„Тајмс ов Израел“",
+  "СБС",
+  "„Чанелс“",
+  "АПА",
+  "„Политика“",
+  "Радио Косовска Митровица",
+  "„Борба“",
+  "„Скопје1“",
+  "Анадолија",
+  "Б92",
+  "РТС",
+  "Норвешки метеоролошки институт",
+  "Пројекат „Растко“",
+  "Фонд „Благо“",
+  "„Панакомп“",
+  "„Данас“",
+  "РХМЗ",
+  "Народна банка Србије"
+ ],
+ "vesti": [
+  {
+   "id": "iran-napad",
+   "rubrika": "svet",
+   "naslov": "САД и Израел поново напали Иран, Техеран узвратио ракетама",
+   "podnaslov": "Трамп каже да је међу метама био и врховни вођа Моџтаба Хамнеи. Да ли је жив, није познато.",
+   "telo": [
+    {
+     "t": "pasus",
+     "tekst": "САД и Израел напали су у ноћи између петка и суботе циљеве широм Ирана. Иран је узвратио ракетама на Израел и на базе које америчка војска користи у Заливу. У четвртак је Доналд Трамп, председник САД, још говорио да ништа није на помолу. Ноћас је потврдио напад и поручио да је „дуго чекање готово“.",
+     "veze": [
+      [
+       "ништа није на помолу",
+       "006/iran-tramp"
+      ]
+     ]
+    },
+    {
+     "t": "medjunaslov",
+     "tekst": "Судбина иранског врха није позната"
+    },
+    "Гађан је састанак на коме је требало да буде врховни вођа Ирана Моџтаба Хамнеи, рекао је Трамп за амерички дневник „Њујорк тајмс“. Шансе да је Хамнеи убијен проценио је на „50 према 50, можда 70 према 30“, а то ће се, каже, знати за дан или два. Иран то није потврдио.",
+    "Ирански медији јављају да је погинуо Саид Џалили, саветник врховног вође и некадашњи главни преговарач о нуклеарном програму.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Погинули и рањени"
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "Покрајина Фарс: 13 погинулих и више од 20 рањених, каже заменик гувернера те покрајине",
+      "Бандар Абас, лука на југу: четворо погинулих, међу њима двоје деце, каже заменик гувернера покрајине Хормозган",
+      "Мешхед, на североистоку: двоје погинулих, међу њима двогодишњи дечак, јавља иранска агенција „Фарс“",
+      "Израел: збринуто 40 људи, 17 их је у болници са лакшим повредама задобијеним на путу до склоништа, каже израелска хитна помоћ"
+     ]
+    },
+    "Укупан број погинулих нисмо нашли. Вести из Ирана тешко је проверити, јер је интернет тамо готово угашен.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта је гађано"
+    },
+    "Израелска војска каже да су мете били војни команданти, места за испаљивање ракета и противваздушна одбрана. Иранска агенција за атомску енергију наводи да је гађано и нуклеарно постројење Фордо и да опасности од зрачења нема.",
+    "Америчка војна команда за Блиски исток потврдила је да је на једном острву у Ормуском мореузу употребила ГБУ-43, бомбу познату као „мајка свих бомби“, једну од највећих које нису нуклеарне.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Ирански одговор"
+    },
+    "Револуционарна гарда, елитни део иранске војске, тврди да је гађала базе које САД користе у Емиратима и Катару. Саудијска Арабија каже да је оборила пет ракета. Израел, Ирак и Сирија затворили су ваздушни простор.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта следи"
+    },
+    "Иран тражи хитну седницу Савета безбедности УН. За сутра је у Техерану био најављен састанак министара спољних послова више земаља региона, али није јасно да ли ће се одржати.",
+    "Нафта је поскупела и пре напада: барел је у четвртак достигао 90,33 долара, 7,1 одсто више него дан раније. Трговање се наставља тек у недељу увече.",
+    "Савет Министарства спољних послова Србије нашим држављанима после ноћашњег напада до закључења броја нисмо нашли."
+   ],
+   "izvor": "Ал Џазира (Катар), „Ујнет“ (Израел), „Тајмс ов Израел“, СБС (Аустралија), „Чанелс“ (Нигерија), АПА (Азербејџан), „Политика“",
+   "adrese": [
+    [
+     "Ал Џазира (Катар)",
+     "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    ],
+    [
+     "„Ујнет“ (Израел)",
+     "https://www.ynetnews.com/article/by7pikiz7x"
+    ],
+    [
+     "„Тајмс ов Израел“",
+     "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel/"
+    ],
+    [
+     "СБС (Аустралија)",
+     "https://www.sbs.com.au/news/live-blog/us-israel-attack-iran-middle-east-war-2-jan/g8eagisvu"
+    ],
+    [
+     "„Чанелс“ (Нигерија)",
+     "https://www.channelstv.com/2027/01/02/13-killed-20-injured-as-us-israel-rekindle-against-iran/"
+    ],
+    [
+     "АПА (Азербејџан)",
+     "https://en.apa.az/asia/four-killed-in-us-and-israeli-strike-on-irans-bandar-abbas-545750"
+    ],
+    [
+     "„Политика“",
+     "https://www.politika.rs/scc/clanak/816244/amerika-i-izrael-ponovo-napali-iran-tramp-se-oglasio"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/North_of_tehran.jpg/960px-North_of_tehran.jpg",
+    "opis": "Северни део Техерана, поглед са куле Милад",
+    "snimljeno": "2. април 2019",
+    "autor": "Amir Pashaei",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:North_of_tehran.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.49"
+  },
+  {
+   "id": "kim-110-napada",
+   "rubrika": "srbija",
+   "odeljak": "kim",
+   "naslov": "Канцеларија за Косово и Метохију: 110 напада на Србе и њихову имовину у 2026.",
+   "najava": "У просеку један на свака три дана. У списку су и физички напади, и обијене цркве, и хапшења.",
+   "telo": [
+    "На Косову и Метохији је у 2026. забележено 110 етнички мотивисаних напада на Србе и њихову имовину, у просеку један на свака три дана. То су подаци Канцеларије за Косово и Метохију, службе Владе Србије.",
+    "Највише их је било у јулу, 15, и у јуну, 14. Од 2021. Канцеларија је забележила укупно 827.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Шта све улази у списак"
+    },
+    "У списку су физички напади, претње и обијене цркве, али и поступци служби такозване владе у Приштини, као што су хапшења и затварање амбуланти. Колико је било којих напада, у извештајима које смо читали не пише. Међу примерима су:",
+    {
+     "t": "lista",
+     "stavke": [
+      "Гојбуља и Скуланево: оскрнављено српско гробље у првом селу, поломљена ограда гробља у другом",
+      "Добротин и Горња Гуштерица: обијене цркве",
+      "Дечани: пуцано на двојицу Срба у ноћи дочека православне Нове године",
+      "Дрење код Зубиног Потока: човек одведен у шуму, везан за дрво и претучен",
+      "Газиместан: на Видовдан приведено 37 људи"
+     ]
+    },
+    "Канцеларија тврди да за нападе није било ни казни ни осуде привремених институција у Приштини, ни конкретне реакције међународне заједнице. Одговор тих институција нисмо нашли."
+   ],
+   "izvor": "Радио Косовска Митровица, „Борба“ (Црна Гора)",
+   "adrese": [
+    [
+     "Радио Косовска Митровица",
+     "https://radiomitrovicasever.com/kancelarija-za-kim-etnicki-i-verski-motivisani-napadi-na-srbe-u-godini-za-nama/"
+    ],
+    [
+     "„Борба“ (Црна Гора)",
+     "https://borba.me/na-kim-prosle-godine-zabiljezeno-110-napada-na-srbe-svaki-treci-dan-evidentiran-etnicki-motivisan-incident/"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Gazimestan_Monument_%284424263741%29.jpg/960px-Gazimestan_Monument_%284424263741%29.jpg",
+    "opis": "Споменик косовским јунацима на Газиместану",
+    "snimljeno": "11. март 2010",
+    "autor": "Irish Defence Forces",
+    "licenca": "CC BY 2.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/2.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Gazimestan_Monument_(4424263741).jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.49"
+  },
+  {
+   "id": "primirje-isteklo",
+   "rubrika": "svet",
+   "naslov": "Истекло новогодишње примирје Русије и Украјине, следеће је за православни Божић",
+   "najava": "Украјина наводи шест погинулих цивила, а Русија 4.007 повреда примирја.",
+   "telo": [
+    {
+     "t": "pasus",
+     "tekst": "Новогодишње примирје Русије и Украјине истекло је синоћ у 22.01 по нашем времену, јавило је руско Министарство одбране. У среду и четвртак две стране размениле су по 700 заробљеника.",
+     "veze": [
+      [
+       "размениле су по 700 заробљеника",
+       "006/razmena-350"
+      ]
+     ]
+    },
+    {
+     "t": "medjunaslov",
+     "tekst": "Ко шта тврди"
+    },
+    {
+     "t": "lista",
+     "stavke": [
+      "Украјина: Русија је примирје прекршила више од 5.000 пута, погинуло је шест цивила, а 15 их је рањено. Међу погинулима је дете, у аутомобилу који је дрон погодио у Харковској области",
+      "Русија: Украјина је примирје прекршила 4.007 пута, али је ватра дуж фронта ипак била слабија",
+      "Белгородска област у Русији: у нападима украјинских дронова рањено пет цивила, каже гувернер Александар Шувајев"
+     ]
+    },
+    "Независну потврду ових података нисмо нашли.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Кад је следеће примирје"
+    },
+    "Договорено је још једно, за православни Божић: од 5. јануара у 22.01 до 7. јануара у 22.01 по нашем времену. Потврђене податке о нападима од синоћ до закључења броја нисмо нашли."
+   ],
+   "izvor": "„Политика“, Ал Џазира (Катар), „Скопје1“ (Северна Македонија)",
+   "adrese": [
+    [
+     "„Политика“",
+     "https://www.politika.rs/scc/clanak/816230/isteklo-novogodisnje-primirje-izmedu-rusije-i-ukrajine"
+    ],
+    [
+     "Ал Џазира (Катар)",
+     "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+    ],
+    [
+     "„Скопје1“ (Северна Македонија)",
+     "https://skopje1.mk/zavrshi-primirjeto-vo-ukraina-kiev-prijavi-shest-zaginati-slednata-pauza-e-za-bozhikj"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Yevropeiska_Street_in_Kharkiv_2025_-_01.jpg/960px-Yevropeiska_Street_in_Kharkiv_2025_-_01.jpg",
+    "opis": "Европска улица у Харкову",
+    "snimljeno": "17. август 2025",
+    "autor": "Serhii Bobok",
+    "licenca": "CC BY 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:Yevropeiska_Street_in_Kharkiv_2025_-_01.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.49"
+  },
+  {
+   "id": "kasmir-72",
+   "rubrika": "svet",
+   "naslov": "Индија: број погинулих у лавинама у Кашмиру порастао на 72",
+   "najava": "Десет људи се води као нестало, а потрага је прекинута због лошег времена.",
+   "telo": [
+    {
+     "t": "pasus",
+     "tekst": "У лавинама у долини Гурез, у делу Кашмира под управом Индије, погинуле су 72 особе, а десет се води као нестало. О лавини која је затрпала село Џи Џи Шеик писали смо у четвртак, кад се страховало за око 60 живота.",
+     "veze": [
+      [
+       "писали смо у четвртак",
+       "005/kasmir-lavina"
+      ]
+     ]
+    },
+    "По турској агенцији Анадолија, 47 људи погинуло је у том селу, 13 у селу Абдулахан, а 12 раније у истом крају, у долини Тулаил. Танјуг за прво село наводи 59 погинулих. Укупан број је код обе агенције исти.",
+    "Војска каже да је спасла више од 120 људи. Потрага је прекинута због лошег времена, а од недеље се очекује нови снег. Власти су упозориле на нове лавине у 12 округа."
+   ],
+   "izvor": "Анадолија (Турска), Б92",
+   "adrese": [
+    [
+     "Анадолија (Турска)",
+     "https://www.aa.com.tr/ba/svijet/u-lavinama-na-sjeveru-ka%C5%A1mira-poginule-72-osobe-deset-se-vodi-kao-nestalo/4178191"
+    ],
+    [
+     "Б92",
+     "https://www.b92.net/info/svet/298509/lavine-u-indiji-72-poginulih-najmanje-10-osoba-nestalo/vest"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/A_river_sight_from_Gurez-Tulail_Valley.jpg/960px-A_river_sight_from_Gurez-Tulail_Valley.jpg",
+    "opis": "Река у долини Гурез и Тулаил, у јесен",
+    "snimljeno": "3. октобар 2021",
+    "autor": "Abhirup Paul",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:A_river_sight_from_Gurez-Tulail_Valley.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.49"
+  },
+  {
+   "id": "vreme",
+   "rubrika": "vreme",
+   "naslov": "Данас до 18 степени, а у ноћи између недеље и понедељка стиже снег",
+   "najava": "У планинама се очекује 10 до 20 центиметара снега, а биће га и у Београду.",
+   "telo": [
+    {
+     "t": "tabela",
+     "redovi": [
+      [
+       "",
+       "Јутро, °C",
+       "Дан, °C",
+       "Какво ће бити"
+      ],
+      [
+       "Субота",
+       "−1 до 7",
+       "10 до 18",
+       "облачно и ветровито, киша углавном на северу"
+      ],
+      [
+       "Недеља",
+       "2 до 10",
+       "3 до 15",
+       "киша и захлађење, увече и ноћу прелази у снег"
+      ],
+      [
+       "Понедељак",
+       "−1 до 5",
+       "1 до 3",
+       "облачно и хладно, снег, на истоку и југоистоку прво киша"
+      ],
+      [
+       "Уторак",
+       "−2 до 1",
+       "1 до 3",
+       "облачно и хладно, местимично слаб снег"
+      ]
+     ]
+    },
+    "Данас је најтоплији дан до уторка. У Неготинској Крајини биће само око шест степени. Дува јак јужни ветар, на планинама са олујним ударима.",
+    {
+     "t": "medjunaslov",
+     "tekst": "Колико снега се очекује"
+    },
+    "Републички хидрометеоролошки завод (РХМЗ) упозорава на снег у ноћи између недеље и понедељка, у понедељак и у уторак:",
+    {
+     "t": "lista",
+     "stavke": [
+      "Планине и брда: 10 до 20 центиметара, понегде и више",
+      "Нижи крајеви на северу, западу и југу: 5 до 10 центиметара, понегде око 15",
+      "Југ Баната, централна и југоисточна Србија: до 5 центиметара",
+      "Неготинска Крајина: без снега"
+     ]
+    },
+    "Снег се очекује и у Београду.",
+    {
+     "t": "gradovi",
+     "stanje": "у 6.20",
+     "od": 7,
+     "prognoza": {
+      "beograd": [
+       [
+        8.6,
+        13.2,
+        "",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        2,
+        12,
+        "cloudy",
+        "cloudy",
+        "rain",
+        "rain"
+       ],
+       [
+        0.8,
+        1.6,
+        "sleet",
+        "sleet",
+        "lightsleet",
+        "sleet"
+       ],
+       [
+        0.2,
+        1,
+        "lightsleet",
+        "lightsnow",
+        "lightsleet",
+        "cloudy"
+       ]
+      ],
+      "novi-sad": [
+       [
+        9.2,
+        13.5,
+        "",
+        "cloudy",
+        "lightrain",
+        "lightrain"
+       ],
+       [
+        2.2,
+        11.5,
+        "rain",
+        "lightrain",
+        "cloudy",
+        "lightrain"
+       ],
+       [
+        0.9,
+        2.8,
+        "sleet",
+        "lightsleet",
+        "cloudy",
+        "lightsleet"
+       ],
+       [
+        0,
+        0.9,
+        "sleet",
+        "snow",
+        "lightsleet",
+        "cloudy"
+       ]
+      ],
+      "subotica": [
+       [
+        7.9,
+        10.8,
+        "",
+        "lightrain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        2,
+        9.2,
+        "rain",
+        "lightrain",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        0.5,
+        2.7,
+        "lightsleet",
+        "lightsleet",
+        "cloudy",
+        "lightsleet"
+       ],
+       [
+        -1.3,
+        0.9,
+        "lightsnow",
+        "lightsnow",
+        "lightsleet",
+        "partlycloudy"
+       ]
+      ],
+      "sremska-mitrovica": [
+       [
+        6.7,
+        13.3,
+        "",
+        "cloudy",
+        "cloudy",
+        "lightrain"
+       ],
+       [
+        1.8,
+        11.2,
+        "lightrain",
+        "lightrain",
+        "cloudy",
+        "lightrain"
+       ],
+       [
+        0.7,
+        2.4,
+        "sleet",
+        "lightsleet",
+        "cloudy",
+        "lightsleet"
+       ],
+       [
+        -0.2,
+        1.1,
+        "sleet",
+        "snow",
+        "lightsnow",
+        "cloudy"
+       ]
+      ],
+      "valjevo": [
+       [
+        9.9,
+        13.6,
+        "",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        1.2,
+        10.4,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "rain"
+       ],
+       [
+        0.1,
+        1,
+        "sleet",
+        "snow",
+        "lightsnow",
+        "cloudy"
+       ],
+       [
+        -0.7,
+        0.4,
+        "lightsnow",
+        "lightsnow",
+        "lightsnow",
+        "lightsnow"
+       ]
+      ],
+      "uzice": [
+       [
+        4.4,
+        11.7,
+        "",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        0.8,
+        8.9,
+        "lightrain",
+        "cloudy",
+        "rain",
+        "lightsleet"
+       ],
+       [
+        -0.8,
+        0.6,
+        "snow",
+        "lightsnow",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        -1.7,
+        -0.7,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "lightsnow"
+       ]
+      ],
+      "kragujevac": [
+       [
+        8.1,
+        13.2,
+        "",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        1.8,
+        14.9,
+        "cloudy",
+        "partlycloudy",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        0.8,
+        1.8,
+        "sleet",
+        "lightsleet",
+        "lightsleet",
+        "cloudy"
+       ],
+       [
+        -0.1,
+        1.3,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "kraljevo": [
+       [
+        3.7,
+        12.7,
+        "",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        2.1,
+        14.5,
+        "cloudy",
+        "partlycloudy",
+        "lightrain",
+        "rain"
+       ],
+       [
+        1,
+        2.2,
+        "sleet",
+        "lightsleet",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        0,
+        1.8,
+        "cloudy",
+        "cloudy",
+        "partlycloudy",
+        "cloudy"
+       ]
+      ],
+      "krusevac": [
+       [
+        4.8,
+        13.3,
+        "",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        1.9,
+        14.7,
+        "cloudy",
+        "cloudy",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        1.1,
+        2.3,
+        "heavysleet",
+        "lightsleet",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        0.4,
+        2.6,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "nis": [
+       [
+        1.7,
+        12.7,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        2.6,
+        13.9,
+        "cloudy",
+        "cloudy",
+        "lightrain",
+        "heavyrain"
+       ],
+       [
+        0,
+        1.8,
+        "heavysleet",
+        "lightsleet",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        -1.5,
+        2.4,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "zajecar": [
+       [
+        3.2,
+        13.7,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        3.5,
+        12.5,
+        "cloudy",
+        "cloudy",
+        "lightrain",
+        "rain"
+       ],
+       [
+        1.9,
+        6.1,
+        "heavyrain",
+        "lightrain",
+        "cloudy",
+        "lightrain"
+       ],
+       [
+        0.4,
+        3.5,
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "vranje": [
+       [
+        2.7,
+        10.2,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ],
+       [
+        5.9,
+        11.1,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "heavyrain"
+       ],
+       [
+        -2.2,
+        5.5,
+        "heavyrain",
+        "lightsleet",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        -3.3,
+        1.3,
+        "fair",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "kosovska-mitrovica": [
+       [
+        6,
+        9.6,
+        "",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        5.2,
+        9.4,
+        "rain",
+        "rain",
+        "rain",
+        "rain"
+       ],
+       [
+        -1.2,
+        3.7,
+        "heavyrain",
+        "lightsleet",
+        "lightsleet",
+        "partlycloudy"
+       ],
+       [
+        -2,
+        0.7,
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ]
+      ],
+      "zvecan": [
+       [
+        5.8,
+        9.4,
+        "",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        5.3,
+        9.1,
+        "rain",
+        "rain",
+        "rain",
+        "rain"
+       ],
+       [
+        -0.8,
+        3.2,
+        "rain",
+        "lightsleet",
+        "lightsleet",
+        "partlycloudy"
+       ],
+       [
+        -1.9,
+        0.6,
+        "cloudy",
+        "cloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ]
+      ],
+      "zubin-potok": [
+       [
+        4.3,
+        8.6,
+        "",
+        "cloudy",
+        "cloudy",
+        "lightrain"
+       ],
+       [
+        4.3,
+        8.3,
+        "rain",
+        "heavyrain",
+        "rain",
+        "rain"
+       ],
+       [
+        -1,
+        2.8,
+        "sleet",
+        "lightsleet",
+        "lightsleet",
+        "cloudy"
+       ],
+       [
+        -2.3,
+        0.4,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "partlycloudy"
+       ]
+      ],
+      "zupce": [
+       [
+        5.6,
+        9.2,
+        "",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        5.1,
+        8.9,
+        "rain",
+        "rain",
+        "rain",
+        "rain"
+       ],
+       [
+        -1,
+        3,
+        "sleet",
+        "lightsleet",
+        "lightsleet",
+        "partlycloudy"
+       ],
+       [
+        -2.1,
+        0.4,
+        "cloudy",
+        "cloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ]
+      ],
+      "leposavic": [
+       [
+        4.5,
+        9.2,
+        "",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        3.9,
+        9.1,
+        "rain",
+        "rain",
+        "rain",
+        "rain"
+       ],
+       [
+        -1.6,
+        3.3,
+        "sleet",
+        "lightsleet",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        -2.5,
+        -0.1,
+        "cloudy",
+        "cloudy",
+        "partlycloudy",
+        "cloudy"
+       ]
+      ],
+      "pristina": [
+       [
+        3.8,
+        9.9,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        4.5,
+        9.9,
+        "cloudy",
+        "rain",
+        "lightrain",
+        "heavyrain"
+       ],
+       [
+        -1.9,
+        2,
+        "heavysleet",
+        "lightsleet",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        -3.5,
+        0.8,
+        "cloudy",
+        "partlycloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "gracanica": [
+       [
+        2.8,
+        9.5,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        4.8,
+        9.5,
+        "cloudy",
+        "lightrain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        -1.2,
+        3,
+        "heavysleet",
+        "lightsleet",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        -3.3,
+        0.7,
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "strpce": [
+       [
+        3.2,
+        8,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        3.5,
+        5.7,
+        "lightrain",
+        "rain",
+        "heavyrain",
+        "rain"
+       ],
+       [
+        -3.1,
+        3.3,
+        "rain",
+        "sleet",
+        "snow",
+        "cloudy"
+       ],
+       [
+        -5,
+        -1.9,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "prizren": [
+       [
+        4.7,
+        12.2,
+        "",
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy"
+       ],
+       [
+        5.4,
+        11.5,
+        "lightrain",
+        "heavyrain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        -0.3,
+        5.4,
+        "rain",
+        "rain",
+        "sleet",
+        "cloudy"
+       ],
+       [
+        -2.3,
+        2.2,
+        "cloudy",
+        "cloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ]
+      ],
+      "pec": [
+       [
+        4.2,
+        8.4,
+        "",
+        "rain",
+        "lightrain",
+        "rain"
+       ],
+       [
+        5.5,
+        8.8,
+        "heavyrain",
+        "heavyrain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        -0.6,
+        5.3,
+        "rain",
+        "cloudy",
+        "lightrain",
+        "lightsnow"
+       ],
+       [
+        -1.7,
+        0.9,
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ]
+      ],
+      "banjaluka": [
+       [
+        9,
+        13.1,
+        "",
+        "cloudy",
+        "rain",
+        "rain"
+       ],
+       [
+        0.7,
+        3.5,
+        "heavyrain",
+        "lightsleet",
+        "lightsleet",
+        "cloudy"
+       ],
+       [
+        -1.8,
+        2.6,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "lightsnow"
+       ],
+       [
+        -1.6,
+        0.1,
+        "snow",
+        "snow",
+        "lightsnow",
+        "cloudy"
+       ]
+      ],
+      "bijeljina": [
+       [
+        10.8,
+        14.3,
+        "",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        0.9,
+        10.8,
+        "rain",
+        "rain",
+        "lightrain",
+        "sleet"
+       ],
+       [
+        0.2,
+        2,
+        "sleet",
+        "lightsnow",
+        "cloudy",
+        "lightsleet"
+       ],
+       [
+        -0.5,
+        0.9,
+        "lightsleet",
+        "snow",
+        "lightsnow",
+        "cloudy"
+       ]
+      ],
+      "trebinje": [
+       [
+        7.9,
+        10.9,
+        "",
+        "lightrain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        5.6,
+        11.2,
+        "heavyrain",
+        "heavyrain",
+        "cloudy",
+        "lightrain"
+       ],
+       [
+        1.5,
+        5.7,
+        "lightrain",
+        "lightrain",
+        "lightrainshowers",
+        "partlycloudy"
+       ],
+       [
+        1.2,
+        4.2,
+        "partlycloudy",
+        "fair",
+        "fair",
+        "partlycloudy"
+       ]
+      ],
+      "prijedor": [
+       [
+        4.1,
+        12.6,
+        "",
+        "cloudy",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        -0.5,
+        1.4,
+        "heavysleet",
+        "lightsleet",
+        "lightsleet",
+        "cloudy"
+       ],
+       [
+        -1.9,
+        2.3,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "lightsnow"
+       ],
+       [
+        -4.9,
+        0.6,
+        "lightsnow",
+        "snow",
+        "lightsnow",
+        "partlycloudy"
+       ]
+      ],
+      "doboj": [
+       [
+        9.9,
+        13.2,
+        "",
+        "cloudy",
+        "lightrain",
+        "cloudy"
+       ],
+       [
+        1.1,
+        9.8,
+        "heavyrain",
+        "sleet",
+        "lightsleet",
+        "lightsleet"
+       ],
+       [
+        -1,
+        2.7,
+        "lightsnow",
+        "cloudy",
+        "cloudy",
+        "lightsnow"
+       ],
+       [
+        -1.1,
+        0,
+        "snow",
+        "snow",
+        "snow",
+        "cloudy"
+       ]
+      ],
+      "istocno-sarajevo": [
+       [
+        6.8,
+        8.5,
+        "",
+        "lightrain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        0.2,
+        8.5,
+        "heavyrain",
+        "rain",
+        "rain",
+        "sleet"
+       ],
+       [
+        -2.3,
+        -0.1,
+        "snow",
+        "snow",
+        "lightsnow",
+        "lightsnow"
+       ],
+       [
+        -3.2,
+        -2.3,
+        "lightsnow",
+        "lightsnow",
+        "lightsnow",
+        "lightsnow"
+       ]
+      ],
+      "podgorica": [
+       [
+        6.9,
+        10.4,
+        "",
+        "rain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        7.7,
+        11.6,
+        "heavyrain",
+        "heavyrain",
+        "heavyrain",
+        "rain"
+       ],
+       [
+        4,
+        7.6,
+        "rain",
+        "rain",
+        "lightrain",
+        "cloudy"
+       ],
+       [
+        2.8,
+        7.9,
+        "partlycloudy",
+        "fair",
+        "fair",
+        "partlycloudy"
+       ]
+      ],
+      "herceg-novi": [
+       [
+        8.9,
+        11.5,
+        "",
+        "rain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        6.8,
+        12.2,
+        "heavyrain",
+        "heavyrain",
+        "lightrain",
+        "lightrain"
+       ],
+       [
+        2.2,
+        6.9,
+        "rain",
+        "lightrain",
+        "heavyrain",
+        "partlycloudy"
+       ],
+       [
+        1.4,
+        6.2,
+        "partlycloudy",
+        "fair",
+        "fair",
+        "partlycloudy"
+       ]
+      ],
+      "budva": [
+       [
+        10.6,
+        13.2,
+        "",
+        "lightrain",
+        "rain",
+        "heavyrain"
+       ],
+       [
+        8.3,
+        13.2,
+        "heavyrain",
+        "heavyrain",
+        "rain",
+        "rain"
+       ],
+       [
+        3.7,
+        8.6,
+        "rain",
+        "cloudy",
+        "heavyrain",
+        "lightrainshowers"
+       ],
+       [
+        2.7,
+        8.3,
+        "cloudy",
+        "fair",
+        "clearsky",
+        "clearsky"
+       ]
+      ],
+      "niksic": [
+       [
+        4.6,
+        7.2,
+        "",
+        "rain",
+        "heavyrain",
+        "heavyrain"
+       ],
+       [
+        3.5,
+        8.5,
+        "heavyrain",
+        "heavyrain",
+        "rain",
+        "lightrain"
+       ],
+       [
+        -0.8,
+        3,
+        "heavysleet",
+        "sleet",
+        "lightsleet",
+        "cloudy"
+       ],
+       [
+        -1.4,
+        0.8,
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy",
+        "partlycloudy"
+       ]
+      ],
+      "berane": [
+       [
+        5.9,
+        8.6,
+        "",
+        "cloudy",
+        "lightrain",
+        "heavyrain"
+       ],
+       [
+        3.3,
+        8.3,
+        "heavyrain",
+        "heavyrain",
+        "heavyrain",
+        "lightrain"
+       ],
+       [
+        -2.8,
+        3.1,
+        "sleet",
+        "lightsnow",
+        "lightsnow",
+        "cloudy"
+       ],
+       [
+        -3.7,
+        -1.4,
+        "partlycloudy",
+        "partlycloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "bijelo-polje": [
+       [
+        5.2,
+        8.2,
+        "",
+        "cloudy",
+        "lightrain",
+        "heavyrain"
+       ],
+       [
+        4,
+        8.9,
+        "heavyrain",
+        "heavyrain",
+        "lightrain",
+        "lightrain"
+       ],
+       [
+        -1.6,
+        3.5,
+        "rain",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ],
+       [
+        -2.5,
+        -0.5,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "cloudy"
+       ]
+      ],
+      "pljevlja": [
+       [
+        4.9,
+        7.9,
+        "",
+        "cloudy",
+        "cloudy",
+        "rain"
+       ],
+       [
+        0.5,
+        8.3,
+        "heavyrain",
+        "lightrain",
+        "lightrain",
+        "lightrain"
+       ],
+       [
+        -2.7,
+        0.1,
+        "snow",
+        "lightsnow",
+        "lightsnow",
+        "cloudy"
+       ],
+       [
+        -3.7,
+        -2.4,
+        "cloudy",
+        "cloudy",
+        "cloudy",
+        "lightsnow"
+       ]
+      ]
+     }
+    }
+   ],
+   "izvor": "РХМЗ, преко РТС-а, Норвешки метеоролошки институт",
+   "adrese": [
+    [
+     "РТС-а",
+     "https://rts.rs/vesti/vreme/6119326/vremenska-prognoza-2-januar-2027.html"
+    ],
+    [
+     "РТС-а",
+     "https://rts.rs/vesti/vreme/6119336/rhmz-izdao-upozorenje--snezne-padavine-u-ponedeljak-i-utorak.html"
+    ],
+    [
+     "Норвешки метеоролошки институт",
+     "https://www.yr.no/en/forecast/daily-table/2-789224/Kosovo/Mitrovica%20District/Komuna%20e%20Mitrovic%C3%ABs/Kosovska%20Mitrovica"
+    ]
+   ],
+   "slika": {
+    "adresa": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/National_Assembly_of_Serbia_under_snow.jpg/960px-National_Assembly_of_Serbia_under_snow.jpg",
+    "opis": "Снег испред Народне скупштине у Београду",
+    "snimljeno": "12. децембар 2021",
+    "autor": "Nikola Smolenski",
+    "licenca": "CC BY-SA 4.0",
+    "licencaVeza": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "izvorVeza": "https://commons.wikimedia.org/wiki/File:National_Assembly_of_Serbia_under_snow.jpg",
+    "arhivska": true
+   },
+   "objavljeno": "7.49"
+  }
+ ]
+}
